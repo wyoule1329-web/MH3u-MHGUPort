@@ -1,0 +1,30 @@
+CELL=37
+ATLASES={NX+'mhgu_de/micon_sd.tex':72,NX+'mhgu_de/micon_hd.tex':144}
+CHANGED={'exefs/subsdk1',names.TUNDRA,*ATLASES}
+
+def icons(read,cafe):
+    # USA Wii U monster -> icon table, BE u16 at 0xeeea28 in the
+    # rpx2elf image. em059 / em060 / em061 correspond to 53 / 54 / 55.
+    p=next(b for n,t,b in cafe_arc(cafe/'arc/ID/ID_com_eng.arc') if n.endswith('/td_icon_m_ID_eng'))
+    assert zlib.crc32(p)==0xec36bfd0
+    a=cafe_tex(p)
+    icon=a[672:784,112:224]
+    result={}
+    for name,cell in ATLASES.items():
+        orig=read(name)
+        info=tex.parse(orig)
+        assert info['fmt']==23 and info['mips']==1
+        w,h,bpp,bh,_,size=tex.gu_layout(info['width'],info['height'],1,'bc3')[0]
+        arr=tex.deswizzle(info['data'],w,h,bpp,bh)
+        assert tex.swizzle(arr,bpp,bh)==info['data']
+        x,y=(CELL%7)*cell,(CELL//7)*cell
+        before=tex.decode(orig)
+        assert not before[y:y+cell,x:x+cell,3].any()
+        arr[y//4:(y+cell)//4,x//4:(x+cell)//4]=tex.bc_encode(resize(icon,cell,cell),'bc3').reshape(cell//4,cell//4,16)
+        result[name]=orig[:24]+tex.swizzle(arr,bpp,bh)
+        after=tex.decode(result[name])
+        assert after[y:y+cell,x:x+cell,3].max()==255
+        after[y:y+cell,x:x+cell]=before[y:y+cell,x:x+cell]
+        assert np.array_equal(after,before)
+    return result
+

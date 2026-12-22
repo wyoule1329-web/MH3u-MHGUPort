@@ -1,0 +1,11 @@
+# Version of the local PreWater import package.
+name = "green_nargacuga"
+kind = "monster"
+title = "Green Nargacuga"
+game = "3u"
+version = "1.0.0"
+requires_core = "6.0.1"
+requires = []
+profile = "prewater"
+class = "Flying Wyvern"
+code = "em037_12"

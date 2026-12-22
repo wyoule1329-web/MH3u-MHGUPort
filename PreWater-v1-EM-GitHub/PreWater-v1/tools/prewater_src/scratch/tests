@@ -1,0 +1,57 @@
+    s.put(R,ACT)
+    s.put(R+16,ACT)
+    s.put(REC+0x370,6000)
+    s.put(MGR+0xe0,Q)
+    original=0x8001fb93,0x32
+    masked=0x80000000,0x02
+    def groups():return s.get(ACT+0x110),s.get(ACT+0x11c)
+    def putgroups(pair):
+        s.put(ACT+0x110,pair[0])
+        s.put(ACT+0x11c,pair[1])
+    putgroups(original)
+    checks=0
+    def tick(cat,num,serial,hidden):
+        nonlocal checks
+        old=groups()
+        s.put(ACT+0x73e0,cat|(num<<8))
+        s.put(ACT+0x73e8,serial)
+        s.call(0x178a00)
+        assert groups()==old
+        for _ in range(3):
+            s.call(0x178c00)
+            assert groups()==(masked if hidden else original),(cat,num,serial,groups(),hidden)
+            checks+=1
+    for cat in (2,7):
+        for num in range(128):
+            tick(10,0,0,False)
+            tick(cat,num,1,False)
+            trigger=cat==2 and (13<=num<=16 or 20<=num<=27 or 34<=num<=38 or 43<=num<=51 or 56<=num<=59 or 62<=num<=73) or cat==7 and 27<=num<=30
+            assert s.get(M+CTX+12)==int(trigger),(cat,num)
+    for q,actor,alert in [(11216,37,1),(Q,0x425,2),(Q,37,0)]:
+        s.put(MGR+0xe0,q)
+        s.put(ACT+0xb5f0,actor)
+        s.put(REC+0x2c0,alert)
+        for i in range(125):tick(2,62,1,False)
+    s.put(REC+0x2c0,2)
+    for rage,limit in [(0,100),(1,83),(2,100)]:
+        tick(10,0,0,False)
+        s.put(REC+0x518,rage)
+        for i in range(1,131):
+            if i==49:putgroups(original)
+            cat,num=[(2,58),(2,2),(7,27),(1,1),(2,34),(7,110)][min(5,(i-1)//14)]
+            tick(cat,num,(i-1)//14,25<=i<=limit)
+    for reason in ('quest','death','knockdown','lost'):
+        for i in range(1,42):tick(7,27,65535,i>=25)
+        if reason=='quest':s.put(MGR+0xe0,0)
+        if reason=='death':s.put(REC+0x370,0)
+        if reason=='lost':s.put(REC+0x2c0,0)
+        tick(10 if reason=='knockdown' else 7,27,0,False)
+        s.put(MGR+0xe0,Q)
+        s.put(REC+0x370,6000)
+        s.put(REC+0x2c0,2)
+    for i in range(1,41):tick(2,62,0,i>=25)
+    original=0x8000a109,0x22
+    putgroups(original)
+    tick(2,63,1,True)
+    tick(10,0,2,False)
+    print(checks,'visibility checks passed, including duplicate passes, both eyes, chained actions, a parts swap and resets.')

@@ -1,0 +1,400 @@
+Sandy Hunts V2    |    Update for the six-part Sandy Hunts release
+
+Installation
+
+Close MHGU and back up the current mod folder and save. Extract all three numbered ZIPs into the folder containing MHGU Definitive Edition-MH3uPort. Merge the matching folder and replace files when prompted. Keep the rest of your current installation. The three ZIPs are ordinary archives and can be extracted separately. To roll back, restore your backup.
+
+What changed
+
+• The Coastal Volcano Harvest Tour follows the G2 tours. It retains its quest ID and immediate Paw Pass Ticket. Small Wroggi take the two Ioprey spawn locations.
+• The smithy hides the two extra Rarity 9 Baggi series for both Blademaster and Gunner. Baggi X and already owned items retain their IDs.
+• The rear feet and shadow on Rust Duramboros now follow the MHGU resting pose. The body height, rig, attacks and hitboxes are unchanged.
+• Delex in Sandy Plains Area 9 have a six-point swimming route and a recovery check for a stuck jump or swim. The change covers the tour and 17 hunts.
+• Original quests keep their relative order. Added hunts follow their same-rank species, a related target or a similar objective. Quest availability still depends on normal unlocks.
+
+Verification
+
+Offline tests covered the loaded quest order with full and filtered lists, smithy rows, monster selection, the Delex movement routine, collision height along its path and Rust's foot positions. The ZIPs passed integrity checks. Gameplay and rendering still need an in-game check.
+
+Quest placement reference
+
+Each unindented line names an original MHGU quest. The indented quests follow it when available. This lists the installed additions handled by the placement table. Harvest Tours other than Coastal Volcano use their existing tour order. Separate event and special boards are excluded.
+
+Village 2★
+────────────────────────────────────────
+Vaulting Outlaw
+    + Jaggi Alliance
+On the Rebound
+    + Bug Appétit
+
+Village 3★
+────────────────────────────────────────
+Bit by the Fashion Bug
+    + Rhenoplos Slayer
+
+Village 4★
+────────────────────────────────────────
+Lurkin' in the Murk
+    + Advanced: Khezu Chaos
+
+Village 5★
+────────────────────────────────────────
+Envoy to Disaster
+    + Advanced: Miner Issues
+
+Village 6★
+────────────────────────────────────────
+The Perilous Pair
+    + Egg-straction: Final Mission
+The Hero's Journey
+    + Advanced: Tigrex Terror
+    + Advanced: Hell Hunters
+The Bellowing Zinogre
+    + Advanced: Howling for Blood
+Brachydios Mio!
+    + Advanced: Dragon's Din
+The Fated Four
+    + Advanced: Afraid of the Dark
+
+Village 7★
+────────────────────────────────────────
+Kut-Ku Misunderstood
+    + Singin' the Blues
+Research Team's First Rodeo
+    + Hot-air Buffoon
+Poisoned for Action
+    + Purse Snatcher
+Investment Flanking
+    + Dinner Guests
+
+Village 8★
+────────────────────────────────────────
+Grapes of Rathian
+    + In the Pink
+Bloof!
+    + Advanced: Amphibiphobia
+A Seaway Just for You
+    + Snowbound Showdown
+Volcanic Vexations
+    + Desert Delinquents
+
+Village 9★
+────────────────────────────────────────
+Fearful Symmetry
+    + Advanced: Tigrex Challenge
+Impossible Standards
+    + Advanced: Shipping Out
+    + Advanced: Fleet Action
+
+Village 10★
+────────────────────────────────────────
+Deviljho Dispossession
+    + Advanced: Tyrant's Maw
+Thousand-Blade Brouhaha
+    + Death of a Thousand Cuts
+Duel With the Devil
+    + Skiff Competition
+    + The Hero and the Sandy Spear
+    + Bad Hair Day: Monoblos
+    + The Silvery Spear
+Bad Hair Day: Brachydios
+    + Advanced: Glacier's Bane
+Bring Me My Sword
+    + Shrouded in Mystery
+    + Wasteland Warrior
+    + Advanced: Whale of a Hammer
+    + Black Rock Down
+Barioth's Blizzard
+    + Advanced: Beyond the Pale
+The Marshlands Morass
+    + Advanced: The Master's Test
+    + The Caravaneer's Challenge
+Grave Peril
+    + Advanced: Moving Mountains
+Advanced: Ranging Rathalos
+    + An Omen in the Skies
+    + An Omen in the Skies
+    + Egg-straction: The Reckoning
+    + Advanced: Risky Research
+Advanced: Roaring in the Ridge
+    + The Echoing Roar
+    + Advanced: Hell Hunter Hoax
+    + Terrible Tyrant
+Advanced: Moonlight Zinogre
+    + Forge Ahead
+    + Advanced: Prickly Pair
+Advanced: Steel Yourself
+    + Advanced: A Hero's Icy Test
+
+Hub 1★
+────────────────────────────────────────
+Jaggi Junket
+    + Field Trip
+The Next Best Thing
+    + Local Yolk
+
+Hub 3★
+────────────────────────────────────────
+Tigrex by the Tail
+    + Advanced: Fearsome Rumblings
+The King's Domain
+    + USJ: High-fire Act
+Topple the Monarch
+    + Advanced: Approaching Storm
+Two-headed Carcass
+    + Advanced: Sand Sailor
+
+Hub 4★
+────────────────────────────────────────
+Ruining the Ruins
+    + Singin' the Blues
+Lost in the Primal Forest
+    + Purple People Eater
+So Notable: Great Maccao
+    + Pack Attack
+
+Hub 5★
+────────────────────────────────────────
+So Notable: Kecha Wacha
+    + Apes of Wrath
+Pink Stink
+    + Buffoonish Baboon
+Dragon Lady
+    + Rathian's Wrath
+The Walls Have Eyes
+    + The Red Menace
+    + Electrifying Encounter
+    + Trader in Trouble
+Must Love Lagombi
+    + Fan Club: Two-Toned Titans
+
+Hub 6★
+────────────────────────────────────────
+Rathalos Run
+    + Advanced: Eerie Aerie
+Bug Buffet
+    + Advanced: Bug Bite
+Topple the Monarch
+    + Advanced: Approaching Storm
+Triple Toady Terror
+    + Advanced: Purge and Binge
+
+Hub 7★
+────────────────────────────────────────
+Legendary Skills?
+    + Skiff Competition
+    + The Hero and the Sandy Spear
+Hellfire Star
+    + Advanced: Fleet Action
+    + Advanced: More Mohran
+Tigrex, Tigrex, Burning Bright
+    + Advanced: Dragon Attack
+    + Ear Ache
+    + Advanced: Forest Gone Wild
+    + Advanced: Wake-up Call
+    + Busted Hell Hunters
+    + Advanced: Frenzied Foe
+A Thousand Blades of Wrath
+    + Super Sonic Seregios
+A Fiery Temper
+    + Advanced: Heaven and Earth
+    + Bring Down the Sky King
+    + Advanced: Pair of Kings
+    + Advanced: Azure Alert
+The Wolf and the Footbath
+    + Infernal Overlord
+    + Advanced: Arena Emergency
+    + Advanced: Insecticide
+Steam and Smoke
+    + Advanced: Bag a Brachydios
+The Glowing Embers
+    + Advanced: Armor Amore
+    + Ore D'oeuvre
+    + Advanced: Gravios Fortunes
+The Beasts of Brawn
+    + Advanced: Mega Hunt-a-thon
+    + Advanced: Dance with Dragons
+    + Advanced: Queen Slayer
+    + Advanced: King Slayer
+
+Hub G1
+────────────────────────────────────────
+Sweetheart's Pick: Lofty Ludroth
+    + Plum in the Mist
+Daimyo Hermitaur Flambé
+    + Hit List: Plum Daimyo Hermitaur
+    + Advanced: Claw Clash
+Lost, But Not for Long
+    + Purple Pros
+Enough Monkeying Around
+    + Seeing Spots
+    + Advanced: Terrible Twins
+    + Advanced: Frenzied Trading
+Pleasantly Sozzled
+    + Berserker Rage
+A Brush with Bugs
+    + Advanced: Bug-Be-Gone
+    + Sculptural Seltas
+    + Wings in the Wind
+    + Netting Neopterons
+The Killer Rabbit of Arctic Ridge
+    + Snowball Express
+Survival of the Biggest
+    + A Cold Awakening
+    + Fangs in the Fumaroles
+    + Head of the Pack
+
+Hub G2
+────────────────────────────────────────
+Harvest Tour: Volcano
+    + Harvest Tour: Coastal Volcano
+I See It Rollin'...
+    + The Rolling Furnace
+Dirty Deals
+    + Mud on the Trail
+    + Crown of Frost
+Share the Load (and the Reward)
+    + Beneath the Dunes
+Not Mushroom to Swing a Congalala
+    + Primate Plunder
+Sky Tribe: Savior of the Skyway
+    + Queen of the Grasslands
+    + Cinders on the Coast
+    + Rose in the Dust
+    + Rose Among the Rocks
+    + Pink Problems
+    + Hunter In Green and Red
+Face-off in the Jungle
+    + A Shadow in the Leaves
+Through Thick and Fin
+    + Thin Ice
+    + Advanced: Chumming the Waters
+Chilled to the Marrow
+    + La Vie en Rose
+Interruption: Conga Line
+    + Bonus: Miracle Mask
+Minion's Devotion
+    + Ring Hollow
+Revenge from the Skies
+    + Singin' the Blues
+
+Hub G3
+────────────────────────────────────────
+The Unapproachable Yian Garuga
+    + Metroid: Special Mission
+The Lost Expedition
+    + The Wind Has Fangs
+    + Fangs in the Gale
+The Royal Guard
+    + Pestering Pest
+Howl at the Moon
+    + Advanced: Bolt of Pink
+"Kiken" Means "Danger"!
+    + Wings Above the Crater
+    + Azure in the Ash
+    + The Azure King and the Tyrant
+    + Azure Arrival
+Uragaan Grief
+    + The Moving Mountain
+    + A Stench of Steel
+Trial by Fart
+    + Advanced: Mean and Green
+Eat in Pieces
+    + Advanced: Escaped Convicts
+Temnoceranophobia
+    + Course Correction
+    + Advanced: Spider Study
+    + Advanced: Hollow Hysterics
+...Or Just Wait for It to Poop
+    + Serpent Serenade
+Zamtrios, Right Ahead!
+    + Stripes in the Sand
+The Phantom Beast!
+    + Advanced: A Hero's Icy Test
+
+Hub G4
+────────────────────────────────────────
+Battle of 1001 Blades
+    + A Rain of Scales
+    + Advanced: 1,001 Shards
+    + Operation Swordbreaker
+Beware Twin Horns on the Sand
+    + Horns Under the Sand
+    + Black Sand Rising
+    + Showdown at Midnight
+    + Locked Horns
+    + Twilight of the Gods
+    + Advanced: The Wailing Devil
+    + A Single Horn
+    + Pale Spear of the Plains
+    + Bad Hair Day: Monoblos
+    + The Silvery Spear
+Paint It Gold
+    + Advanced: Beyond Brawn
+    + Operation Lionheart
+    + Primeval Slugfest
+Tracing the Family Tree
+    + Roar on the Ridge
+    + Thunder Without Rain
+    + Brute Force
+    + The Sky Is Falling
+    + Operation Tigrex Tamer
+    + Advanced: Tigrex In Effect
+Misty Opportunity?
+    + A Hammer in the Sand
+Everything in Moderation
+    + Ravenous on the Rim
+    + A Hunger That Burns
+    + The Last Ration
+    + Bonus: Running With the Devil
+    + The Apex Predator
+Lavaclad Beast
+    + Beneath the Lava
+    + Echo Location
+Brachydios Bypass
+    + A Short Fuse
+    + Advanced: Lab Partners
+    + Fire Drill
+Verdant Hills Missive
+    + Advanced: Rhapsody in Rime
+Quest of Friendship
+    + The Invisible Predator
+Seeking the Sea King
+    + White Squall
+Zinogre-enthusiasm
+    + Lightning in the Caldera
+    + Black Lightning
+    + Mountain Rescue
+    + Into the Heavens
+    + A Song of Extremes
+    + Advanced: Fury on the Mount
+Marshland Fandango
+    + Hollow Promise
+    + Advanced: A Black Day
+    + Advanced: Gravios Situation
+    + The Ultimate Gravios
+Let's Get Igneous
+    + Blue Above the Plains
+Path of the Hunter
+    + Advanced: The Scathing Shore
+    + Advanced: Monster Hunter!
+Silver-Tongued Storyteller
+    + Silver Over the Shore
+Gold Digger
+    + Gold in the Ashes
+Steel Yourself
+    + Advanced: Winds of Discord
+    + Operation Rust Remover
+A Bone to Pick
+    + Desert Strike
+    + Bonus: Into Eternity!
+Fade to Black
+    + A Feast for the Departed
+    + Advanced: A Final Battle Cry
+    + Beyond the Crimson Veil
+
+SHA-256 checksums
+
+d5a6de9d23fca1778949e289bbf1bf84ba7d1e6b261b334ad6b7a56ffa870b63  SandyHunts-V2-1-Core.zip
+3a3e2f98b8a8e8d01c42aca58ce28d04ef9b020910770f7c89112e0982fb3c3a  SandyHunts-V2-2-Sandy-Plains.zip
+cf23878539fa89513a6f79663756c6c13d161923871e7dda739524b145a1e123  SandyHunts-V2-3-Rust.zip

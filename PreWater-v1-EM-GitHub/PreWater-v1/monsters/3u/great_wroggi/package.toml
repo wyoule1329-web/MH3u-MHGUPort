@@ -1,0 +1,12 @@
+# Version of the local PreWater import package.
+name = "great_wroggi"
+kind = "monster"
+title = "Great Wroggi and Wroggi"
+game = "3u"
+version = "1.0.0"
+requires_core = "6.0.1"
+requires = ["coastal_volcano"]
+profile = "prewater"
+class = "Bird Wyvern"
+code = "em085_13"
+companion_code = ["ems034_13"]

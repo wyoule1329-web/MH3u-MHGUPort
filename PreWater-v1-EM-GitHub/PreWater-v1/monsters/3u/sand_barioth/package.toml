@@ -1,0 +1,11 @@
+# Version of the local PreWater import package.
+name = "sand_barioth"
+kind = "monster"
+title = "Sand Barioth"
+game = "3u"
+version = "1.0.0"
+requires_core = "6.0.1"
+requires = ["sandy_plains"]
+profile = "prewater"
+class = "Flying Wyvern"
+code = "em042_12"

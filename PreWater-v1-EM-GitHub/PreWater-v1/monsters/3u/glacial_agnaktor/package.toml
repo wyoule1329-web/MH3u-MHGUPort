@@ -1,0 +1,14 @@
+# Version of the local PreWater import package.
+name = "glacial_agnaktor"
+kind = "monster"
+title = "Glacial Agnaktor"
+game = "3u"
+version = "1.0.0"
+requires_core = "6.0.1"
+requires = ["tundra"]
+profile = "prewater"
+class = "Leviathan"
+code = "em049_01"
+
+[size]
+glacial_agnaktor = [2737.31]

@@ -1,0 +1,10 @@
+# Version of the local PreWater import package.
+name = "tower_3"
+kind = "map"
+title = "Tower 3"
+game = "3u"
+version = "1.0.0"
+requires_core = "6.0.1"
+requires = []
+profile = "prewater"
+folder = 39

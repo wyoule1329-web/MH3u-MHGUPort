@@ -1,0 +1,11 @@
+# Version of the local PreWater import package.
+name = "rust_duramboros"
+kind = "monster"
+title = "Rust Duramboros"
+game = "3u"
+version = "1.0.0"
+requires_core = "6.0.1"
+requires = ["sandy_plains"]
+profile = "prewater"
+class = "Brute Wyvern"
+code = "em055_12"

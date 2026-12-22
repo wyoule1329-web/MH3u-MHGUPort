@@ -1,0 +1,14 @@
+# Version of the local PreWater import package.
+name = "jade_barroth"
+kind = "monster"
+title = "Jade Barroth"
+game = "3u"
+version = "1.0.0"
+requires_core = "6.0.1"
+requires = ["tundra"]
+profile = "prewater"
+class = "Brute Wyvern"
+code = "em044_01"
+
+[size]
+jade_barroth = [1562.43]

@@ -1,0 +1,11 @@
+# Version of the local PreWater import package.
+name = "lucent_nargacuga"
+kind = "monster"
+title = "Lucent Nargacuga"
+game = "3u"
+version = "1.0.0"
+requires_core = "6.0.1"
+requires = ["tower_3"]
+profile = "prewater"
+class = "Flying Wyvern"
+code = "em037_02"

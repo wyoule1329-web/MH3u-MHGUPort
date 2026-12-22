@@ -1,0 +1,10 @@
+# Version of the local PreWater import package.
+name = "sandy_plains"
+kind = "map"
+title = "Sandy Plains"
+game = "3u"
+version = "1.0.0"
+requires_core = "6.0.1"
+requires = []
+profile = "prewater"
+folder = 40

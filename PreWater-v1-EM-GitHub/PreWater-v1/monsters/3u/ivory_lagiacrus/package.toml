@@ -1,0 +1,14 @@
+# Version of the local PreWater import package.
+name = "ivory_lagiacrus"
+kind = "monster"
+title = "Ivory Lagiacrus"
+game = "3u"
+version = "1.0.0"
+requires_core = "6.0.1"
+requires = []
+profile = "prewater"
+class = "Leviathan"
+code = "em046_01"
+
+[size]
+ivory_lagiacrus = [2648.58]

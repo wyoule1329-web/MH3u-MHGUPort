@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Camp Returns V5 · Offline builder</title>
+<style>
+*{box-sizing:border-box}body{background:#0a161c;color:#f5f4ed;font:16px/1.5 system-ui,sans-serif;margin:0}main{width:min(680px,92vw);margin:5vh auto}h1{font-size:clamp(28px,5vw,40px);letter-spacing:-1px;line-height:1.15;margin:10px 0}small{font-weight:bold;color:#ffc781;letter-spacing:.16em}p{margin:12px 0;color:#c5d2d6}code{display:block;background:#162b35;font-size:14px;border-radius:8px;overflow-wrap:anywhere;padding:12px;color:#9defd7}button{font:inherit;cursor:pointer;background:#65e5c1;border:0;color:#10252a;padding:10px 18px;font-weight:bold;border-radius:8px}button:disabled{opacity:.45;cursor:default}button:focus-visible,button:hover:enabled{outline:2px solid white;outline-offset:2px}#drop{margin-top:22px;border:1px dashed #65818b;padding:22px 12px;border-radius:12px;text-align:center;background:#102129}#drop.on{border-color:#65e5c1;background:#193942}#drop p{font-size:14px;margin-bottom:0}.row{display:flex;gap:12px;align-items:center;padding:12px 3px;border-bottom:1px solid #29414b}.row span{font:14px monospace;color:#9fb6be}.row b{flex:1;font-size:15px}.row em{font:14px system-ui;color:#93acb4}.row em.ok{color:#75eacc}.row em.bad{color:#ffac86}#actions{display:flex;align-items:center;justify-content:space-between;margin:20px 0;gap:10px}#reset{background:none;color:#b2cad3;font-size:14px;padding:8px}#status{font-size:14px;color:#ffcd90}footer{font-size:14px;color:#9db6bf;margin-top:24px}strong{color:#fafafa}@media(max-width:460px){.row{display:grid;grid-template-columns:105px 1fr;gap:4px}.row em{grid-column:2}.row b{font-size:14px}}
+</style>
+<main>
+<small>MH3U PORT &nbsp; / &nbsp; V4 → V5</small>
+<h1>Camp Returns</h1>
+<p>Close MHGU. Select one or more of the four files below from this folder in your installed V4 mod.</p>
+<code>romfs/nativeNX/loc/arc/stage/map_com/</code>
+<section id="drop"><button id="choose">Choose ARC files</button><input id="files" type="file" accept=".arc" multiple hidden><p>Or drop files here. Everything stays on your device.</p></section>
+<section id="list" aria-label="Map files"></section>
+<p role="status" id="status">Select all four for the complete update, or one for a smaller ZIP.</p>
+<div id="actions"><button id="save" disabled>Save V5 ZIP</button><button id="reset">Clear files</button></div>
+<p><strong>Install</strong> &nbsp; Back up your mod. Extract the ZIP into the folder containing <strong>MHGU Definitive Edition-MH3uPort</strong>, then merge and replace the matching files.</p>
+<footer>Only selected maps are included. The builder checks both input and output against the release and leaves your originals untouched.</footer>
+</main>
+<script>
+'use strict';
+const entries=Object.entries(DELTA_DATA).map(([path,m],i)=>({...m,path,name:path.split('/').pop(),title:['Tundra','Tower 3','Sandy Plains','Coastal Volcano'][i]}));
+const el=id=>document.getElementById(id),ready=new Map();
+for(const m of entries) {
+ const row=document.createElement('div');row.className='row';
+ row.innerHTML='<span>'+m.name+'</span><b>'+m.title+'</b><em>Waiting</em>';
+ el('list').append(row);m.indicator=row.lastChild;
+}
+const hex=bs=>Array.from(bs,v=>v.toString(16).padStart(2,'0')).join('');
+async function sum(bytes){return hex(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)))}
+async function patch(m,a){
+ const digest=await sum(a);
+ if(digest===m.output) return {data:a,state:'Already V5'};
+ if(digest!==m.input)throw Error('V4 mismatch');
+ const b=Uint8Array.from(m.blob.match(/../g),s=>parseInt(s,16)),at=m.index;
+ const view=new DataView(a.buffer,a.byteOffset,a.byteLength),size=view.getUint32(at+68,true),pos=view.getUint32(at+76,true),diff=b.length-size;
+ const out=new Uint8Array(a.length+diff);
+ out.set(a.subarray(0,pos));out.set(b,pos);out.set(a.subarray(pos+size),pos+b.length);
+ const dv=new DataView(out.buffer);dv.setUint32(at+68,b.length,true);
+ for(let k=at+80;k<12+80*view.getUint16(6,true);k+=80)dv.setUint32(k+76,view.getUint32(k+76,true)+diff,true);
+ if(await sum(out)!==m.output)throw Error('Check failed');
+ return {data:out,state:'Verified'};
+}
+const table=Uint32Array.from({length:256},(_,v)=>{for(let k=0;k<8;k++)v=(v>>>1)^((v&1)?0xedb88320:0);return v>>>0});
+function crc(a){let n=-1;for(let i=0;i<a.length;i++)n=table[(n^a[i])&255]^(n>>>8);return (n^-1)>>>0}
+function zip(rows){
+ const data=[],directory=[];let pos=0,cd=0;
+ for(const [m,raw] of rows){
+  const name=new TextEncoder().encode('MHGU Definitive Edition-MH3uPort/'+m.path);
+  const file=new Uint8Array(30+name.length),f=new DataView(file.buffer);
+  f.setUint32(0,0x04034b50,true);f.setUint16(4,20,true);f.setUint16(12,((2026-1980)<<9)|(12<<5)|21,true);
+  f.setUint32(14,crc(raw),true);f.setUint32(18,raw.length,true);f.setUint32(22,raw.length,true);f.setUint16(26,name.length,true);file.set(name,30);
+  const dir=new Uint8Array(46+name.length),d=new DataView(dir.buffer);
+  d.setUint32(0,0x02014b50,true);d.setUint16(4,20,true);dir.set(file.subarray(4,30),6);d.setUint32(42,pos,true);dir.set(name,46);
+  directory.push(dir);cd+=dir.length;data.push(file,raw);pos+=file.length+raw.length;
+ }
+ const end=new Uint8Array(22),e=new DataView(end.buffer);
+ e.setUint32(0,0x06054b50,true);e.setUint16(8,directory.length,true);e.setUint16(10,directory.length,true);e.setUint32(12,cd,true);e.setUint32(16,pos,true);
+ return new Blob([...data,...directory,end],{type:'application/zip'});
+}
+let busy=false;
+function mark(m,msg,cls=''){m.indicator.textContent=msg;m.indicator.className=cls}
+function clearFiles(){ready.clear();for(const m of entries)mark(m,'Waiting');el('save').disabled=true;el('save').textContent='Save V5 ZIP';el('status').textContent='Select all four for the complete update, or one for a smaller ZIP.'}
+async function load(files){
+ if(busy||!files.length)return;
+ busy=true;clearFiles();el('choose').disabled=el('reset').disabled=true;
+ el('status').textContent='Checking local files…';
+ let bad=false;
+ try{
+ for(const file of files){
+  const m=entries.find(m=>m.name===file.name.toLowerCase());
+  if(!m){bad=true;continue}
+  try{
+   if(file.size>14000000)throw Error('V4 mismatch');
+   if(ready.has(m))throw Error('Duplicate file');
+   mark(m,'Checking…');
+   const result=await patch(m,new Uint8Array(await file.arrayBuffer()));
+   ready.set(m,result.data);mark(m,result.state,'ok');
+  }catch(e){bad=true;mark(m,e.message,'bad')}
+ }
+ if(bad||!ready.size){el('status').textContent='Choose only the listed ARC files from the working V4 mod. Each selection replaces the previous one.';ready.clear();return}
+ el('save').disabled=false;
+ el('save').textContent='Save V5 ZIP · '+(Array.from(ready.values()).reduce((tot,a)=>tot+a.length,0)/1048576).toFixed(1)+' MB';
+ el('status').textContent=ready.size===4?'All four maps verified. Ready for installation.':'Verified '+ready.size+' of 4 maps. Only those maps will be included.';
+ }finally{busy=false;el('choose').disabled=el('reset').disabled=false}
+}
+el('reset').onclick=clearFiles;
+el('choose').onclick=()=>el('files').click();
+el('files').onchange=e=>{const files=Array.from(e.target.files);e.target.value='';load(files)};
+for(const type of ['dragover','dragleave','drop'])el('drop').addEventListener(type,e=>{e.preventDefault();el('drop').classList.toggle('on',type==='dragover');if(type==='drop')load(Array.from(e.dataTransfer.files))});
+el('save').onclick=()=>{
+ if(!ready.size||busy)return;
+ const rows=entries.filter(m=>ready.has(m)).map(m=>[m,ready.get(m)]),url=URL.createObjectURL(zip(rows));
+ const a=document.createElement('a');a.href=url;a.download='CampReturns-V5'+(rows.length===4?'':'-'+rows.map(([m])=>m.name.slice(0,3)).join('-'))+'.zip';
+ document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
+};
+if(!globalThis.crypto?.subtle){el('status').textContent='Extract the HTML and open it locally in a current Chrome, Edge or Firefox browser.';el('choose').disabled=true}
+</script></html>

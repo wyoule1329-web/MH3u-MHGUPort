@@ -1,0 +1,71 @@
+name: Bug report
+description: Something in the mod does not work, crashes, or differs from MH4U
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks! Never attach game files (arcs, saves, dumps). Logs and screenshots are fine."
+  - type: dropdown
+    id: release
+    attributes:
+      label: Release
+      description: With the installer, the release it shows at the top. By hand, the one in the all-in-one zip's name.
+      # tools/release.py puts each new release first
+      options: ["6.0.1", "6.0.0", "5.0.0", "4.1.1", "4.1.0", "4.0.2", "4.0.1", "4.0.0", "3.1.1", "3.1.0", "3.0.0", "2.0.0", "Older or not sure"]
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How you installed it
+      options: [With the installer, By hand (the all-in-one zip)]
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where you play
+      options: [Ryujinx, Yuzu / Eden, Switch (Atmosphère), MHGU PC Recomp, Other emulator / platform]
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Solo or online
+      options: [Solo, Online (everyone has the same release and monsters), Online (not sure about the others')]
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What happened
+      description: The quest and monster, what you did, what happened, and what you expected (what MH4U does, if you know).
+    validations:
+      required: true
+  - type: textarea
+    id: human_note
+    attributes:
+      label: Human note
+      description: >-
+        Written by you, never by an AI: a few lines in your own words (how often it happens, what you tried, how sure
+        you are). Anything an AI wrote goes in AI notes, the last field.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: >-
+        Attach the log of the session (drag the file here).
+        Ryujinx: File > Open Logs Folder, the newest file.
+        Yuzu / Eden: File > Open the emulator's folder (yuzu / Eden Folder), then log/, the newest .txt.
+        Other: any log it writes. Screenshots or a clip help for anything visual.
+    validations:
+      required: true
+  - type: textarea
+    id: ai_notes
+    attributes:
+      label: AI notes
+      description: >-
+        Only if an AI wrote or analysed anything for this report: everything it wrote, as it wrote it. Nothing an AI
+        wrote goes in the fields above.

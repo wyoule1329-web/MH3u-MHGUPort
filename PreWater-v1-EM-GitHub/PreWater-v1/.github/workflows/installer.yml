@@ -1,0 +1,302 @@
+name: Installer
+
+# MHGU Definitive Edition Installer (installer/): built from code only, no game data (the mod's releases are made by
+# tools/release.py on the machine with the dumps).
+#   tests        every push / PR touching installer/: cargo fmt, cargo test, the catalogs, the end-to-end CLI test
+#                (installer/tests/cli_test.py, a fake release of dummy files) on Linux and Windows
+#   version      v* tags (and by hand): the installer's version, which a tag must match. The builds start from it
+#                at once: the tests run beside them, and only the release waits for them
+#   build-exe    installer/packaging/build.py --exe in an Arch Linux container (the editor's toolchain), one job per
+#                arch, side by side: MHGU-Definitive-Edition-Installer-<v>-x86_64.exe (mingw-w64), -arm64.exe
+#                (llvm-mingw)
+#   build-appimage   the same with --appimage: -x86_64.AppImage and -arm64.AppImage (zig, glibc 2.28, type 2
+#                runtime)
+#   windows      each shipped .exe started on Windows (x86_64, and Windows 11 on ARM) once the .exe builds are done:
+#                it opens its window and draws it into a PNG, then quits
+#   linux        each shipped AppImage started on Linux (x86_64, aarch64) once the AppImage builds are done:
+#                --version, then its window drawn into PNGs with the system's fonts, with a fontconfig without fonts,
+#                and without fontconfig (its own fonts)
+#   release      a tag: SHA256SUMS-<v> of the four files (each build job writes the sums of its own file only), then
+#                a DRAFT release "MHGU Definitive Edition <v>" with the files, Latest once published
+#                (GitHub's default: the newest version); tools/release.py publish adds the mod's zip and
+#                manifest.json and its text (NOTES.md). The installer tells its own files and the mod's by their
+#                names (source.rs installer_releases, installable)
+
+on:
+  push:
+    branches: ["**"]
+    tags: ["v*"]               # (GitHub does not evaluate path filters for tag pushes)
+    paths: ["installer/**", ".github/workflows/installer.yml"]
+  pull_request:
+    paths: ["installer/**", ".github/workflows/installer.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    env:
+      CARGO_PROFILE_DEV_DEBUG: line-tables-only   # no full debug info: a smaller, faster test build
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Linux libraries
+        if: runner.os == 'Linux'
+        run: sudo apt-get install -y -q libxkbcommon-dev gettext
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: installer
+      - name: Format
+        if: runner.os == 'Linux'
+        run: cargo fmt --manifest-path installer/Cargo.toml --all --check
+      - name: Catalogs
+        if: runner.os == 'Linux'
+        run: python3 installer/tools/i18n.py --check
+      - name: Unit tests
+        run: cargo test --manifest-path installer/Cargo.toml --workspace --locked
+      - name: End to end (command line, fake release)
+        run: |
+          cargo build --manifest-path installer/Cargo.toml -p mhgu-de-core --bin mhgu-de-cli --locked
+          python installer/tests/cli_test.py
+
+  version:
+    if: github.ref_type == 'tag' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    outputs:
+      ver: ${{ steps.ver.outputs.ver }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Version
+        id: ver
+        run: |
+          ver=$(sed -n 's/^version = "\(.*\)"/\1/p' installer/Cargo.toml | head -1)
+          if [ "$GITHUB_REF_TYPE" = tag ] && [ "$GITHUB_REF_NAME" != "v$ver" ]; then
+            echo "::error::tag $GITHUB_REF_NAME does not match installer/Cargo.toml version $ver"
+            exit 1
+          fi
+          echo "ver=$ver" >> "$GITHUB_OUTPUT"
+
+  build-exe:
+    needs: version
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { arch: x86_64, target: x86_64-pc-windows-gnu, pkgs: mingw-w64-gcc }
+          - { arch: arm64, target: aarch64-pc-windows-gnullvm, pkgs: '' }
+    runs-on: ubuntu-latest
+    container: archlinux:base-devel
+    env:
+      VER: ${{ needs.version.outputs.ver }}
+      # the arm64 .exe's toolchain (clang, lld, llvm-windres for aarch64-pc-windows-gnullvm), pinned by release and
+      # checksum (as MHGU_Editor's release.yml)
+      LLVM_MINGW_URL: https://github.com/mstorsjo/llvm-mingw/releases/download/20261020/llvm-mingw-20261020-ucrt-ubuntu-22.04-x86_64.tar.xz
+      LLVM_MINGW_SHA256: 55064b60b991a1e1e8090b8c2f84e82b22cfe5903d12c159d65064cf5e8ae335
+    steps:
+      - name: Toolchain
+        run: |
+          pacman -Syu --noconfirm --needed git rustup python cargo-about ${{ matrix.pkgs }}
+          rustup default stable
+          rustup target add ${{ matrix.target }}
+          echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"
+      - uses: actions/checkout@v4
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: installer
+          key: exe-${{ matrix.arch }}     # the matrix's jobs share one job id: one cache each
+      - name: llvm-mingw
+        if: matrix.arch == 'arm64'
+        # it stays off PATH: build.py puts it there for the arm64 .exe only
+        run: |
+          curl -fsSL -o "$RUNNER_TEMP/llvm-mingw.tar.xz" "$LLVM_MINGW_URL"
+          echo "$LLVM_MINGW_SHA256  $RUNNER_TEMP/llvm-mingw.tar.xz" | sha256sum -c -
+          mkdir "$RUNNER_TEMP/llvm-mingw"
+          tar -xJf "$RUNNER_TEMP/llvm-mingw.tar.xz" -C "$RUNNER_TEMP/llvm-mingw" --strip-components=1
+          echo "LLVM_MINGW=$RUNNER_TEMP/llvm-mingw" >> "$GITHUB_ENV"
+      - name: Build
+        run: python installer/packaging/build.py --exe --arch ${{ matrix.arch }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MHGU-Definitive-Edition-Installer-${{ env.VER }}-exe-${{ matrix.arch }}
+          path: installer/dist/MHGU-Definitive-Edition-Installer-${{ env.VER }}-${{ matrix.arch }}.exe
+          if-no-files-found: error
+          retention-days: 1
+
+  build-appimage:
+    needs: version
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # AppImage type 2 runtimes, pinned by release and checksum (as MHGU_Editor's release.yml)
+          - arch: x86_64
+            target: x86_64-unknown-linux-gnu
+            runtime_env: APPIMAGE_RUNTIME
+            runtime_url: https://github.com/AppImage/type2-runtime/releases/download/20251108/runtime-x86_64
+            runtime_sha256: 2fca8b443c92510f1483a883f60061ad09b46b978b2631c807cd873a47ec260d
+          - arch: arm64
+            target: aarch64-unknown-linux-gnu
+            runtime_env: APPIMAGE_RUNTIME_ARM64
+            runtime_url: https://github.com/AppImage/type2-runtime/releases/download/20251108/runtime-aarch64
+            runtime_sha256: 00cbdfcf917cc6c0ff6d3347d59e0ca1f7f45a6df1a428a0d6d8a78664d87444
+    runs-on: ubuntu-latest
+    container: archlinux:base-devel
+    env:
+      VER: ${{ needs.version.outputs.ver }}
+    steps:
+      - name: Toolchain
+        run: |
+          pacman -Syu --noconfirm --needed git rustup zig cargo-zigbuild squashfs-tools python python-fonttools \
+            cargo-about
+          rustup default stable
+          rustup target add ${{ matrix.target }}
+          echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"
+      - uses: actions/checkout@v4
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: installer
+          key: appimage-${{ matrix.arch }}
+      - name: AppImage runtime
+        run: |
+          curl -fsSL -o "$RUNNER_TEMP/runtime" "${{ matrix.runtime_url }}"
+          echo "${{ matrix.runtime_sha256 }}  $RUNNER_TEMP/runtime" | sha256sum -c -
+          echo "${{ matrix.runtime_env }}=$RUNNER_TEMP/runtime" >> "$GITHUB_ENV"
+      - name: Build
+        run: python installer/packaging/build.py --appimage --arch ${{ matrix.arch }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MHGU-Definitive-Edition-Installer-${{ env.VER }}-appimage-${{ matrix.arch }}
+          path: installer/dist/MHGU-Definitive-Edition-Installer-${{ env.VER }}-${{ matrix.arch }}.AppImage
+          if-no-files-found: error
+          retention-days: 1
+
+  windows:
+    needs: [version, build-exe]
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { arch: x86_64, os: windows-latest }
+          - { arch: arm64, os: windows-11-arm }
+    runs-on: ${{ matrix.os }}
+    env:
+      VER: ${{ needs.version.outputs.ver }}
+      EXE: dist/MHGU-Definitive-Edition-Installer-${{ needs.version.outputs.ver }}-${{ matrix.arch }}.exe
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: MHGU-Definitive-Edition-Installer-${{ needs.version.outputs.ver }}-exe-${{ matrix.arch }}
+          path: dist
+      - name: Start the .exe
+        run: |
+          test "$("$EXE" --version | tr -d '\r')" = "$VER"
+          MHGU_DE_SNAPSHOT=window.png timeout 180 "$EXE"
+          test -s window.png
+          # the Start Menu shortcut it wrote at start (gui/src/desktop.rs)
+          test -s "$(cygpath "$APPDATA")/Microsoft/Windows/Start Menu/Programs/MHGU Definitive Edition Installer.lnk"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: windows-${{ matrix.arch }}-window-${{ needs.version.outputs.ver }}
+          path: window.png
+          if-no-files-found: ignore
+          retention-days: 3
+
+  linux:
+    needs: [version, build-appimage]
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { arch: x86_64, os: ubuntu-latest }
+          - { arch: arm64, os: ubuntu-24.04-arm }
+    runs-on: ${{ matrix.os }}
+    env:
+      VER: ${{ needs.version.outputs.ver }}
+      APP: dist/MHGU-Definitive-Edition-Installer-${{ needs.version.outputs.ver }}-${{ matrix.arch }}.AppImage
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: MHGU-Definitive-Edition-Installer-${{ needs.version.outputs.ver }}-appimage-${{ matrix.arch }}
+          path: dist
+      - name: Start the AppImage
+        # the runner has no FUSE: the runtime unpacks it instead of mounting it
+        run: |
+          chmod +x "$APP"
+          test "$(APPIMAGE_EXTRACT_AND_RUN=1 "$APP" --version)" = "$VER"
+      - name: Open the window (system fonts, a fontconfig without fonts, no fontconfig)
+        # under Xvfb, each start draws its window into a PNG, then quits. Without system fonts the window takes the
+        # AppImage's own (installer/gui/src/fonts.rs): an empty fontconfig (in Chinese, the CJK fonts), then
+        # libfontconfig itself hidden behind /dev/null
+        run: |
+          set -o pipefail
+          sudo apt-get update -q
+          sudo apt-get install -y -q xvfb libfontconfig1 fonts-dejavu-core libegl1 libegl-mesa0 libgl1 libglx-mesa0 \
+            libgl1-mesa-dri libxkbcommon-x11-0 libxcursor1 libxi6
+          Xvfb :99 -screen 0 1280x800x24 &
+          export DISPLAY=:99
+          sleep 3
+          shot() {  # <name> [VAR=value ...]: the window drawn into <name>.png, its output in <name>.log
+            n=$1
+            shift
+            env "$@" APPIMAGE_EXTRACT_AND_RUN=1 MHGU_DE_SNAPSHOT="$PWD/$n.png" timeout 180 "$APP" 2>&1 | tee "$n.log"
+            test -s "$n.png"
+          }
+          shot system-fonts
+          if grep -q 'the bundled fonts' system-fonts.log; then
+            echo "::error::the bundled fonts with the system's"
+            exit 1
+          fi
+          printf '<fontconfig></fontconfig>\n' > "$RUNNER_TEMP/empty.conf"
+          shot fontconfig-without-fonts FONTCONFIG_FILE="$RUNNER_TEMP/empty.conf" LANGUAGE=zh_TW
+          grep -q 'fontconfig has no font, the bundled fonts' fontconfig-without-fonts.log
+          lib=$(ldconfig -p | awk '/libfontconfig\.so\.1 /{print $NF; exit}')
+          sudo mount --bind /dev/null "$lib"
+          shot no-fontconfig
+          grep -q 'no fontconfig, the bundled fonts' no-fontconfig.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: linux-${{ matrix.arch }}-window-${{ needs.version.outputs.ver }}
+          path: "*.png"
+          if-no-files-found: ignore
+          retention-days: 3
+
+  release:
+    needs: [version, tests, windows, linux]
+    if: github.ref_type == 'tag'
+    runs-on: ubuntu-latest
+    env:
+      VER: ${{ needs.version.outputs.ver }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: MHGU-Definitive-Edition-Installer-${{ needs.version.outputs.ver }}-*
+          path: dist
+          merge-multiple: true
+      - name: Checksums
+        # build.py's format ("<sha256>  <name>"); the installer's self-update finds its file by name (selfupdate.rs)
+        run: |
+          cd dist
+          test "$(ls *"$VER"* | wc -l)" = 4
+          sha256sum *"$VER"* > "SHA256SUMS-$VER"
+          cat "SHA256SUMS-$VER"
+      - name: Draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --draft --verify-tag \
+            --title "MHGU Definitive Edition $VER" --notes "Release text and the mod's files: tools/release.py publish" \
+            dist/*"$VER"*

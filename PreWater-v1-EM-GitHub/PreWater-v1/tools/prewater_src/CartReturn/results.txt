@@ -1,0 +1,7 @@
+MHGU qnpc002 run cycle 410.627 units, 75 frames. Model radius 136.69. Drop clip 89 frames, no net root displacement.
+Conservative offline sweep -410.6 to 821.3 units. Sampling bound 537 placements per camp.
+Tundra  X -800 Z 500  floor 17.63  heading 100.0 deg  |  minimum wall 205.7  nearest box 727.2  object 727.2  gate edge 3875.3
+Tower 3  X -252 Z 164  floor 1.00  heading 0.0 deg  |  minimum wall 226.2  nearest box 1215.1  object 1215.1  gate edge 737.0
+Sandy Plains  X -485 Z -345  floor -223.13  heading 255.0 deg  |  minimum wall 254.6  nearest box 585.5  object 585.5  gate edge 973.2
+Coastal Volcano  X -620 Z 570  floor -6.70  heading 180.0 deg  |  minimum wall 247.2  nearest box 671.0  object 375.0  gate edge 770.3
+PASS. One camp SIS change per map. Quest starts and return placement share the revised transform. Exits, room arrivals, interactables, other resources and V4 courier data preserved. Restore ZIP matches V4 byte for byte.

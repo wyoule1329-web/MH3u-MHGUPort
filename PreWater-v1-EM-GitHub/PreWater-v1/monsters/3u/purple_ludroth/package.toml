@@ -1,0 +1,11 @@
+# Version of the local PreWater import package.
+name = "purple_ludroth"
+kind = "monster"
+title = "Purple Ludroth"
+game = "3u"
+version = "1.0.0"
+requires_core = "6.0.1"
+requires = []
+profile = "prewater"
+class = "Leviathan"
+code = "em047_13"

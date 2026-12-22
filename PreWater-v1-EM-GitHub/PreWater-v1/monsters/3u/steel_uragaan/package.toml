@@ -1,0 +1,11 @@
+# Version of the local PreWater import package.
+name = "steel_uragaan"
+kind = "monster"
+title = "Steel Uragaan"
+game = "3u"
+version = "1.0.0"
+requires_core = "6.0.1"
+requires = ["coastal_volcano"]
+profile = "prewater"
+class = "Brute Wyvern"
+code = "em045_12"

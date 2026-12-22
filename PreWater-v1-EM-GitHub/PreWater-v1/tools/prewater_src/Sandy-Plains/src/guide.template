@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sandy Plains · G★1 Field Guide</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#f8f2e4;color:#242922;font:16px/1.53 system-ui,sans-serif}main{max-width:1060px;margin:auto;padding:30px 26px 75px}header{background:#163b39;display:flex;align-items:stretch;color:#fff5df;border-radius:15px;overflow:hidden}header div{padding:25px 30px;flex:1}header img{width:47%;object-fit:cover}h1,h2{font-family:Georgia,serif;margin:0;line-height:1.14}h1{font-size:clamp(38px,6vw,62px);margin:10px 0}h2{font-size:29px;margin:25px 0 12px}small{color:#a3481c;letter-spacing:1.6px;font-weight:750;text-transform:uppercase;font-size:12px}header small{color:#eeca80}p{margin:9px 0 13px}.grid{display:grid;grid-template-columns:46% 1fr;gap:26px;align-items:start}#atlas{position:relative;background:#1c3333;border-radius:12px;overflow:hidden}#atlas img{display:block;width:100%;opacity:.92}#atlas button{position:absolute;transform:translate(-50%,-50%);width:13%;height:11%;background:transparent;border:2px solid transparent;border-radius:50%}#atlas button.active,#atlas button:hover{border-color:#ffda72;box-shadow:0 0 0 3px #19282270,0 0 18px #ffda72}button{cursor:pointer;font:inherit;font-weight:700;color:inherit;background:#fff9ee;border:1px solid #cbbfa6;border-radius:8px;padding:6px 12px;min-width:38px}button.active,button:hover{background:#1c4b49;color:white}#pick,#links{display:flex;flex-wrap:wrap;gap:5px;margin:9px 0}#area{background:#fffcf5;border:1px solid #e1d7bf;padding:20px;border-radius:12px}#area h2{margin:0 0 8px}#area img{float:right;width:30%;margin:0 0 8px 10px;padding:5px;border-radius:8px;background:#1c3333}section{clear:both;border-top:1px solid #d8ceb6;padding:10px 0}section p{font-size:14px;margin:3px 0 0}section span{color:#884321;font-size:14px}li{margin-bottom:6px}code{font-size:14px;overflow-wrap:anywhere;background:#eee4d1;padding:1px 3px}.views{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}figure{margin:0}figure img{width:100%;border-radius:8px}figcaption,.note{font-size:14px;color:#5e574a}.note{margin-top:12px}details{border-top:1px solid #cbbfa6;padding:16px 0;margin-top:18px}summary{font-weight:700;cursor:pointer}a{color:#1c4b49}@media(max-width:740px){main{padding:12px}header{display:block}header img{width:100%;max-height:185px;display:block}header div{padding:18px}.grid,.views{grid-template-columns:1fr;gap:14px}.views img{max-height:220px;object-fit:cover}} 
+</style>
+<main>
+<header><div><small>MHGU · Hunters’ Pub · G★1</small><h1>Sandy Plains</h1><b>Harvest Tour &nbsp; / &nbsp; 50 minutes</b><p>Take a Paw Pass Ticket from the blue supply box as soon as you arrive. Deliver one to the red box when you’re ready to leave.</p></div><img alt="Offline render of camp with its blue chest and red delivery box" src="@pica@"></header>
+<h2>Install over Lucent v5</h2>
+<ol><li>Close the game and back up your working mod folder.</li><li>Extract <code>Sandy-Plains-G1-update.zip</code> into the directory containing <code>MHGU Definitive Edition-MH3uPort</code>. Merge the matching folder and allow replacement of <code>exefs/subsdk1</code> and <code>romfs/nativeNX/mhgu_de/tundra.bin</code>. Keep a single copy of the mod enabled.</li><li>Open the Hunters’ Pub G★1 board and select <strong>Harvest Tour: Sandy Plains</strong>. Quest 11199 follows the regular G★1 Desert tour unlock. The first supply group contains four maps, four Paw Pass Tickets and four stacks of two Cool Drinks.</li></ol>
+<h2>Routes and gathering</h2>
+<p>Choose an area to see exits, small monsters and gathering odds. Numbers match the MH3U player map. The camp drop to Area 7 is one way. Return through Area 2 and Area 1.</p>
+<div class="grid"><div><div id="atlas"><img src="@WHOLE@" alt="MH3U daytime Sandy Plains map"></div><nav id="pick" aria-label="Choose area"></nav><p class="note">Each random group lists possible locations. The roll selects a loot pool, then the percentages within that pool determine the item. The active locations can change.</p></div><article id="area" aria-live="polite"></article></div>
+<h2>First run checks</h2>
+<p>Try a quick ticket delivery first. For a longer loop, go from camp to 1 → 4 → 5 → 9 → 10 → 11 → 7 → 2 → 1 → camp. Check the mining point in Area 4 and take a pickaxe and bug net into Area 6.</p>
+<div class="views"><figure><img src="@pic04@" alt="Rocky path"><figcaption>Area 4 · Rock corridor</figcaption></figure><figure><img src="@pic07@" alt="Sand dunes"><figcaption>Area 9 · Open sand</figcaption></figure><figure><img src="@pic11@" alt="Cave floor"><figcaption>Area 6 · Cavern</figcaption></figure></div>
+<p class="note">Images are offline renders. Final lighting, terrain movement, gathering prompts and quest completion still need an in-game check.</p>
+<details open><summary>What changed for MHGU</summary>
+<p>The tour uses MH3U’s daytime stage, 39 directed exits, 18 fixed nodes and 12 random groups across 40 candidate positions. The Area 10 sand drop has a smaller trigger near its lip, and the return from 11 to 7 lands on the upper ledge. The port uses GU lighting, ambient sounds and gathering models. The original sand collapse, fishing, stolen-item recovery and breakable scenery are outside this build.</p>
+<p>MH3U quest 11603 names Jaggi and Altaroth. Their counts and positions are custom. This tour has no large-monster intruder. The Paw Pass Ticket is available immediately.</p>
+<p>Six item names differ in GU. Heavy and Hard Armor Spheres replace their abbreviated counterparts. King Cactus replaces Cactus Flower, Mystery Bone replaces Bone, Fossilized Bone replaces Golden Bone, and Stinkhopper replaces Bughopper. The guide shows the items in this build.</p></details>
+<details><summary>Restore your previous build</summary><p>Close the game. Restore the folder you backed up, or merge <code>Sandy-Plains-restore-v5.zip</code> over the same mod. The restore ZIP returns the two shared files to v5. It leaves 115 unused, tour-specific files. Their paths are in <code>new-files.txt</code> in the tools ZIP. A clean v5 folder removes them as well.</p></details>
+<script>
+const rooms=@DATA@,q=id=>document.getElementById(id),nameOf=i=>i?'Area '+i:'Camp'
+function button(i,root,pin=false){
+ const b=document.createElement('button')
+ b.title=nameOf(i); b.setAttribute('aria-label',nameOf(i)); b.dataset.room=i
+ if(pin){b.style.left=rooms[i].x+'%';b.style.top=rooms[i].y+'%'}else b.textContent=i||'Camp'
+ b.onclick=()=>show(i);root.append(b)
+}
+rooms.forEach((r,i)=>{button(i,q('atlas'),true);button(i,q('pick'))})
+function show(i){
+ const r=rooms[i]
+ q('area').innerHTML='<img src="'+r.art+'" alt="Exit map for '+nameOf(i)+'"><small>Field notes</small><h2>'+nameOf(i)+'</h2><b>Exits</b><div id="links"></div><p>'+(i?(r.mobs||'No small monsters placed'):'The blue supply box sits downhill from the red delivery box and tent.')+'</p>'+r.items.map(([n,t,l])=>'<section><b>'+n+'</b> <span> · '+t+'</span><p>'+l+'</p></section>').join('')
+ r.edges.forEach(j=>button(j,q('links')))
+ document.querySelectorAll('button').forEach(b=>{const on=+b.dataset.room===i;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on)})
+}
+show(0)
+</script></main></html>

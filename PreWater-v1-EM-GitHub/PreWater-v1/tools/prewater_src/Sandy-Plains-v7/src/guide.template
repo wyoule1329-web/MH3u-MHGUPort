@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sandy Plains · Hunting Guide · v5</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#f8f2e4;color:#242922;font:16px/1.53 system-ui,sans-serif}main{max-width:1060px;margin:auto;padding:30px 26px 75px}header{background:#163b39;display:flex;align-items:stretch;color:#fff5df;border-radius:15px;overflow:hidden}header div{padding:25px 30px;flex:1}header img{width:47%;object-fit:cover}h1,h2{font-family:Georgia,serif;margin:0;line-height:1.14}h1{font-size:clamp(38px,6vw,62px);margin:10px 0}h2{font-size:29px;margin:25px 0 12px}small{color:#a3481c;letter-spacing:1.6px;font-weight:750;text-transform:uppercase;font-size:12px}header small{color:#eeca80}p{margin:9px 0 13px}.grid{display:grid;grid-template-columns:46% 1fr;gap:26px;align-items:start}#atlas{position:relative;background:#1c3333;border-radius:12px;overflow:hidden}#atlas img{display:block;width:100%;opacity:.92}#atlas button{position:absolute;transform:translate(-50%,-50%);width:13%;height:11%;background:transparent;border:2px solid transparent;border-radius:50%}#atlas button.active,#atlas button:hover{border-color:#ffda72;box-shadow:0 0 0 3px #19282270,0 0 18px #ffda72}button{cursor:pointer;font:inherit;font-weight:700;color:inherit;background:#fff9ee;border:1px solid #cbbfa6;border-radius:8px;padding:6px 12px;min-width:38px}button.active,button:hover{background:#1c4b49;color:white}#pick,#links,#stars{display:flex;flex-wrap:wrap;gap:5px;margin:9px 0}#area{background:#fffcf5;border:1px solid #e1d7bf;padding:20px;border-radius:12px}#area h2{margin:0 0 8px}#area img{float:right;width:30%;margin:0 0 8px 10px;padding:5px;border-radius:8px;background:#1c3333}section{clear:both;border-top:1px solid #d8ceb6;padding:10px 0}section p{font-size:14px;margin:3px 0 0}section span{color:#884321;font-size:14px}li{margin-bottom:6px}code{font-size:14px;overflow-wrap:anywhere;background:#eee4d1;padding:1px 3px}.views{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}figure{margin:0}figure img{width:100%;border-radius:8px}figcaption,.note{font-size:14px;color:#5e574a}.note{margin-top:12px}details{border-top:1px solid #cbbfa6;padding:16px 0;margin-top:18px}summary{font-weight:700;cursor:pointer}a{color:#1c4b49}@media(max-width:740px){main{padding:12px}header{display:block}header img{width:100%;max-height:185px;display:block}header div{padding:18px}.grid,.views{grid-template-columns:1fr;gap:14px}.views img{max-height:220px;object-fit:cover}} 
+.hunt{border-radius:12px;background:#fffaf0;padding:18px 20px;border:1px solid #e5d7b8}.hunt h3{font:700 23px Georgia;margin:6px 0 12px}.hunt b{color:#173f3c}.hunt button{margin-top:9px}#prediction{border-left:4px solid #b5682b;padding:8px 14px;margin-bottom:12px;background:#f7eedc}select{max-width:100%;font:inherit;color:#173f3c;border:1px solid #bdaf94;background:white;padding:7px;border-radius:6px}#prediction p{margin:6px 0}#prediction small{letter-spacing:1px}
+</style>
+<main>
+<header><div><small>MHGU · Hunters’ Pub · Field guide · v5</small><h1>Sandy Plains</h1><b>15 hunts and a G★1 Harvest Tour</b><p>Daylight returns to the plains. The sand still gets hot in Areas 8, 9 and 10. Pick up Cool Drinks at camp before crossing.</p></div><img alt="Offline render of camp with its blue chest and red delivery box" src="@pica@"></header>
+<h2>Update your existing mod</h2>
+<ol><li>Close MHGU and back up your save and <code>MHGU Definitive Edition-MH3uPort</code>.</li><li>Extract <code>SandyPlainsV5.zip</code> into the directory containing that folder. If using the four smaller downloads instead, extract <strong>each</strong> into that same directory. Merge matching folders and replace files. Keep one copy of the mod enabled.</li><li>On the Hunters’ Pub G★1 board, choose <strong>Harvest Tour: Sandy Plains</strong> after Tundra. The blue box has four maps, four Paw Pass Tickets and four stacks of two Cool Drinks at the start. Return a ticket to the red box to end the tour.</li></ol>
+<h2>Choose a hunt</h2>
+<p>Each hunt starts at camp with 50 minutes and three faints. Both Diablos hunts include a horn break subquest. Select a starting area to see where the monster may go next.</p>
+<nav id="stars" aria-label="Filter by rank"></nav><div id="huntlist" class="views"></div>
+<p class="note">The starting areas are choices for this port. MH3U marks destinations and weights read from the Wii U game. Adapted Dunes marks Definitive route choices matched to Sandy Plains habitats. Combat AI, stay times and movement animations use MHGU and Definitive. Hunger and injury can change the route.</p>
+<h2>Daylight and heat</h2>
+<p>The moving heat shimmer is off throughout Sandy Plains. The outdoor lighting uses MHGU’s daytime Dunes settings with brighter terrain and sky. Bloom and lens flare remain off.</p>
+<p>Take a Cool Drink from camp before heading into <strong>Areas 8, 9 and 10</strong>. These sand zones use the same heat setting as daytime Dunes. Check for Felynes in 8, Delex in 9 and Rhenoplos in 10. Tundra already has cold and very cold zones, so this update leaves its climate alone.</p>
+<div class="views"><figure><img src="@piclake@" alt="Distant shoreline beneath hills"><figcaption>Area 1 · Lake and hills</figcaption></figure><figure><img src="@pic05@" alt="Sandy floor near the bone piles"><figcaption>Area 5 · Bone piles</figcaption></figure><figure><img src="@pic10@" alt="Open cavern in Area 11"><figcaption>Area 11 · Underground passage</figcaption></figure></div>
+<p class="note">These are offline geometry previews. Game lighting and gathering objects are rendered separately. The Area 1 horizon is a static view rendered from the original Wii U landscape. The trees and slopes close to the player remain three-dimensional.</p>
+<h2>Finding the Area 3 exits</h2>
+<p>From camp, head through Areas 1 and 2 into 3. Follow the right-hand passage on the map to return to Area 2, or follow the northern path to Area 4. These are offline views looking out of Area 3.</p>
+<div class="views" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr))"><figure><img src="@pic3to2@" alt="Narrow uphill path with rocks on both sides"><figcaption>3 → 2 · East, up the rocky passage</figcaption></figure><figure><img src="@pic3to4@" alt="Open track between the fallen tree and the overhang"><figcaption>3 → 4 · North, past the fallen tree</figcaption></figure></div>
+<h2>Routes and gathering</h2>
+<p>Choose an area to see its exits, wildlife and gathering odds. Select the monster and the area it came from for its next destination odds. Counts show spawn points. Some monsters can respawn. Numbers match the MH3U player map. The camp drop to Area 7 is one way. Return through Area 2 and Area 1.</p>
+<div class="grid"><div><div id="atlas"><img src="@WHOLE@" alt="MH3U daytime Sandy Plains map"></div><nav id="pick" aria-label="Choose area"></nav><p class="note">Each random group lists possible locations. The roll selects a loot pool, then the percentages within that pool determine the item. The active locations can change.</p></div><div><div id="prediction"><label for="monster"><small>Track a monster</small></label><br><select id="monster"></select><div id="forecast" aria-live="polite"></div></div><article id="area" aria-live="polite"></article></div></div>
+<h2>Beneath the Dunes</h2><p>Look for Nibelsnarf in Area 9. Three false mounds appear in each of Areas 8, 9 and 10 on this quest alone. They use the camouflage model from MHGU with the local sand texture. The added mounds stay put and have no collision. The monster retains its own burrowing effects.</p>
+<h2>First run checks</h2>
+<p>Try a quick ticket delivery first. For a longer loop, go from camp to 1 → 4 → 5 → 9 → 10 → 11 → 7 → 2 → 1 → camp. Check the mining point in Area 4 and take a pickaxe and bug net into Area 6.</p>
+<div class="views"><figure><img src="@pic04@" alt="Rocky path"><figcaption>Area 4 · Rock corridor</figcaption></figure><figure><img src="@pic07@" alt="A false sand mound in Area 9"><figcaption>Area 9 · Nibelsnarf decoy</figcaption></figure><figure><img src="@pic11@" alt="Cave floor"><figcaption>Area 6 · Cavern</figcaption></figure></div>
+<p class="note">Images are offline renders. Final lighting, terrain movement, gathering prompts and quest completion still need an in-game check.</p>
+<details open><summary>What changed for MHGU</summary>
+<p>The tour uses MH3U’s daytime stage, 39 directed exits, 18 fixed nodes and 12 random groups across 40 candidate positions. Exit triggers now follow the elevation at each approach. The Area 10 sand drop starts at its lip. The return from 11 to 7 lands on clear ground east of the ruin. The update keeps the restored scenery, turns off bloom, limits the brightest terrain highlights and removes the Dunes rocks that appeared above the floor. Breakable props are shown intact and remain static. The port uses GU lighting, ambient sounds and gathering models. The original sand collapse, fishing, stolen-item recovery and destructible objects are outside this build.</p>
+<p>The first population in MH3U quest 11603 supplies 31 spawn points across nine species. Ground spawns follow the ported floor. Bnahabra keep their original flight heights. Delex uses the existing Definitive Edition port, built for a different desert quest. Its behavior here still needs an in-game test. This tour has no large-monster intruder. The Paw Pass Ticket is available immediately.</p>
+<p>Six item names differ in GU. Heavy and Hard Armor Spheres replace their abbreviated counterparts. King Cactus replaces Cactus Flower, Mystery Bone replaces Bone, Fossilized Bone replaces Golden Bone, and Stinkhopper replaces Bughopper. The guide shows the items in this build.</p></details>
+<details><summary>Restore your previous build</summary><p>Close the game and restore the folder you backed up. Restore the matching save if you saved after testing. The v5 update adds 15 hunt entries, so restore the whole backup to remove the added files.</p></details>
+<script>
+const rooms=@DATA@,q=id=>document.getElementById(id),nameOf=i=>i?'Area '+i:'Camp'
+function button(i,root,pin=false){
+ const b=document.createElement('button')
+ b.title=nameOf(i); b.setAttribute('aria-label',nameOf(i)); b.dataset.room=i
+ if(pin){b.style.left=rooms[i].x+'%';b.style.top=rooms[i].y+'%'}else b.textContent=i||'Camp'
+ b.onclick=()=>show(i);root.append(b)
+}
+rooms.forEach((r,i)=>{button(i,q('atlas'),true);button(i,q('pick'))})
+const hunts=@HUNTS@
+hunts.forEach((h,i)=>{
+ const card=document.createElement('div')
+ card.className='hunt'
+ card.dataset.rank=h.star
+ card.innerHTML='<small>G★'+h.star+' · '+h.name+'</small><h3>'+h.title+'</h3><b>'+h.z.toLocaleString('en-US')+'z</b> reward<br>'+h.fee.toLocaleString('en-US')+'z fee<br><span class="note">'+h.source+' routes</span><br>'
+ const jump=document.createElement('button')
+ jump.textContent='Find in Area '+h.start+' →'
+ jump.onclick=()=>{q('monster').value=i;show(h.start);q('prediction').scrollIntoView({block:'center'})}
+ card.append(jump);q('huntlist').append(card)
+ q('monster').add(new Option(h.name,i))
+})
+for(const rank of [0,1,2,3,4]){
+ const btn=document.createElement('button')
+ btn.textContent=rank?'G★'+rank:'All ranks'
+ btn.onclick=()=>{
+  document.querySelectorAll('#stars button').forEach(b=>{b.classList.toggle('active',b===btn);b.setAttribute('aria-pressed',b===btn)})
+  document.querySelectorAll('.hunt').forEach(c=>c.hidden=!!rank&&+c.dataset.rank!==rank)
+ }
+ q('stars').append(btn)
+ if(!rank)btn.click()
+}
+q('monster').onchange=()=>show(hunts[q('monster').value].start)
+function forecast(i){
+ const h=hunts[q('monster').value], paths=h.routes[i], dest=q('forecast')
+ dest.innerHTML='<p>Feeds in '+nameOf(h.meal)+' · Rests in '+nameOf(h.rest)+'</p>'
+ if(!paths){dest.innerHTML+='<b>'+nameOf(i)+' is outside its route.</b>';return}
+ const prev=document.createElement('select')
+ prev.setAttribute('aria-label','Previous monster area')
+ const odds=document.createElement('p')
+ if(paths.first)prev.add(new Option('First move','first'))
+ for(const k of Object.keys(paths))if(!isNaN(+k))prev.add(new Option('From '+nameOf(k),k))
+ prev.add(new Option('Other or unknown','other'))
+ if(prev.length>1)dest.append(prev)
+ dest.append(odds)
+ prev.onchange=()=>{odds.innerHTML='<b>Next move from '+nameOf(i)+'</b><br>'+paths[prev.value].map(([w,a])=>nameOf(a)+' · '+w+'%').join('<br>')}
+ prev.onchange()
+}
+function show(i){
+ forecast(i)
+ const r=rooms[i]
+ q('area').innerHTML='<img src="'+r.art+'" alt="Exit map for '+nameOf(i)+'"><small>Field notes</small><h2>'+nameOf(i)+'</h2><b>Exits</b><div id="links"></div><p>'+(i?(r.mobs||'No small monsters placed'):'The blue supply box sits downhill from the red delivery box and tent.')+'</p>'+r.items.map(([n,t,l])=>'<section><b>'+n+'</b> <span> · '+t+'</span><p>'+l+'</p></section>').join('')
+ r.edges.forEach(j=>button(j,q('links')))
+ document.querySelectorAll('button[data-room]').forEach(b=>{const on=+b.dataset.room===i;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on)})
+}
+show(hunts[0].start)
+</script></main></html>
