@@ -1,0 +1,10 @@
+{
+ "manifest_version": 3,
+ "id": "scrimas/mhgu-definitive-edition",
+ "version": "6.0.1",
+ "name": "MHGU Definitive Edition",
+ "authors": [
+  "Scrimas"
+ ],
+ "description": "Monster Hunter Generations Ultimate, the birthday opus we all deserved"
+}
