@@ -1,7 +1,7 @@
 # Version of the local PreWater import package.
 name = "great_baggi"
 kind = "monster"
-title = "Great Baggi"
+title = "Great Baggi and Baggi"
 game = "3u"
 version = "1.0.0"
 requires_core = "6.0.1"
@@ -9,6 +9,7 @@ requires = ["tundra"]
 profile = "prewater"
 class = "Bird Wyvern"
 code = "em085_02"
+companion_code = ["ems034_00"]
 
 [size]
 great_baggi = [797.31]

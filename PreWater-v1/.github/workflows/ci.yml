@@ -25,6 +25,8 @@ jobs:
           sudo apt-get install -y -q clang lld
           pip install -q numpy Pillow       # module/build.py imports tools/ui_icons.py
           python3 tools/ci_compile.py
+      - name: Test Tundra Baggi spawn and archive handling
+        run: python3 tools/test_prewater_baggi.py
       - name: Link PreWater ARM sections
         run: python3 module/build.py prewater em --compile-only
   windows:                                # the build also runs on Windows (CONTRIBUTING.md: MSYS2 toolchain)

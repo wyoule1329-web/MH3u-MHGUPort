@@ -15,7 +15,7 @@ from prewater import ROOT, require, tables
 # SHA-256 of the v1 sections in address order, with relocated names zeroed.
 REFERENCE = '3abe96ebf39237a0144a48a695fe05b8fc0c4347133be54579d731981948b2f6'
 
-# Fixed ABI of PreWater v1. (section, NSO virtual address, exact byte count).
+# Fixed ABI of PreWater v1. (section, offset after the NSO header, exact byte count).
 # Registration rows use module/port.h. Tally and shell order come from
 # PreviewFix/records.py and Subspecies/code9.py in tools/prewater_src.
 REGISTRY = ['em085_02', 'em044_01', 'em049_01', 'em046_01']
@@ -53,12 +53,15 @@ def layout():
 
 def sources(only=None):
     actors = {}
-    for key, spec in alloc.load()['prewater'].items():
-        directory = Path(paths.package_dir(key)) / 'module'
-        for actor in spec.get('actors', []):
-            require(actor not in actors, f'{actor} has multiple packages')
-            actors[actor] = directory / (actor + '.c')
-    require(set(actors) == {r[0] for r in layout()}, 'EM layout differs from allocations.toml')
+    packages = alloc.load()['prewater']
+    for field in ('actors', 'stage_actors'):
+        for key, spec in packages.items():
+            directory = Path(paths.package_dir(key)) / 'module'
+            for actor in spec.get(field, []):
+                require(actor not in actors, f'{actor} has multiple packages')
+                actors[actor] = directory / (actor + '.c')
+        if field == 'actors':
+            require(set(actors) == {r[0] for r in layout()}, 'EM layout differs from allocations.toml')
     if only:
         actors = {a: p for a, p in actors.items() if p.parents[1].name == only}
         require(actors, f'no EM sources for {only}')
@@ -114,6 +117,10 @@ def compile_em(folder, flags, only=None):
 
 def link(folder, flags):
     actors = compile_em(folder, flags)
+    # Tundra resolves small Baggi through a stage archive, outside the NSO.
+    import prewater_baggi
+    prewater_baggi.profile(folder)
+    del actors['ems034_00']
     rows = sorted(layout(), key=lambda r: r[2])
     lines = [
         'pw_request_done = 0x17a45c;',
@@ -171,6 +178,7 @@ def apply(core, compiled, allow_edits):
 def main(args, flags):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--compile-only', action='store_true', help='link the EM sections without a local game')
+    parser.add_argument('--baggi', action='store_true', help='build Tundra small Baggi in a separate RomFS')
     parser.add_argument('--only', help='compile the EM files of one package without linking')
     parser.add_argument('--allow-edits', action='store_true', help='permit reviewed changes inside the fixed sections')
     parser.add_argument('--output', type=Path, default=ROOT / 'module/out/prewater-em/subsdk1')
@@ -178,6 +186,14 @@ def main(args, flags):
     try:
         _, files = tables()
         with tempfile.TemporaryDirectory() as tmp:
+            if opts.baggi:
+                import prewater_baggi
+                require(not (opts.only or opts.compile_only) and opts.output == ROOT / 'module/out/prewater-em/subsdk1',
+                        '--baggi takes only the optional --allow-edits flag')
+                folder = Path(tmp).resolve()
+                compile_em(folder, flags, 'great_baggi')
+                prewater_baggi.build(folder, files, opts.allow_edits)
+                return 0
             if opts.only:
                 compile_em(Path(tmp).resolve(), flags, opts.only)
                 return 0

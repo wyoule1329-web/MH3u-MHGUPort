@@ -2,7 +2,7 @@
 
 # MH3U PreWater v1
 
-An independent MH3U port for MHGU built on [Definitive Edition v6.0.1](https://github.com/Scrimas/MHGU-Definitive-Edition/tree/v6.0.1). This project organizes the existing PreWater build into **4 maps**, **11 monster packages** and **47 quest bundles**. Great Wroggi and Wroggi share a package.
+An independent MH3U port for MHGU built on [Definitive Edition v6.0.1](https://github.com/Scrimas/MHGU-Definitive-Edition/tree/v6.0.1). This project organizes the existing PreWater build into **4 maps**, **11 monster packages** and **47 quest bundles**. Baggi and Wroggi each share a package with their Great counterpart.
 
 [Package index](notes/prewater.md) · [Build tools](tools/prewater.py) · [Upstream project](UPSTREAM.md) · [Credits](CREDITS.md)
 
@@ -37,7 +37,7 @@ python module/build.py prewater
 
 ## Build the monster modules
 
-Each 3U monster package has a `module/` directory. The [EM source index](notes/prewater-em.md) pairs all 13 actors with their C files, including the small Wroggi and Coastal Volcano's Uroktor.
+Each 3U monster package has a `module/` directory. The [EM source index](notes/prewater-em.md) links all 14 actors to their C files. Small Baggi uses the Tundra stage archive. The other 13 actors have executable sections.
 
 Install Clang and LLD for these optional steps. The first command compiles one package. The second links all 36 sections and checks them against the v1 reference. Both work without game files.
 
@@ -47,6 +47,8 @@ python module/build.py prewater em --compile-only
 ```
 
 After importing the private files, run `python module/build.py prewater em` to rebuild the sections in a separate copy of the verified executable. The result goes to `module/out/prewater-em/subsdk1`. The package command below continues to use the original install.
+
+For the nine Tundra quests, run `python monsters/3u/great_baggi/build.py baggi` after the private import. This step checks [small Baggi](monsters/3u/great_baggi/notes/README.md) and writes a separate copy under `module/out/prewater-baggi/`.
 
 ## Package the mod
 
@@ -72,4 +74,4 @@ The last command needs a Git checkout with a commit. For the original dump-based
 
 ## Credits and license
 
-Based on Scrimas and contributors' [MHGU Definitive Edition](https://github.com/Scrimas/MHGU-Definitive-Edition). See the [GPL license](LICENSE), [project credits](CREDITS.md) and [port tool acknowledgments](tools/prewater_src/THIRD_PARTY.md). Game assets belong to their respective owners and are excluded from the GitHub source copy.
+Based on Scrimas and contributors' [MHGU Definitive Edition](https://github.com/Scrimas/MHGU-Definitive-Edition). See the [GPL license](LICENSE), [project credits](CREDITS.md) and [port tool acknowledgments](tools/prewater_src/THIRD_PARTY.md). The PNGs in [.github/icons](.github/icons) illustrate the source index. The GitHub copy excludes the install archives, executable and RomFS. Game artwork belongs to its respective owners.

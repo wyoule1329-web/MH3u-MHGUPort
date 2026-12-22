@@ -94,6 +94,9 @@ def validate(reg, dirs, entries, lock):
         n = 'romfs/nativeNX/' + relative
         require(n in entries and entries[n][0] == owner, f'{owner}: missing or incorrectly assigned {n}')
         expected.add(n)
+    staged = {k: r['stage_actors'] for k, r in reg.items() if r.get('stage_actors')}
+    require(staged == {'great_baggi': ['ems034_00']}, 'expected the Tundra small Baggi override')
+    need('tundra', 'loc/arc/stage/map_com/m38.arc')
     for key, row in reg.items():
         spec = paths.package_toml(key)
         kind = row['kind']
@@ -102,7 +105,7 @@ def validate(reg, dirs, entries, lock):
                 and dirs[key] == ROOT / (kind + 's') / '3u' / key, f'invalid package.toml for {key}')
         if row.get('actors'):
             codes = [spec.get('code'), *spec.get('companion_code', [])]
-            require(codes == row['actors'], f'{key}: module prefixes differ from the actor IDs')
+            require(codes == row['actors'] + row.get('stage_actors', []), f'{key}: module prefixes differ from the actor IDs')
             directory = dirs[key] / 'module'
             require({p.stem for p in directory.glob('*.c')} == set(codes),
                     f'{directory}: expected one C file per actor in {codes}')
@@ -265,6 +268,9 @@ def steps_for(key):
         # Explicit step only. A normal import still needs just Python.
         commands.append(('em', 'Compile the package EM sources with Clang',
                          lambda: [steps.py('module/build.py', 'prewater', 'em', '--only', key)]))
+        if key == 'great_baggi':
+            commands.append(('baggi', 'Rebuild small Baggi resources and encounters from the Tundra import',
+                             lambda: [steps.py('module/build.py', 'prewater', 'em', '--baggi')]))
     steps.main(key, commands)
 
 

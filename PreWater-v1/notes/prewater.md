@@ -8,7 +8,7 @@ The import preserves 5,489 paths. It assigns 4,339 paths from the original Defin
 | [Tower 3](../maps/3u/tower_3/notes/README.md) | Hosted by Lucent Nargacuga | 25 |
 | [Sandy Plains](../maps/3u/sandy_plains/notes/README.md) | 11199, 11278, 11279, 11280, 11281, 11282, 11283, 11284, 11285, 11286, 11287, 11288, 11289, 11290, 11291, 11292 | 268 |
 | [Coastal Volcano](../maps/3u/coastal_volcano/notes/README.md) | 11197, 11263, 11264, 11265, 11266, 11267, 11268, 11269, 11270, 11271, 11272, 11273, 11274, 11275 | 245 |
-| [Great Baggi](../monsters/3u/great_baggi/notes/README.md) | 11156 | 34 |
+| [Great Baggi and Baggi](../monsters/3u/great_baggi/notes/README.md) | 11156 | 34 |
 | [Jade Barroth](../monsters/3u/jade_barroth/notes/README.md) | 11158 | 62 |
 | [Glacial Agnaktor](../monsters/3u/glacial_agnaktor/notes/README.md) | 11295 | 60 |
 | [Ivory Lagiacrus](../monsters/3u/ivory_lagiacrus/notes/README.md) | 11299 | 63 |

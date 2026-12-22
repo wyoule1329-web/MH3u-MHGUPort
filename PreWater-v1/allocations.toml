@@ -2570,6 +2570,7 @@ stage_index = 11
 registry_quests = [11156]
 kind = "monster"
 actors = ["em085_02"]
+stage_actors = ["ems034_00"]  # Small Baggi in Tundra m38.arc
 quests = [11156]
 armor = [470, 474]
 weapons = ["w01/011", "w03/055"]
