@@ -1,0 +1,18 @@
+All 24 Lucent quill profiles resolve, including 5 aiming profiles. The existing 19 profiles are unchanged.
+Glacial: 3 beam meshes, 475 vertices, 516 triangles, 4 Cafe textures, 4 frost emitters verified.
+Steel: 99 projectile slots verified; 97 damaging slots with Stench, 2 non-damaging. All private paths resolved.
+Angle and height checks passed for six tail positions and all 5 fan rays. Additional motion phases passed.
+48 byte shell calls passed for missing, successful and failed native requests, timing, charge, guards and duplicate suppression.
+Angle and height checks passed for six tail positions and all 5 fan rays. Additional motion phases passed.
+64 byte shell calls passed for missing, successful and failed native requests, timing, charge, guards and duplicate suppression.
+ARM simulation passed for native and missing spin events, 86 attack slots, 148-frame threshold, 2700 ticks, death and quest change.
+Live G-rank capture and break lookup in module simulation passed.
+310 ARM shell dispatch checks passed for Lucent, Green, Steel, Rust and Sand with empty and populated caches. Invalid kinds, owners and other quests bypassed.
+romfs/nativeNX/arc/enemy/em037_02.arc 1 modified, 5 added. Stock shell data unchanged.
+romfs/nativeNX/arc/enemy/em049_01.arc 6 modified, 3 added. Stock shell data unchanged.
+romfs/nativeNX/arc/enemy/em045_12.arc 3 modified, 3 added. Stock shell data unchanged.
+Frost-and-Quills.zip 47358641
+1-Lucent-Nargacuga.zip 13748036
+2-Glacial-Agnaktor.zip 17798513
+3-Steel-Uragaan.zip 15812136
+Restore-Pillars-and-Quills.zip 47287390

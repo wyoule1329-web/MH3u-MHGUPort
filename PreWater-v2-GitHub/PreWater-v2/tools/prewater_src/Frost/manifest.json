@@ -1,0 +1,18 @@
+{
+  "MHGU Definitive Edition-MH3u NoSwim/exefs/subsdk1": {
+    "before": "2a7b9864fb4a821ea4d9432ba6975bfc1c5b088d5a520849b0a64a1e81fd8848",
+    "after": "4a258066f85785e9f442f4c4b45d81841a0bdc7a7be5d9f64c4468ee155c450e"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/enemy/em037_02.arc": {
+    "before": "d1f2c56ed35627037ee8a364e6f608aa1c7f744ccead7e10d9a71cce67bbe38f",
+    "after": "9a6ec523b3bb223796bfd7c8b262cd1c0a4103ad040ccc908ff971ff973c33c2"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/enemy/em049_01.arc": {
+    "before": "90ead19ff1f3ac388e9d8313e15d65968ad449ca4337607bf824c1e0ed6f31cc",
+    "after": "59866f7c097b0cb3f238d924c228e9be77b109cc3c49a4dceab9594f08875f5d"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/enemy/em045_12.arc": {
+    "before": "174c16034d0fddd0ce6454b742d9059082216393ca6a478722c5c7ac7143bbfd",
+    "after": "5e1684291927c5f271709709b7ce97cf0e75036ccc212625c254e38ebca543f5"
+  }
+}

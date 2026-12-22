@@ -1,0 +1,12 @@
+G4 HR 13+ in both records, Tower 3, items: L.Narga Shard, L.Narga Dapples, L.Narga Razor, Hvy L.Narga Fang, L.Narg Tailspear, Cloudy Moonshard
+All four quest pools and four result groups resolve only to Lucent IDs.
+15 carve and shiny lists, 26 nonempty shell patterns, 111 resolved references, spin and poison data OK.
+Tower 3 has clear platform and wall volumes in four collision resources. Ground mesh, camp, map data and all other entries match the previous build.
+ARM simulation passed for native and missing spin events, 86 attack slots, 148-frame threshold, 2700 ticks, death and quest change.
+Live G-rank capture and break lookup in module simulation passed.
+310 ARM shell dispatch checks passed for Lucent, Green, Steel, Rust and Sand with empty and populated caches. Invalid kinds, owners and other quests bypassed.
+Lucent-Update.zip 25887219
+1-Quest-and-Combat.zip 755110
+2-Lucent.zip 13042491
+3-Tower-3.zip 12089662
+Restore-Before-Lucent.zip 25906936

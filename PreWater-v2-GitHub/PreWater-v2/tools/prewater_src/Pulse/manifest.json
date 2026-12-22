@@ -1,0 +1,26 @@
+{
+  "MHGU Definitive Edition-MH3u NoSwim/exefs/subsdk1": {
+    "before": "651ccc61cecaf8730606b9710c37e3432420bdb67418ae6131587c5e1dac866c",
+    "after": "2a7b9864fb4a821ea4d9432ba6975bfc1c5b088d5a520849b0a64a1e81fd8848"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/mhgu_de/micon_sd.tex": {
+    "before": "5db2af2074de3f00756eeb6ba3420f22ee1152e4f6d6df13d5980e04c1eab181",
+    "after": "cf76b54163578283ea47d27cef93a9aa7d107ff273c6775298a503afa100bb57"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/mhgu_de/micon_hd.tex": {
+    "before": "ff60c4da3a472670ad8789b869e65918b5669127f855af9c71297193e8b38e44",
+    "after": "8b8d240030d48a5a91cc62590799ece13040d77f9198dd81e0f4fc0387232ade"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/enemy/em049_01.arc": {
+    "before": "cf19133328a2f8a55e31613b6ff2ab2ab242239b9310c4f3c0bf9cc450cfe405",
+    "after": "90ead19ff1f3ac388e9d8313e15d65968ad449ca4337607bf824c1e0ed6f31cc"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/loc/arc/stage/map_com/m39.arc": {
+    "before": "2c6a4827aad033aae29447bf22f789dd351edd025747ef4102f5423537d6c7ed",
+    "after": "eb9a5689c3b98d1882ed27b8b54e1be59077777c5cab0528451ba0b0176d8221"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/loc/arc/stage/map_com/m42.arc": {
+    "before": "9541b594b9ca7ac6a7b4e8cf98506c48081cc60c2eb9b6d59ff872a3c25dc974",
+    "after": "b241d2c65a71dfe7eb8904a4edaae806dd5603c7c40e18a3d8b6de28111f4ba0"
+  }
+}

@@ -1,0 +1,18 @@
+MH3U motion 87 -> GU bank 2 slot 4 431 frames, changed tracks 36
+MH3U motion 204 -> GU bank 2 slot 27 659 frames, changed tracks 36
+MH3U motion 209 -> GU bank 2 slot 28 801 frames, changed tracks 36
+MH3U motion 218 -> GU bank 2 slot 11 457 frames, changed tracks 36
+48 byte shell calls passed for missing, successful and failed native requests, timing, charge, guards and duplicate suppression.
+64 byte shell calls passed for missing, successful and failed native requests, timing, charge, guards and duplicate suppression.
+ARM simulation passed for native and missing spin events, 86 attack slots, 148-frame threshold, 2700 ticks, death and quest change.
+Live G-rank capture and break lookup in module simulation passed.
+310 ARM shell dispatch checks passed for Lucent, Green, Steel, Rust and Sand with empty and populated caches. Invalid kinds, owners and other quests bypassed.
+romfs/nativeNX/arc/enemy/em049_01.arc ['enemy/em049/em049_00/mot/em049_00_2', 'effect/em/em049/em049_01_002_s', 'effect/pel/em/em049_01b']
+romfs/nativeNX/loc/arc/stage/map_com/m39.arc ['stage/m18d/m18a01d/collision/m18a01d-a-g00', 'stage/m18d/m18a01d/collision/m18a01d-a-w00', 'stage/m18d/m18a01d/collision/m18a01d-a-g00-shell', 'stage/m18d/m18a01d/collision/m18a01d-a-w00-shell']
+romfs/nativeNX/loc/arc/stage/map_com/m42.arc ['stage/m05d/m05a04d/collision/m05a04d-a-w00']
+Pillars-and-Quills.zip 42758596
+1-Lucent-and-Sand-Barioth.zip 941782
+2-Glacial-Agnaktor.zip 17732358
+3-Tower-3.zip 12086836
+4-Coastal-Volcano.zip 11997686
+Restore-Previous.zip 42705050

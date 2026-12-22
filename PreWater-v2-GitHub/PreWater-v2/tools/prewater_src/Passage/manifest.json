@@ -1,0 +1,18 @@
+{
+  "MHGU Definitive Edition-MH3u NoSwim/exefs/subsdk1": {
+    "before": "bdcd1a5e3a7042cf62a517f4cf53641106a789c03fff40d6e79a8543be34fa93",
+    "after": "715ff3914139ab0fee1f6b50e31edfb42c98663abfd7ea6d58d35089388062c2"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/stage/m40d/a03.arc": {
+    "before": "d25129e381870ddaac0e9349b675105e2f4539dd311429327276d74772122253",
+    "after": "1ce5811a4518ddccf395bafa8cea096cda253e77f575ac59d8e212f77cb7ab86"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/loc/arc/stage/map_com/m40.arc": {
+    "before": "936b5641fefec4e452eb03172313dcce5079f66fcc7a3545ecf57ad66f7934a6",
+    "after": "e7ba021b6ef4953d37bd94a2b6babf9a260b57777c17114698fec8e6922dd086"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/loc/arc/stage/map_com/m42.arc": {
+    "before": "62d4435dfeb06a041575cf29608c817323e22ab14df71bb040c0627110d10f81",
+    "after": "9541b594b9ca7ac6a7b4e8cf98506c48081cc60c2eb9b6d59ff872a3c25dc974"
+  }
+}
