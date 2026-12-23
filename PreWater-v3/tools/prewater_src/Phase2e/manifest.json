@@ -1,0 +1,12 @@
+{
+  "MHGU Definitive Edition-MH3u NoSwim/exefs/subsdk1": {
+    "phase2d": "aebefd91e6b0b306441fe6359ff4c356232cbf3527fa3bda9809f560ab66c3d6",
+    "phase2e": "acba354a7095aee7d7c3aeebeb8de5852a7b294c7bf3da7bbf3013b279f29e2b",
+    "package": "1-Green-Narga-and-Code.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/enemy/em042_12.arc": {
+    "phase2d": "5512dd012aff637ef3e5a5e1b032dcf665b6420776d3c5568e257b872f88a3b8",
+    "phase2e": "2c6835aa31a03ece0cc302cdf29fcb9b0b13323bad29d111a001ae80f7bb7e49",
+    "package": "2-Sand-Barioth.zip"
+  }
+}

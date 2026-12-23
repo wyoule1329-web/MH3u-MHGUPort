@@ -1,0 +1,14 @@
+{
+  "MHGU Definitive Edition-MH3u NoSwim/exefs/subsdk1": {
+    "phase2": "bbb5f9e9650e97493b9df17cc9067496cd5c206d9c838c79efaca8b3ca042c04",
+    "phase2b": "27d609feac6bf63d0149ab0c0026a2dc62b729e74a1ca2e134437ed8a6d7d4e3"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/enemy/em037_12.arc": {
+    "phase2": "32a7de8c780e340ba79f52e10bc0e909597df3ff7f3fc89efbb3ffa9feb865c3",
+    "phase2b": "fdafb45df756045d98063dc642e95eba9b768a98c3ceac495a681b4a4959624a"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/loc/arc/stage/map_com/m39.arc": {
+    "phase2": "eb9a5689c3b98d1882ed27b8b54e1be59077777c5cab0528451ba0b0176d8221",
+    "phase2b": "2bafd76495dae7af33d44bc96759ac6e2a90d7d24829583ee1c7108f22f0a5b3"
+  }
+}

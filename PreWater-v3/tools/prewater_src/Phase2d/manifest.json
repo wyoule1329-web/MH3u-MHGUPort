@@ -1,0 +1,82 @@
+{
+  "MHGU Definitive Edition-MH3u NoSwim/exefs/subsdk1": {
+    "phase2c": "9d5735064e597874383cd25fac0f3cb908ee2bebef40dc2fba1c27d802bd2823",
+    "phase2d": "aebefd91e6b0b306441fe6359ff4c356232cbf3527fa3bda9809f560ab66c3d6",
+    "package": "1-Green-Narga-and-Code.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/enemy/em037_12.arc": {
+    "phase2c": "aaca24de487a39eb2936fae619d3a4816aa41ca4f1ce561ad9e5897738b829dc",
+    "phase2d": "3b3aec32c0c8b6dd41f0a83652411e542374d44a1c9484921135a71cffd5f7f4",
+    "package": "1-Green-Narga-and-Code.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/loc/arc/quest/q0011294.arc": {
+    "phase2c": "21024813c212f22b9de81ed30c10821f8f63c59a1e8a9847dd70c0b45edd1b7b",
+    "phase2d": "c7d9c526e2abd4284c2c8dfa521279594852e8e3c97df41262a55590d786a05c",
+    "package": "1-Green-Narga-and-Code.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/enemy/em055_12.arc": {
+    "phase2c": "a594a31cb6c607944d015ad7e251cc33eaf29d9976449ad0fa2bc5ac2e93304b",
+    "phase2d": "4d51260097ab077b831429cd6493f5288f7e3a16a6601abb78d73dcf79ea7457",
+    "package": "2-Rust-Duramboros.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/loc/arc/quest/q0011251.arc": {
+    "phase2c": "0d9c5d24528f9550640639df6fb3ce1fe0adba6cc9fbac361fc9fd1efe468961",
+    "phase2d": "817e0affd3f642f705c503be20a9b89d4e85d4886c55a65ac73526299fa7061c",
+    "package": "2-Rust-Duramboros.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/enemy/em042_12.arc": {
+    "phase2c": "d24ef6e9a96084ecf2266447e39f8ff61f1b3d78834e733525b574f9c1613a03",
+    "phase2d": "5512dd012aff637ef3e5a5e1b032dcf665b6420776d3c5568e257b872f88a3b8",
+    "package": "3-Sand-Barioth.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/loc/arc/stage/map_com/m40.arc": {
+    "phase2c": "a56287dcdc840be3c215d074fcb16044fd0acafd55bf150ee80d5c1b2dd26037",
+    "phase2d": "cc68e79c01b3418a944238ce125a8c1b226ffac79a7c435937fdc043f055114c",
+    "package": "4-Sandy-Plains-Objects.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/stage/m40d/m40d.arc": {
+    "phase2c": "7fac1f1061b4b411f99b728375d8aab48871ce6befe0a73712082b296cc3eb80",
+    "phase2d": "afc0e2dda0f3772a42131636335ee40ffa4376218c2843f6877d533abae45435",
+    "package": "4-Sandy-Plains-Objects.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/stage/m40d/a04.arc": {
+    "phase2c": "0b0200977ade44e6efd231663f4d5a22dd95ad160c0b6049f047aae65ce887db",
+    "phase2d": "44175a774c3c0f968b21d8f4ef0182443c58b3abe6a5e7e95b098a9f73dc52d4",
+    "package": "4-Sandy-Plains-Objects.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/stage/m40d/a00.arc": {
+    "phase2c": "e9ea35bce5f74b39e7d4c1be5dc32c8cd1a9575ebd960e0a4ac39447182c86ee",
+    "phase2d": "a76ee1342ce1079e7c7212bd21f3e7cb1796dc61cbbc7a9e02254da896af33a9",
+    "package": "5-Sandy-Plains-Sun.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/stage/m40d/a01.arc": {
+    "phase2c": "6dbdcf72db77cff149fc9be3d100e016f48799f535b35beea33c63c5c1aa9b9b",
+    "phase2d": "4056fd400bfbaa1d44fbceea795be7f88f465df8298b45eae351bfb5c8d5651a",
+    "package": "5-Sandy-Plains-Sun.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/stage/m40d/a02.arc": {
+    "phase2c": "d75d6812414c5eca910bedd83dba9c624493918cfa9bffebd930138b42976f31",
+    "phase2d": "67e8b623691c9b367634ca9fe1f449387e13884c5b82206f26374b4d1286cabf",
+    "package": "5-Sandy-Plains-Sun.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/stage/m40d/a03.arc": {
+    "phase2c": "7836702e6a6de45365775e8213e5f721f1ed93f79b95c56ada1f9fdb3dd5176c",
+    "phase2d": "875d95f5452ca655286701bf0132753f083bc731994b303c4193f477f7081cb8",
+    "package": "5-Sandy-Plains-Sun.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/stage/m40d/a06.arc": {
+    "phase2c": "f11ac69e74903150ef9b5c0a9162ecf3b24720969775eb610bf89562e57d3b61",
+    "phase2d": "7199894f14f2c51c0e3000be14154cbee8aa2467f8a922e7d4540d2279768ce4",
+    "package": "5-Sandy-Plains-Sun.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/stage/m40d/a07.arc": {
+    "phase2c": "01f2c7dde8b39aa32ab2a5421ca7c04251e2c86c10300f6e7c8d038d0266ebbc",
+    "phase2d": "648595b339d531d73a8e393c553361db5a9c76191d859b767134b1d54f6a96ca",
+    "package": "5-Sandy-Plains-Sun.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/stage/m40d/a08.arc": {
+    "phase2c": "92d98aa079ea711546e776f49713f5e1b1dbc71c3e08b05e31c2a318e4f21917",
+    "phase2d": "a51309774f1a22c0050753cf0af1477db376e6c5f42a5222b0b7efe46ddbfec6",
+    "package": "5-Sandy-Plains-Sun.zip"
+  }
+}

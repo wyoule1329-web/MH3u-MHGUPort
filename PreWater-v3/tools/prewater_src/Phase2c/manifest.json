@@ -1,0 +1,72 @@
+{
+  "MHGU Definitive Edition-MH3u NoSwim/exefs/subsdk1": {
+    "phase2b": "27d609feac6bf63d0149ab0c0026a2dc62b729e74a1ca2e134437ed8a6d7d4e3",
+    "phase2c": "9d5735064e597874383cd25fac0f3cb908ee2bebef40dc2fba1c27d802bd2823",
+    "package": "1-Green-Narga-and-Code.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/enemy/em037_12.arc": {
+    "phase2b": "fdafb45df756045d98063dc642e95eba9b768a98c3ceac495a681b4a4959624a",
+    "phase2c": "aaca24de487a39eb2936fae619d3a4816aa41ca4f1ce561ad9e5897738b829dc",
+    "package": "1-Green-Narga-and-Code.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/enemy/em045_12.arc": {
+    "phase2b": "5e1684291927c5f271709709b7ce97cf0e75036ccc212625c254e38ebca543f5",
+    "phase2c": "760855780f078e1b65bb6c2be185da70dec7cffc754c89f711f6e92297045192",
+    "package": "2-Steel-Uragaan.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/enemy/em042_12.arc": {
+    "phase2b": "bf2b0d9dd0b1b498e2397e557859ebf7706e67cce7ef746a4a3ea6a571e8d42e",
+    "phase2c": "d24ef6e9a96084ecf2266447e39f8ff61f1b3d78834e733525b574f9c1613a03",
+    "package": "3-Sand-Barioth.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/loc/arc/stage/map_com/m40.arc": {
+    "phase2b": "1635e3fe954ebfad5add29d222850459067b908e20d540c5af871baeef1d7e61",
+    "phase2c": "a56287dcdc840be3c215d074fcb16044fd0acafd55bf150ee80d5c1b2dd26037",
+    "package": "4-Sandy-Plains-Water-and-Routes.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/stage/m40d/a09.arc": {
+    "phase2b": "519fde19ef3d90ac3bad19899393bc824b38a04254fd042ea5db802ab1e9939b",
+    "phase2c": "5e4312e40ba62c9b271e4a1360dfcfc49c75898c2cf90ca4af0d7dfb39b725e5",
+    "package": "4-Sandy-Plains-Water-and-Routes.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/stage/m40d/a00.arc": {
+    "phase2b": "cddbfb6c18841ba5a98485f7fb93c479c15c80339caeb376665f371cf18e18c4",
+    "phase2c": "e9ea35bce5f74b39e7d4c1be5dc32c8cd1a9575ebd960e0a4ac39447182c86ee",
+    "package": "5-Sandy-Plains-Sky.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/stage/m40d/a01.arc": {
+    "phase2b": "c54e5c7ad06618c401584da9aa486f881ace25b1c9788dadbc222a2a7698f122",
+    "phase2c": "6dbdcf72db77cff149fc9be3d100e016f48799f535b35beea33c63c5c1aa9b9b",
+    "package": "5-Sandy-Plains-Sky.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/stage/m40d/a02.arc": {
+    "phase2b": "d0187a170fe2502afb906ac7041a906017d1b788221cd6e631006da4e94d112f",
+    "phase2c": "d75d6812414c5eca910bedd83dba9c624493918cfa9bffebd930138b42976f31",
+    "package": "5-Sandy-Plains-Sky.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/stage/m40d/a03.arc": {
+    "phase2b": "1ce5811a4518ddccf395bafa8cea096cda253e77f575ac59d8e212f77cb7ab86",
+    "phase2c": "7836702e6a6de45365775e8213e5f721f1ed93f79b95c56ada1f9fdb3dd5176c",
+    "package": "5-Sandy-Plains-Sky.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/stage/m40d/a04.arc": {
+    "phase2b": "275eb5aa759194b792cae4622f171af9069a78c592b684f4513f9c1922fdef05",
+    "phase2c": "0b0200977ade44e6efd231663f4d5a22dd95ad160c0b6049f047aae65ce887db",
+    "package": "5-Sandy-Plains-Sky.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/stage/m40d/a06.arc": {
+    "phase2b": "7f820dc82c142f1025537aa877cf52586e12905d2b00e907e392bc331b41ef07",
+    "phase2c": "f11ac69e74903150ef9b5c0a9162ecf3b24720969775eb610bf89562e57d3b61",
+    "package": "5-Sandy-Plains-Sky.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/stage/m40d/a07.arc": {
+    "phase2b": "e9a7e61d9001daaa53b0bb9cb28bdf5adce9f0a52609dec2810a68694783b398",
+    "phase2c": "01f2c7dde8b39aa32ab2a5421ca7c04251e2c86c10300f6e7c8d038d0266ebbc",
+    "package": "5-Sandy-Plains-Sky.zip"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/arc/stage/m40d/a08.arc": {
+    "phase2b": "e349e64ab84fb42a595a0a5254d3ce58a8dae2da97a45ce0ef36eeec45ed8277",
+    "phase2c": "92d98aa079ea711546e776f49713f5e1b1dbc71c3e08b05e31c2a318e4f21917",
+    "package": "5-Sandy-Plains-Sky.zip"
+  }
+}

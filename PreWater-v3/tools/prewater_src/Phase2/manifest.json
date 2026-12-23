@@ -1,0 +1,470 @@
+{
+  "MHGU Definitive Edition-MH3u NoSwim/exefs/subsdk1": {
+    "v2": "4a258066f85785e9f442f4c4b45d81841a0bdc7a7be5d9f64c4468ee155c450e",
+    "phase2": "bbb5f9e9650e97493b9df17cc9067496cd5c206d9c838c79efaca8b3ca042c04"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chS/quest/questData/questData_0011263_chS.gmd": {
+    "v2": "02a82c4ca8d3fdc4a3cfbce7ff725f26e5937d2da55fbf878f86bf280c1cc819",
+    "phase2": "d4d5f5063fd756435c655e4aac03e6be0fc20d4af4c245164f85ee43ef2e512f"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chS/quest/questData/questData_0011264_chS.gmd": {
+    "v2": "abbcfae4be83bcba77e594af10037e38ab8b688d50ae1137adab0e807d3c4691",
+    "phase2": "86ccc61cd9bb3eb1a19441791a3f10cf61d3861322ed3c4a2a1ec9f2388b4341"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chS/quest/questData/questData_0011265_chS.gmd": {
+    "v2": "85012c24465047f4623ed331b5b4e26d799098ca541dee23f157e7c0dac22cf6",
+    "phase2": "8d4727ab507e5061b1a9a64d07440936eebc907a575b5159079f912c9121befb"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chS/quest/questData/questData_0011266_chS.gmd": {
+    "v2": "5329a30ef94f966912bd159ac75fef5b1463f2a423d0e69e458a58ea45d81a90",
+    "phase2": "fa3b12b7a221ea6957109310c3a9d05204d6bfc53e3d5493275967a9fdffa49b"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chS/quest/questData/questData_0011267_chS.gmd": {
+    "v2": "bedc4065aadd66e5aba30ddb8475a32827a8365cc422b74a6394f97149d258f8",
+    "phase2": "e82b9d8815566a4bd895cdc7547535c9331f91c11e44cffe94fd118294a1e69d"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chS/quest/questData/questData_0011268_chS.gmd": {
+    "v2": "2831003ae3856ea6ef4090d3da17f7314d7b08b13b88336eaecab3a7d68d9ad1",
+    "phase2": "7c441fcba75bdd5ea02f0c8e704352cd584c9a10b52746e4d9a166adcb359f9e"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chS/quest/questData/questData_0011269_chS.gmd": {
+    "v2": "b3d42b1a03e1490a712100b9b8a6b616a786b865dab4d4f661a47b845412e813",
+    "phase2": "e797b90ac3be0f09078b170d4d2bd2736643c711bd8234d5c5a371ff331b8be2"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chS/quest/questData/questData_0011270_chS.gmd": {
+    "v2": "89de2e2b912768004c09b68d8029036ba80a8fc513ffee7de869b24f0f73b8ea",
+    "phase2": "ccd2ea12f1154049541271c307b00ec6e7ddc396ce678997e3769b8690faa866"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chS/quest/questData/questData_0011271_chS.gmd": {
+    "v2": "25c86d1ba9b1e369f817c2fc8c2bcf00fb65896f551dc2546c6dd595cfeb06bf",
+    "phase2": "56dbb7635fe5cf8e84cc69d887518e2521b8fc59bc8cbd53595176ad1c8dd456"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chS/quest/questData/questData_0011272_chS.gmd": {
+    "v2": "a69e68755c3f881d8422efeaedabad82db11a1bb0fc5882765e3e4e2c94b23f3",
+    "phase2": "53d3dc55e47db8ed0ff5182a3e0a6e2ebe49983d65d2ddfdbf709eacc7a76088"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chS/quest/questData/questData_0011273_chS.gmd": {
+    "v2": "2865cacbd943c45de7a6abae4d159d62b154bd0a5c0b4a1d5f6b11888ea9686f",
+    "phase2": "29808e37e13ef62504d8fc9b11c2c1c123c36b9721c4af18c1bfa679ca50b2af"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chS/quest/questData/questData_0011274_chS.gmd": {
+    "v2": "009c5b42b327c8ba02db5429a506bafd17aa09151edf183a26147e6a7b956153",
+    "phase2": "d314c537a794b6bac800eb1c553658399876896b02a9c68721820dde615dc68f"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chS/quest/questData/questData_0011275_chS.gmd": {
+    "v2": "c6f69b8c5068e8558b66a53e0c1dfd15d907977255ebc400e2d282dfa0387846",
+    "phase2": "2dc519de51c90ad024271cc9d0ceb7120dd943e7a19e5ebd423cf2651c462e9f"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chS/quest/questData/questData_0011293_chS.gmd": {
+    "v2": "d23122beeb3c83f90538556526ba65c3cae5588869c0eb55b1728b2d6a2ff95e",
+    "phase2": "fb3b99ea4ef4c115278c093974a6cd67e572eefb4c1090e8efd82dd5fea3e255"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chT/quest/questData/questData_0011263_chT.gmd": {
+    "v2": "1a730522eba5fe1851f696daaef98093be843282bbde8b17bacf2bfcef153369",
+    "phase2": "cba235c773b5bf88c1b6984938a36471187ba8b3d0d4759f9858d298a5a23e8d"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chT/quest/questData/questData_0011264_chT.gmd": {
+    "v2": "9f5006cfc53d674f7c0b8ca9f5da3fb781754f5814aff97adc7db5f43f9ebc9a",
+    "phase2": "2591bbfdc05fcbc3cc63c1651cc230bb5f7ab2945c0f9a3f4c4db9384ebf5b44"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chT/quest/questData/questData_0011265_chT.gmd": {
+    "v2": "4e1de35b2ec5a288c1afd573285b1a05a74e552516bff42c6d353a7c5f370bf8",
+    "phase2": "64921f34e1ad07c213d8dc7f12e4c65b10877aa160e2ece6bc8c186d3dd4af0e"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chT/quest/questData/questData_0011266_chT.gmd": {
+    "v2": "1449ea5410c8d4c6dfcc1c688bba57d8c43ed4a11e131dfaaba95679d945788d",
+    "phase2": "62b6f4a9d8ad6bde64a84c9bd53ebe8f3b91be356ecb99922d876c09d5c4ed09"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chT/quest/questData/questData_0011267_chT.gmd": {
+    "v2": "8c831a5bf05709f9a7595af32ef99d0d7dae29d496d6147c31a0661b2a632689",
+    "phase2": "ce7c73ef3ea63dcff436a34ed3b33857faf5b2dcc040332ec7eba031b8a9d95a"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chT/quest/questData/questData_0011268_chT.gmd": {
+    "v2": "ed3006617e32feea3868413ca8370c9feeabfc38964a6af17ff45c46a2dc1262",
+    "phase2": "5f05dec5db4567a16e8ab636622ec1b8ff55a87fcfff451a2306bafa2b5c8df5"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chT/quest/questData/questData_0011269_chT.gmd": {
+    "v2": "5b6cd52563917a3e21f0ac7da4530fe0d713bf26c4b9bbc96a08e9d2f6c8801c",
+    "phase2": "5f4bc49ff2ff6d21f84b0c15276254fd8ee693d2fdf543fe4d8fa9939f934dfd"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chT/quest/questData/questData_0011270_chT.gmd": {
+    "v2": "ac6c2a192538de867cef3a3fd79bdf1559bc806cd254659dca943e1ab4bb2c7c",
+    "phase2": "1eb05b8bcee4fa27f983306fd0753119d44e04e948234c3ac21d6fcf8d1547ef"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chT/quest/questData/questData_0011271_chT.gmd": {
+    "v2": "1f007648cb20f0ce4878432bb5f5138323a3a64101b3db9379c4d03110854ba4",
+    "phase2": "2442749e56d35327c0bb368499a6d57dbccf2378a02727e65feeb44e2f0a7e04"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chT/quest/questData/questData_0011272_chT.gmd": {
+    "v2": "b64140809484a507dc2cf45b37cd77cea88c617020fc93693063b267d98679ca",
+    "phase2": "c17f747d3fab8fffde4fd5170685a336f33ebafbc79d7cfa0af32a57325397ec"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chT/quest/questData/questData_0011273_chT.gmd": {
+    "v2": "413feb3de6ccf6139aecfe3f6a10d071470309b24579dde3c0a3aeed9b243656",
+    "phase2": "9254bb4f1cd5a5a3169b42c4083fc8fe5fa2030fa2dcaff377c6596185c5f1fe"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chT/quest/questData/questData_0011274_chT.gmd": {
+    "v2": "8247ac61020c48e6d5c71a3af61d7d37abfa7d35aba37837f43d86631163f5e3",
+    "phase2": "d406ca71c9ee003d264961fd9b342408a0df320f453bdf675d2335b1cf371a5f"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chT/quest/questData/questData_0011275_chT.gmd": {
+    "v2": "dca294f4adb5ae9295470eb469c0a7f767a826b0b51ea8448ffd23d2bee90379",
+    "phase2": "5797a6eb4c7aae76ebb3d935119e0fa57235a42ebaa8146b408ad7f892983c0d"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/chT/quest/questData/questData_0011293_chT.gmd": {
+    "v2": "dcd13c42553188bea8339ee36fd49f74da23d7cc456f50c81d5b4bd7d685423f",
+    "phase2": "9c5a3a33e61665e95da639418878d7a369904627ae5cba41d9c6902fda795c20"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/eng/quest/questData/questData_0011263_eng.gmd": {
+    "v2": "22f4ba0275350ee4b8d9ffb55ac4b3ef50322f003105b5278fa2eb11a1dc8742",
+    "phase2": "8ccc69fe184396244c6e71a68fe709b226123f1e3b11e8e9c8752ec9b8e566da"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/eng/quest/questData/questData_0011264_eng.gmd": {
+    "v2": "de459ca1e81fe1f649afda39fb043191fdb23aaa0fd917dfcb775581c95731de",
+    "phase2": "8301dbc13974109184bf8b2935cc7236e13dec053df8aa78abcee2f6012138a2"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/eng/quest/questData/questData_0011265_eng.gmd": {
+    "v2": "d22e9d37cb7c2547c6637def52633b30ff599940f93990fec8a26452f7181dfd",
+    "phase2": "c95aa9f22519dcc3cb90fee9f94e8b418ceed48437262cb1367a44d5db01e8b2"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/eng/quest/questData/questData_0011266_eng.gmd": {
+    "v2": "b17baed082b05100b4e3f2ee136c4ac363ea59878b420be3c84363c36abb5fd9",
+    "phase2": "8f721cb2353773aba7751dcb3f9eec32b8cf48a3f50cb6c25a5732055cca166b"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/eng/quest/questData/questData_0011267_eng.gmd": {
+    "v2": "e243e8f9da1a0b6b374c667786edf59e470870ec640099527d4167d6de516d4f",
+    "phase2": "2145d0b25b5bfe63f1dbfbb6b77045d6e4b99e9433bfa098f9af1964ca24f5fc"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/eng/quest/questData/questData_0011268_eng.gmd": {
+    "v2": "37da273658aeef67fc2085675cce766b8d6f7906aa6dcf28affefe50bb96113e",
+    "phase2": "9cfe485c584f460a5c6d23b0a8b33a8009fa573b9cc5db2902061e373c0ca1b3"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/eng/quest/questData/questData_0011269_eng.gmd": {
+    "v2": "9f8bbeb710a217054b4518c53565a30ef7153ebfd563a810aafdccadc3e49c92",
+    "phase2": "c18db4b05000eeac4989f66caf289ad11b06eb7f95939fdac3a54dda66cab466"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/eng/quest/questData/questData_0011270_eng.gmd": {
+    "v2": "9577ad483da355df244749cd880c8bc4a8ca67fb1c9a4e210950a8280bc4d7e5",
+    "phase2": "71a6bcbfebfbe85b20d61decfe99b8ad3f9c051dfc6c6e7626750efdd5ae16e7"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/eng/quest/questData/questData_0011271_eng.gmd": {
+    "v2": "8a83b380de725e847dc0248c01406e0184e05ee05dc40e64458a46a160b4d838",
+    "phase2": "236c2f46d21d91f3edef25282075acb3d5682ecf9d445b4132b6c42d2fa7c528"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/eng/quest/questData/questData_0011272_eng.gmd": {
+    "v2": "938a4ab17cd10db805904bfe867e9a9119d02906d0646cb86d31182c1a116f87",
+    "phase2": "a49e38b6e87d5af6a45181d3a08c8478a2708fc351a4b84781f84105ceb7790c"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/eng/quest/questData/questData_0011273_eng.gmd": {
+    "v2": "758030d73c3518039a9d7da039c250817eaafd9cb2d153fbb35ca1143efc5187",
+    "phase2": "caa02c5fde282e141f5a8de2c2233142cb9d7577600109e92123f6b00b1f88e6"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/eng/quest/questData/questData_0011274_eng.gmd": {
+    "v2": "c4641ee9e0054158485358dc100468caa83f85af58bfff72383bf3ce0bf5386f",
+    "phase2": "35ce6ee31757468799a6d9b846f42267a8ffe73bcd8a47c57e1e669d3d81c8ce"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/eng/quest/questData/questData_0011275_eng.gmd": {
+    "v2": "d85ff4c2f15b66e1282ae9923460b2742ab861b3f679b0e597d8df7a55c915cf",
+    "phase2": "fd4b8afb251ae53cf1c577400355afbcc3215c1c24f66dcb14c00565ec59b5e5"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/eng/quest/questData/questData_0011293_eng.gmd": {
+    "v2": "0617ec402798a5069bee46945c4a1f7ec682496b1ba5d67bf3088c6495d4a9c7",
+    "phase2": "6c8089edf3cf897bb1700e174b6b63574ebecf57fb8ca2c4401efcdc46181d4f"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/fre/quest/questData/questData_0011263_fre.gmd": {
+    "v2": "0327496002de748f0b13dc5ad2710d87316607785b374036b58c8f6e93c1f0ef",
+    "phase2": "9cebcb2de3a8eb90d4d2e936098140a3d848531f6a1c1ba4f3571b39a6e927e0"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/fre/quest/questData/questData_0011264_fre.gmd": {
+    "v2": "7642f729be19389835b2b5ce0e4fdb56e26011ad312148b8ba288b04615df856",
+    "phase2": "0ccaf0eb5d69cb15dd47968a19356021e1cb83106c2566e673fe8010ee737001"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/fre/quest/questData/questData_0011265_fre.gmd": {
+    "v2": "92216660df51b9aebdb9aa03f783a834c3ad554d7c67f612be8259627431da37",
+    "phase2": "f3ba54c03b0171518de6b9467da108dc9e07e62171f163537705f11bfd62b3c8"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/fre/quest/questData/questData_0011266_fre.gmd": {
+    "v2": "5f20ed08e0cb7b2701af2ebf028e536ee07d95b6bfffb16aef38643184f1ee76",
+    "phase2": "a3edf73f09fb58f29968b15ccd226bb1640743792afcec21b2ed726786885421"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/fre/quest/questData/questData_0011267_fre.gmd": {
+    "v2": "733a31514eb81e4c89e1b13e87edbc8ab1146f3debf33b980b122c46c1dc4d00",
+    "phase2": "605dcbbcc43f4abc414fc40fd8662f08d6f428ab11fce26459ab1681de71fd28"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/fre/quest/questData/questData_0011268_fre.gmd": {
+    "v2": "12913b02ff31c851c4ccd93ce77f522ad535c50fa2b6ce3bd57051ab6f868f3e",
+    "phase2": "84b9f528a3b6aa0d33e6db6c7e200f1230bfc188e29fd6553dbab35801443e2a"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/fre/quest/questData/questData_0011269_fre.gmd": {
+    "v2": "7a06ca245f2cabf22ea86fe155eae080386f962ee041a297f0edb12a5571ce04",
+    "phase2": "e33d2efbdcc2f20a12428148d21b24fd67a93c459d43230014a5eb501c9e38b4"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/fre/quest/questData/questData_0011270_fre.gmd": {
+    "v2": "480a12adfad56090ec370fcd9433d1c9bcad8a2f4889de9e345729237ee55462",
+    "phase2": "74fe504d6d377716ffeb1daeb971f4a2bf24c0cee16954ccfc903e6f81853ec1"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/fre/quest/questData/questData_0011271_fre.gmd": {
+    "v2": "d2ec08c78ffe6f4531232f64b78aadf4e8927eb123edce08d7ca8229f3afc0b8",
+    "phase2": "6cfaddafabbaca1e38d5e999e4cc23d6a967217206c44d1e38f4d15955d98b05"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/fre/quest/questData/questData_0011272_fre.gmd": {
+    "v2": "04c9bb480f28eab38d6e960b8fd434163b55f909530d8cec158c1539fa6e960a",
+    "phase2": "a839a27d5f0b55caf4f2e4f7ee1eef93a01c443cbf10ae803223d6c944b77405"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/fre/quest/questData/questData_0011273_fre.gmd": {
+    "v2": "65b12ec7c3a5c6beb29be9989ac08234db04c4cc334cf082f6a79cf9e794e62a",
+    "phase2": "4983346e79830b83e25b69772e93d4355653dbff33054ba1d135333710890a10"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/fre/quest/questData/questData_0011274_fre.gmd": {
+    "v2": "8e8b270cfadb32ed87d0a41834387d096601e49a76677911391b789e17fc4b1f",
+    "phase2": "ee949c37d5a47721a4a1f817de92ea48393b58bfec27b4b047a84722ef8f55f4"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/fre/quest/questData/questData_0011275_fre.gmd": {
+    "v2": "7d40f5d8fd7fcb79ff122a80c2b709e0efe0da55de7e18de6155a6fe89894f16",
+    "phase2": "5381cca396203be4a173135fe86eb69945bd5834e4eeb4812919e9ebe5f780fe"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/fre/quest/questData/questData_0011293_fre.gmd": {
+    "v2": "1190425ad9b3335ed872d0f42044f99ac1f2ea90bb73240de3f3726557f65d51",
+    "phase2": "202fa21f81118ac6a784da666271551d23c6542322fc7aec796cccef10daaa56"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ger/quest/questData/questData_0011263_ger.gmd": {
+    "v2": "934684818a0511af364b74e4b996167b026acb512b318b0e3ebe59ace4da639a",
+    "phase2": "eeb1ce1d0f893ba3efd04b199f7d140c5c69cb7ca6ff876b21de40bcbed43b48"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ger/quest/questData/questData_0011264_ger.gmd": {
+    "v2": "8e494d5f27e808d102ba707b8d3fae23d075fac3b7747573c4a71847ff190b7b",
+    "phase2": "f3fbe688b8ca10f83233b3231afbdd5f01688681193fc88543e1a3100527c440"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ger/quest/questData/questData_0011265_ger.gmd": {
+    "v2": "7b9928539d8a199abb5a61a72ea7cb80ab004e380b20309e5c9a51384739629c",
+    "phase2": "e815d84bc42b70d1f86e534fdba0e969c2245fc383a1b85e626c0d2e7957495b"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ger/quest/questData/questData_0011266_ger.gmd": {
+    "v2": "51de92a089dc0e026615f8efb44e8fb60117ea445fd9ab2a7040b362fdd14dc9",
+    "phase2": "6c625be6c5811bacd405ba529f6c53e158ac369a0890a003d8f52d6fb2444aca"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ger/quest/questData/questData_0011267_ger.gmd": {
+    "v2": "6ef5530def9a758c8f3ea5f6763fe78ec5c997fa5e83b6e686f05810f66e2443",
+    "phase2": "b313737783441c9df622bf98da08182159cdf5857799c935aee11dc0805f3a11"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ger/quest/questData/questData_0011268_ger.gmd": {
+    "v2": "bc0fd4bb8bb121b0b2b4ff357d75890e606383714d0b05f371140b2ab3d979b9",
+    "phase2": "6b76f4eefab9de4535d8ff609b08b375278bdda9a166c9a724aed77a603a9ddc"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ger/quest/questData/questData_0011269_ger.gmd": {
+    "v2": "babfb96e3f8e285286e1c805b2ee49651af9aebb877374a0ba3cf0b1d0f34f5f",
+    "phase2": "05b0fd4f518b24ebc546815db8e2b0b2ad2a43ba386c75a635c5f46e096dba11"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ger/quest/questData/questData_0011270_ger.gmd": {
+    "v2": "012dcdf3d1048d8c77f59b85d6b9c5ba4738ec0b919c2be276b6346c1adb0b71",
+    "phase2": "3842e1537952ea059c43a50283e73be82e18e2d5502132e45db4d1710b153b2e"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ger/quest/questData/questData_0011271_ger.gmd": {
+    "v2": "4991eefb013ea01bb3570005e96c695ea5eae707901edd603b9935312063382d",
+    "phase2": "f58f8afcdbe952ae4e89a05d5fbec7266da63222f568d4afc09bd1368b9c10ca"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ger/quest/questData/questData_0011272_ger.gmd": {
+    "v2": "ad108372738185b11878985bb5cec6e8b0ba49b602add69e9e161fad7e77f5f8",
+    "phase2": "047b33376b88d2d90f38869f887e30e4e946521f70931a6543b8b640f24da82a"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ger/quest/questData/questData_0011273_ger.gmd": {
+    "v2": "01975303e88cf04bdf5f1853b2ee3e29bacf3604476ccfccc8f7413ad8a1bf81",
+    "phase2": "f207bcbcfa29ea42de3bdef5f71eab6499744fa8379e49396d29996f40ee33c2"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ger/quest/questData/questData_0011274_ger.gmd": {
+    "v2": "572e20e992af84fa92cc7490d2d73397147886da56693043b386a030c6205430",
+    "phase2": "79260cef4d1e47844bc3b586c5c68213e945744abeaf39b51afd694aeca0b577"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ger/quest/questData/questData_0011275_ger.gmd": {
+    "v2": "55788abed7d7c65feece1c87c0ddd2162efc2b0e2eb18d73fa7a1495036f251a",
+    "phase2": "d578d284ba9cd87aac6ddba09f209d1a07fd001e6f4c2f3e860a7d982d3a747e"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ger/quest/questData/questData_0011293_ger.gmd": {
+    "v2": "48be5b21314a7bdcc3637acbd1f2875c8dc66ab68e19acc62e17c671db9fd79e",
+    "phase2": "3c86594a08ad55684e69e9f657c13f2066206bf1bd279293b76cfcd13ac262e1"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ita/quest/questData/questData_0011263_ita.gmd": {
+    "v2": "26de40c87ff3f083fe695ef4c9a878accf58fbc95b24f8093417f61ad91ff7ee",
+    "phase2": "078cf938d8b4745d41fe05756d02809ffd7701c6300357535d71b69f8f2bd11f"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ita/quest/questData/questData_0011264_ita.gmd": {
+    "v2": "9018153ba728824ea3ba1dcb4c7dea2c79ef28eafdc01cd151397f76383f8dc2",
+    "phase2": "5f93232d784248b42bbaf6dded181e1b69b87464373cfe4849fa85af29ceb59a"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ita/quest/questData/questData_0011265_ita.gmd": {
+    "v2": "b65f78e249d61e29aa8d61b7b1c17882e4ea8ce9f04b57491bbb67e551e0b9c9",
+    "phase2": "db10e9c535fded8c4ee6e20913ada2312bd6b00f3193b80aad2022ed213e3be7"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ita/quest/questData/questData_0011266_ita.gmd": {
+    "v2": "859da79dd9c8d506b719336efe3e04fdadc3a7fe00636ab0bbb901c22d6b290f",
+    "phase2": "63dcc2799e69ed1b0e28b8467ee0b9f71c59efd27e2164c8348f0399e374acf5"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ita/quest/questData/questData_0011267_ita.gmd": {
+    "v2": "e24022caf44e0c2ab7b2c115b892136bf869c7736922f426e5b3845b5aee161b",
+    "phase2": "a0a03c6af733d62173b4e7c0048861800f111d98fc8b65b674d6123d8106a255"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ita/quest/questData/questData_0011268_ita.gmd": {
+    "v2": "d0555c198cf6b69363595a5a8765629cd485bd950fdb9ef3f7aaf40000e26a71",
+    "phase2": "4da89aa4c5d94bfca2e3a664c582da8cf0832b79cf59311e09271f19db630868"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ita/quest/questData/questData_0011269_ita.gmd": {
+    "v2": "91e131e45350b0321e440e6300bcc1621fce8b01101f359d97d424c4367c3db5",
+    "phase2": "8ce3e838fe3181a302791c65c606598aecb868bca6888f70435d0ece7e836dca"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ita/quest/questData/questData_0011270_ita.gmd": {
+    "v2": "9835d054212f35caa84f6452a83e246038ea3dbfc84423f077794036ca47b6d7",
+    "phase2": "1c350850425f496318c333063f1cda5ef94af9c700c1d95108de6e88e59bdf5b"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ita/quest/questData/questData_0011271_ita.gmd": {
+    "v2": "dff8ca820a1b6e61655ca74aa9f0f4a36f385f55675c508ab74ace5c485f327d",
+    "phase2": "b77f98a72c5d2198d451bb73d30a2c2fcfd3f06f3fd80f4d58cd7692b1b0c9c5"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ita/quest/questData/questData_0011272_ita.gmd": {
+    "v2": "e04ca08ade42850c1ecb72f15cecd0a3d6d068ae9cf20f7a52387ac9b18b5c58",
+    "phase2": "e27784ae1d9e20efe6b816a57b9f3f602266ce2e0301a82df504107127ce614d"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ita/quest/questData/questData_0011273_ita.gmd": {
+    "v2": "f3351fa718d795d7acaa613d9623102823500da2a8be9c66e9e189bf12a49e40",
+    "phase2": "c72da131827db0c2f8a022379ed82efe708272e644f3fc8e373bf22122405b79"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ita/quest/questData/questData_0011274_ita.gmd": {
+    "v2": "4b4bedffddec4ec9d19ea086b91340f70dbefa8a0fe6bf2b723ab6b779508399",
+    "phase2": "3fa4511197b450b65f9a14f39b5dc4cbc9d6854fc0b77657335d1f9e346c2f96"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ita/quest/questData/questData_0011275_ita.gmd": {
+    "v2": "2a7e9ff78de3cffe84aacdd0eea7a2612e069fe9b63a9b62aa3fc11247030846",
+    "phase2": "d133e57c77dc04d4457627d5e8e807a62cea30b20ad39500e2b655cf38a1b746"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/ita/quest/questData/questData_0011293_ita.gmd": {
+    "v2": "e9a8ce0eab831de73e6c3175482558b0d470f2be9d89fe4dbacbdfc1bb0f1b05",
+    "phase2": "4018eb9e3d346af177cc10f93844f78ffb6f810d8591680cb93c398c438d9bdb"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/loc/arc/quest/q0011263.arc": {
+    "v2": "f13aef3def77183daa4f4b9e181caa4bdff323e35b0dd949c758b60fb3513505",
+    "phase2": "6e7d4658fd6332f98af87a9cc8825c9e10a5d531f39fb0dfc41672b7de0b76fd"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/loc/arc/quest/q0011264.arc": {
+    "v2": "5cf7f654094ce3e9d7477d841ec810c98ab72408f347e0043136dc850b7b3295",
+    "phase2": "2684f4e228967b3b465f2d28a0913df2272d3eb58525dce7f197d03c664bc614"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/loc/arc/quest/q0011265.arc": {
+    "v2": "f18c620331c20b81bf2c31b332fb01e4fead757bb6157ad98bedd10083654fca",
+    "phase2": "d0b72de007e0137d5a7661496e5e1df5771bf2b1026dd45d9183ab11f854e7ec"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/loc/arc/quest/q0011266.arc": {
+    "v2": "381d1ff0a311bd8ee02ff793de01c545334e248547dc0bb8d9d3ed97952d1c15",
+    "phase2": "47924f3d114b70b4ba2efbb404bc9d87749fec5776ddb88f982df716e88862cb"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/loc/arc/quest/q0011267.arc": {
+    "v2": "c92e34d03c161f8befb253a0b08692543ba76c3d8ad77499ed4596979eb3f3e9",
+    "phase2": "035e35675334416342fcb2dc9de2e32adbccd2fdd37bdf283d8945bfe2364da7"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/loc/arc/quest/q0011268.arc": {
+    "v2": "159b186aa5191e73f2c4776b5def79c9fe53dcb7bbfc9bba6e9b3644bbe72edc",
+    "phase2": "0b2123c0add81a34fa39b609d0906a43e527a59b916c4e2e78620c1abd8a1edb"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/loc/arc/quest/q0011269.arc": {
+    "v2": "70f5b1262a11e6aa1413fd142bc69d4d869ba3328f7a9f37ff3e459f60b5f608",
+    "phase2": "5bd0ac93b686ebc4bfb47ea40598582b3363ba317347d80ac71b0d1e83761df8"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/loc/arc/quest/q0011270.arc": {
+    "v2": "32912c9fbfd05c10142510bc0e6f64b9d7bc6aa7f935e0825f91bd5a3a6c18f5",
+    "phase2": "b7270ac4cbd7f83f9d44f4676cfdf525bea33de3d3d12e73444fe35dcf589af5"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/loc/arc/quest/q0011271.arc": {
+    "v2": "343ca6a06619be38b3dd0686c118d40e678a3ca15b6e372d41665e9bd0cd15d5",
+    "phase2": "6466f0db018902b1a59d88e64e13115573d3e903d23479c14965b0dcb86e64cc"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/loc/arc/quest/q0011272.arc": {
+    "v2": "f7ac2ff863ade97b1636887ca8f94320e61e97526075ae4e4812840f6d8ac203",
+    "phase2": "a99182a34849945f31180033865e328a35890a2e5a084b3a7699a2bc39b398b1"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/loc/arc/quest/q0011273.arc": {
+    "v2": "c6e7686c405493e1920373bdc8e135ab8091a70ab52b683b9ad6064a1c179639",
+    "phase2": "cb1d5cd165d16f79a35304a8b0dabb4e772e2067dfb426158f29047373ef2e4e"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/loc/arc/quest/q0011274.arc": {
+    "v2": "7bc362b42e9ca032021c4e72f9339a255b661a4aa20424fd71bdfba396d01714",
+    "phase2": "5fb3fadc598a541bbd59f1edce413f2bf792bb6f524258ef9666050cd7d39c74"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/loc/arc/quest/q0011275.arc": {
+    "v2": "e739daf186595dd0fe1847044ccd2041c0319500aac764e0af3f7052bd55fc9d",
+    "phase2": "b7785801ca42cef886e2837042660881a535ca49db4012d9bb7395d6c76231b7"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/loc/arc/quest/q0011293.arc": {
+    "v2": "85a9770a7036af62e50cc8913405a6409b9929c609cbb186b46823cd1513d3ac",
+    "phase2": "e38093b263476a1b942fd2adc9dea1c9bc74693d72ab883adfec3e55d6540b29"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/loc/arc/stage/map_com/m40.arc": {
+    "v2": "e7ba021b6ef4953d37bd94a2b6babf9a260b57777c17114698fec8e6922dd086",
+    "phase2": "1635e3fe954ebfad5add29d222850459067b908e20d540c5af871baeef1d7e61"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/loc/arc/stage/map_com/m42.arc": {
+    "v2": "b241d2c65a71dfe7eb8904a4edaae806dd5603c7c40e18a3d8b6de28111f4ba0",
+    "phase2": "b57745ee0bf3283c252490cccf080d39aa87f954a3c16b2ce0fac6fa28e102b4"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/mhgu_de/micon_hd.tex": {
+    "v2": "8b8d240030d48a5a91cc62590799ece13040d77f9198dd81e0f4fc0387232ade",
+    "phase2": "7d76b225d3539c4c14492e322efd13b73ef5e08523404f1b6dfe446dcf4d456a"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/mhgu_de/micon_sd.tex": {
+    "v2": "cf76b54163578283ea47d27cef93a9aa7d107ff273c6775298a503afa100bb57",
+    "phase2": "3a894c860ac123ef9f26b3a0011f7e8b49cc45eff233aa31ac37f6324fdfe492"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/spa/quest/questData/questData_0011263_spa.gmd": {
+    "v2": "b562609938e6d8ba2180fe0a4e3ef7e241c3e25de8b99aee25bdcfbc4bf087a3",
+    "phase2": "325f21c9ffcb9d8202844b1fd9174d4c75d5ffbe60de597f8b2e8ffbb818731f"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/spa/quest/questData/questData_0011264_spa.gmd": {
+    "v2": "f8786263ecbf48fb87c56c0286581f70994608570919e5a9b98c12b7d84aa543",
+    "phase2": "c713061e2125a12227a79dbb02c10ce8f9728a5dde3b22fb5fec72cf94656005"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/spa/quest/questData/questData_0011265_spa.gmd": {
+    "v2": "cf4f136f1a28d4a35014eae5627f99b7fcd5aca0e08c8a8853cf97f499cba01b",
+    "phase2": "0df2bb8edd09145fe34454f95a9dc6f1f653284b69359e2b52503d83203b49ab"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/spa/quest/questData/questData_0011266_spa.gmd": {
+    "v2": "8696cd2e4a7a07da73c95fbbbe161bba09ea56822eaef8ad3d1bcc2b0cf61b91",
+    "phase2": "99cd22401e305d1d9a30cafd356583b00fcd3e768919341106db2f2ae831896d"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/spa/quest/questData/questData_0011267_spa.gmd": {
+    "v2": "0ba6e0be5bd8eea44774fb06c2227aa04d7c9267ee12fd159a6418fdd4ab9b1b",
+    "phase2": "a4c3c48e82037c2480de09eb1ec9698a095f03ca0dc556ee4a0891005e7e4866"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/spa/quest/questData/questData_0011268_spa.gmd": {
+    "v2": "bfb07c3266a2b58a82b4893e52921f458f198aaa1ae175f37c9f761e624708eb",
+    "phase2": "7ef05f92637fd3fa18ab0c4b94f9ca8f56fa227d1503c9d4452dcc741b6ef774"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/spa/quest/questData/questData_0011269_spa.gmd": {
+    "v2": "5244048fb018d6be8335d2a4d774ef1f315867143a39672d3a58d1441415eeaf",
+    "phase2": "788283e46d01b73ee647eaf867ba09025bc647868917914e3e91e42b2318d729"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/spa/quest/questData/questData_0011270_spa.gmd": {
+    "v2": "d29eb6bafa2ff33b9978aec62d9821cc2aca09d93682595fb67456a983447f11",
+    "phase2": "30782cdda63a04ca0139bdb0dbd20a4a2ddb545284bcf30bc44f674cf7182f5d"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/spa/quest/questData/questData_0011271_spa.gmd": {
+    "v2": "373605eeba388c9d4b55b864a1326bad64034459045513b1f94e632005d1c334",
+    "phase2": "1809dad97caf7d00089c0fda5e08519ce277e339ac5a4c4e095b45fb56dc4de1"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/spa/quest/questData/questData_0011272_spa.gmd": {
+    "v2": "1cda88225045f9d5ebc49e47170fcd32711ed672cc3381a57a985666e3ef8f31",
+    "phase2": "2461e2f492d26b9ef602401bd03a5e637d82668f2dd6875452c779cb1d82b0ea"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/spa/quest/questData/questData_0011273_spa.gmd": {
+    "v2": "3016410e9130c25e561e9fe4297a2c2bf5fa1d5b2f5d548ae4330f780476d92e",
+    "phase2": "eef4bdc85fd302893494751e7101771ad7fcc51ca765234e11e71f774d491c96"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/spa/quest/questData/questData_0011274_spa.gmd": {
+    "v2": "0630be4f5f09cd599e98f5fdba741190472f30b82641ccf034fb6d34774d32cd",
+    "phase2": "dcbc2ad83c63f975062a292637d91c5a9f7beaa9854019af5230d433ea02b41c"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/spa/quest/questData/questData_0011275_spa.gmd": {
+    "v2": "5b26ddff06bab606e212214733f63350110be87dc2e1b67ab8b5d88e82b18b5a",
+    "phase2": "4e18a97fae82871bb7afa7aeb06b4c19edb6ea3ad3d2f13a6fcef4cda1d0125b"
+  },
+  "MHGU Definitive Edition-MH3u NoSwim/romfs/nativeNX/spa/quest/questData/questData_0011293_spa.gmd": {
+    "v2": "2f80f34cd62b56e39d4bd8c1745de533afbcc9d7ffee4c9e883527c7c75ee543",
+    "phase2": "322433e938073fe8a9da3c20c08774a0b1b7f2b8bf21a19ea27b06ceea5bd351"
+  }
+}
