@@ -1,0 +1,11 @@
+# GU mod package supplied in the PreWater v4 installation.
+name = "ashen_lao_shan_lung"
+kind = "monster"
+title = "Ashen Lao-Shan Lung"
+game = "gu"
+version = "1.0.0"
+requires_core = "6.0.1"
+requires = []
+profile = "prewater"
+class = "Elder Dragon"
+code = "em012_01"

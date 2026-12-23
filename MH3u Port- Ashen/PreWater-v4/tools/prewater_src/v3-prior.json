@@ -1,0 +1,62 @@
+{
+  "sha256": "f2aea52d1ab93aaf536636d2bccc574502944120cfb5c0c375e461170c2e429b",
+  "folder": "MHGU Definitive Edition-MH3uV2 - Copy",
+  "files": [
+    [
+      "core",
+      "exefs/FB08F1D20FD1204FE7070672777F869B.ips",
+      11833,
+      "58807ef1190703e933bd5bd160a9160d040762107ed1f403a7ad8e8b31cb4c2a"
+    ],
+    [
+      "core",
+      "exefs/subsdk1",
+      2334664,
+      "acba354a7095aee7d7c3aeebeb8de5852a7b294c7bf3da7bbf3013b279f29e2b"
+    ],
+    [
+      "core",
+      "romfs/nativeNX/mhgu_de/micon_hd.tex",
+      1048600,
+      "7d76b225d3539c4c14492e322efd13b73ef5e08523404f1b6dfe446dcf4d456a"
+    ],
+    [
+      "core",
+      "romfs/nativeNX/mhgu_de/micon_sd.tex",
+      262168,
+      "3a894c860ac123ef9f26b3a0011f7e8b49cc45eff233aa31ac37f6324fdfe492"
+    ],
+    [
+      "tundra",
+      "romfs/nativeNX/mhgu_de/tundra.bin",
+      127492,
+      "e95d6497ee594e93921b6952716331891c88b155624524830045db010068b653"
+    ]
+  ],
+  "added": [
+    "romfs/nativeNX/arc/enemy/em012_01.arc",
+    "romfs/nativeNX/arc/weapon/w02/117.arc",
+    "romfs/nativeNX/arc/weapon/w04/052.arc",
+    "romfs/nativeNX/arc/weapon/w07/048.arc",
+    "romfs/nativeNX/chS/quest/questData/questData_0011253_chS.gmd",
+    "romfs/nativeNX/chS/quest/questData/questData_0011400_chS.gmd",
+    "romfs/nativeNX/chT/quest/questData/questData_0011253_chT.gmd",
+    "romfs/nativeNX/chT/quest/questData/questData_0011400_chT.gmd",
+    "romfs/nativeNX/eng/quest/questData/questData_0011253_eng.gmd",
+    "romfs/nativeNX/eng/quest/questData/questData_0011400_eng.gmd",
+    "romfs/nativeNX/fre/quest/questData/questData_0011253_fre.gmd",
+    "romfs/nativeNX/fre/quest/questData/questData_0011400_fre.gmd",
+    "romfs/nativeNX/ger/quest/questData/questData_0011253_ger.gmd",
+    "romfs/nativeNX/ger/quest/questData/questData_0011400_ger.gmd",
+    "romfs/nativeNX/ita/quest/questData/questData_0011253_ita.gmd",
+    "romfs/nativeNX/ita/quest/questData/questData_0011400_ita.gmd",
+    "romfs/nativeNX/loc/arc/quest/q0011253.arc",
+    "romfs/nativeNX/loc/arc/quest/q0011400.arc",
+    "romfs/nativeNX/loc/quest/questData/questData_0011253.ext",
+    "romfs/nativeNX/loc/quest/questData/questData_0011400.ext",
+    "romfs/nativeNX/loc/quest/questLink/questLink_0011253.qdl",
+    "romfs/nativeNX/loc/quest/questLink/questLink_0011400.qdl",
+    "romfs/nativeNX/spa/quest/questData/questData_0011253_spa.gmd",
+    "romfs/nativeNX/spa/quest/questData/questData_0011400_spa.gmd"
+  ]
+}
