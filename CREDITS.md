@@ -1,4 +1,4 @@
-# Credits
+# Credits for Definitive Addition
 
 MHGU Definitive Edition, Copyright © 2026 Scrimas and contributors. Licensed under the GNU General Public License v3.0
 or later (LICENSE). Source: https://github.com/Scrimas/MHGU-Definitive-Edition (each release is the tag of the same
