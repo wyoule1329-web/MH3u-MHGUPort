@@ -1,0 +1,14 @@
+name = "great_desert_night"
+title = "Great Desert at Night"
+kind = "map"
+game = "3u"
+version = "1.0.0"
+requires_core = "6.0.1"
+profile = "prewater"
+overlay = "jhen"
+requires = []
+folder = 43
+quest = 11161
+day_folder = 33
+archives = ["a00.arc", "a01.arc", "a02.arc", "m43d.arc"]
+preview = ".github/icons/Great_Desert_Night.png"

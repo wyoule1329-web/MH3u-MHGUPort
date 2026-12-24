@@ -1,0 +1,12 @@
+name = "jhen_mohran"
+title = "Jhen Mohran"
+kind = "monster"
+game = "3u"
+version = "1.0.0"
+requires_core = "6.0.1"
+profile = "prewater"
+overlay = "jhen"
+requires = []
+class = "Elder Dragon"
+code = "em092_12"
+portrait = ".github/icons/Jhen_Mohran.png"

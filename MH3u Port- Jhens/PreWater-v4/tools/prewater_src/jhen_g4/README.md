@@ -1,0 +1,34 @@
+# Jhen G4 V6 build tools
+
+Use the [build and packaging commands](../../../notes/prewater-jhen.md) from the repository root. The [controller](../../prewater_jhen.py) runs this source in a temporary folder under `dump/`, verifies the results against [expected.json](expected.json) and installs the local overlay in `dump/prewater/jhen-v6/Patch/`.
+
+Paths below are relative to this folder. The source requires the original compiled PreWater v4 module, MHGU RomFS data and the MH3U Wii U game archive. The original V6 portraits are rebuilt locally.
+
+## Build 6
+
+* sand.py reads the particle unit blocks and rewrites their RGB pairs and animated colour values after dusk.py generates the night textures. The original timing, alpha and emission parameters are retained. Mesh effects that already use the V5 night textures use a near-neutral multiplier. This supersedes the V5 runtime tint, which did not cover every generator.
+* Hallowed uses 25 local effect lists and three private copies for dust around the hunter. The Delex archive preserves all 499 original resources, then appends eight night effect lists and a dedicated effect bank. The selector uses the original Delex effect file ID 0x11048 and path hash, choosing the private bank only on quest 11161. The day bank remains available in the same archive.
+* sandcheck.py checks every changed colour word, animation key and resource reference. It exercises the compiled effect selector in synthetic ARM memory using the supplied manifests in two archive orders. It includes both day hunts, the nighttime quest, repeated transitions, posted quests, no quest and an unrelated quest. Testing in Suyu is still needed to see the final blended colours.
+
+## Previous changes included from build 5
+
+* logbook.py follows quests 11160 and 11161 into the post-hunt record panel, including the host's leased size record. It scopes the replacement to the result controller or its result call sites, restores the previous registry entries and retains the existing Monster List entries. The registry uses 216 and 245. The actual custom atlas cells are 216 and 197.
+* dusk.py creates Hallowed-specific effect paths inside em092_13. It edits the scrolling sand, foam, dust, jet and rock textures, and routes the two projectile lookups and the effect bank by quest. Day quests still read the original bank and rock. Effect IDs, model geometry and emission timing are preserved.
+* tower.py rebuilds the one shared sky texture in both m39d areas. The clouds come from the existing horizon layer and the m34d sky layer. The moon uses m32d. Stars are sampled from the previous dome. To regenerate the before and after texture preview after the build, run `python -c "import tower; tower.proof()"` with DejaVu Sans available.
+* v5check.py, counts.py, armcheck.py and regression.py check the result panel calls and sprite bindings, both effect resource orders, day quest controls, boulder redirects and the packed sky. The mock UI has no renderer. Final lighting, timing and result display still require a Suyu hunt.
+
+## Previous changes included from build 4
+
+* hunt.py appends quests 11160 and 11161 based on 11150. Titles and objectives are taken from MH3U 01712 and 11823. The normal quest retains its V3 number and data. Both use the G4 gate. The English gear and Notes strings apply to all seven language slots.
+* hooks.py and routing.py validate each ARM instruction before editing it, refresh the text segment hash and select the resources by active or posted quest. The port keeps the 012 stand-in and owner 33. The two archive variants of 092 are 12 and 13. Their model, material, visibility, five carve resources and two head collision files have separate keys. Unchanged resources are shared. A virtual icon index of 245 redirects to atlas cell 197. Requests for the original 197 use its identical copy at 196.
+* ground.py samples both versions of the crown at 198 points. The 340 faces are transformed to joint 4 space and exported as paired GU SBC resources plus private WALK sections. The original 27-piece section stays first for Dah’ren. The crown replaces pieces 1 and 2. The inside of the mouth is piece 3 and stays unchanged. This changes hunter footing, leaving damage zones intact.
+* night.py runs the [Great Desert Night builder](../../../maps/3u/great_desert_night/tools/build_great_desert_night.py). The quest selector routes stage archive kinds 56 and 58 to m43d on quest 11161. Both day hunts retain m33d. The map UI and common maps keep the original folder. The ship and showdown use the original geometry with private texture keys, MH3U m20 night sky assets, blue ambient and directional light, tinted fog and disabled solar flares. The visual result needs live review.
+* dragon.py converts MH3U em025 and em085, regenerates envelopes and maps both skins to the host rig. surface.py seats the eight mining markers. The shared siege animations, behavior and tusk break switch are inherited from Dah’ren. The crystals use the GU body material with MH3U texture coordinates.
+* smith.py and outfit.py append G4 gear using the supplied MH3U equipment and GU siege templates. The extension points are the last TBLA and TXTA in tundra.bin. Hallowed Jhen uses items 3300 through 3303 plus shared materials, armor series 1414 and 1415, models 561 and 562, two W01 weapons on model 063 and W04 on model 028. The weapons are direct crafts with adapted stats. The previous seven Lucent rarity changes remain in place.
+* expansion.py edits item limits through 3303 and the Monster List through entry 167. The per-character records are 0xC5C and 0xD5C. The save hooks use the existing extension store and respect the current quest. Older totals are retained. These scripts never access an actual save.
+* regear.py maps the MH3U pelvis to the GU root and the optional female helmet ornaments to the head. It removes mismatched cloth chains and sets face visibility while preserving hair flags. armorcheck.py compares source and converted models in three poses.
+* hallcheck.py exercises selected ARM hooks and packed assets. placement.py checks group order and simulated board passes. counts.py checks repeated slays and save-store reloads. forgecheck.py and regression.py check listings and resources. motioncheck.py tests all eight anchor points at 87 motion starts per variant. Tests use synthetic memory and substitute services.
+
+## References and credits
+
+The supplied MH3uV2 / PreWater v4 project, the supplied MH3U and MHGU archives, and the MHGU Definitive Edition v6.0.1 implementation at https://github.com/Scrimas/MHGU-Definitive-Edition provided the reference. See its module/main.c, port.c, items.c, gear.c, quest.c and monsters/4u/dahren_mohran. ARC, model, texture, SDL and SBC helpers in this kit use the Definitive Edition tools and adaptations. The GPLv3 license is included. No game assets are included in this source kit.

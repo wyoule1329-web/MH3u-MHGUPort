@@ -1,0 +1,338 @@
+{
+  "exefs/FB08F1D20FD1204FE7070672777F869B.ips": {
+    "before": "fb8be2c7f168fb249d0fd0bb745a7d35134bc607fc0a68f2fcb7143bc3348c3e",
+    "after": "718311ebb2b1ea37757fc31d6b760e54f11f54943a3d31b9fb45172b1c69d319"
+  },
+  "exefs/subsdk1": {
+    "before": "d291b25ac7e31e202e8980f4f951dbaa92892b9d2bf020de4377410a427f7379",
+    "after": "7df42253189543950334b0e97fe6ffd7c92077f3bbc1adeee41423f4c59b7a49"
+  },
+  "romfs/nativeNX/arc/enemy/em092_12.arc": {
+    "before": null,
+    "after": "4374ca5e1c0fe23b1e41f03cfa80098cc0f37bc58c136a1c4069fc6336226bca"
+  },
+  "romfs/nativeNX/arc/enemy/em092_13.arc": {
+    "before": null,
+    "after": "5d6bc81d084ea45115e894e5dd20ad4106f7f0117de11dbaa2139b457d0dc89d"
+  },
+  "romfs/nativeNX/arc/enemy/ems049_00.arc": {
+    "before": "db6612bf089ea2c8050524e57210d8b2e26b03b3f888e1a82c541dac12059a54",
+    "after": "84e060bd8dbcde27fe9ffb257f1cadc6149e47c0fe254f5c7d5b463bdacca6fa"
+  },
+  "romfs/nativeNX/arc/player/com/f/559/arm.arc": {
+    "before": null,
+    "after": "a9d883786d5c819c6afa32c5fe390dfa2077014fc2ea1c566ef9fb0555dec2f3"
+  },
+  "romfs/nativeNX/arc/player/com/f/559/body.arc": {
+    "before": null,
+    "after": "429db6680c00043629bc93afdbff2865788c27ba08a7b7b5d4853ed502d41466"
+  },
+  "romfs/nativeNX/arc/player/com/f/559/helm.arc": {
+    "before": null,
+    "after": "6911289bf1b0233a9464b87d4ec869e4c0582bf821cae20be75857f6aa3d480f"
+  },
+  "romfs/nativeNX/arc/player/com/f/559/leg.arc": {
+    "before": null,
+    "after": "2ce0cc0d391fec27bc9ad21056ed99d9385fcadaacdb91df52a70ed063c6256d"
+  },
+  "romfs/nativeNX/arc/player/com/f/559/wst.arc": {
+    "before": null,
+    "after": "fa24740542122e5c5d7cb6b5ff80b50d06747c9f39689b3adcac6f9601322fb0"
+  },
+  "romfs/nativeNX/arc/player/com/f/560/arm.arc": {
+    "before": null,
+    "after": "8296efbb42402d24bdc3424b48f7b0e88b9e5de2d4e443d97351aa454c60fa3a"
+  },
+  "romfs/nativeNX/arc/player/com/f/560/body.arc": {
+    "before": null,
+    "after": "6308a9eb3df80a4c772f30a15d5a9cd93541cf6c44f80dddaf2ca9a822698e26"
+  },
+  "romfs/nativeNX/arc/player/com/f/560/helm.arc": {
+    "before": null,
+    "after": "4fd39b29809d383ac7c7ca6038cbb3d65b53520c21f4af5c84fe56c1c6cc80a9"
+  },
+  "romfs/nativeNX/arc/player/com/f/560/leg.arc": {
+    "before": null,
+    "after": "bbc7fd8496e91669fe4813b6d22475dbb5a7119476ffba5f1f28fcbe098308d4"
+  },
+  "romfs/nativeNX/arc/player/com/f/560/wst.arc": {
+    "before": null,
+    "after": "a09f24197538de480fc5a63e95b38b6dc47e7fe92b63b391adb67655ec5b8871"
+  },
+  "romfs/nativeNX/arc/player/com/f/561/arm.arc": {
+    "before": null,
+    "after": "7fccee8598ab1084e11250e4d841e262ff51fca4297871eadeb1374da28c50b9"
+  },
+  "romfs/nativeNX/arc/player/com/f/561/body.arc": {
+    "before": null,
+    "after": "43bca5a034f0f84d4c02cfbe67cdc7e98e350f0ce8141e115b732747c5162606"
+  },
+  "romfs/nativeNX/arc/player/com/f/561/helm.arc": {
+    "before": null,
+    "after": "7899705a4c3ce465b890f15579ff5139afba5d3b2087431b765126a6c05122e0"
+  },
+  "romfs/nativeNX/arc/player/com/f/561/leg.arc": {
+    "before": null,
+    "after": "966f821e00f925701a412e9ed0644ab4a2bc0b86c6aff750f8afbf438239ff5a"
+  },
+  "romfs/nativeNX/arc/player/com/f/561/wst.arc": {
+    "before": null,
+    "after": "4ba9f912428728726b2e12881d500e5c550770b5159594d881ea724431ad08b1"
+  },
+  "romfs/nativeNX/arc/player/com/f/562/arm.arc": {
+    "before": null,
+    "after": "09193b7ce003e500af2332c8c4b854015611617979f153f076ad4a87096867b2"
+  },
+  "romfs/nativeNX/arc/player/com/f/562/body.arc": {
+    "before": null,
+    "after": "479a70e3279a25af75c7d5be856c41c3533c7478e3a80046822af51fd2e996d8"
+  },
+  "romfs/nativeNX/arc/player/com/f/562/helm.arc": {
+    "before": null,
+    "after": "ac3f49dc505b6a12b41b15e55fbc8aef59a55bb48a3b6def2a367001dd583d5f"
+  },
+  "romfs/nativeNX/arc/player/com/f/562/leg.arc": {
+    "before": null,
+    "after": "f18ef0ada1cfe5462f731d08fcf52e7484ffb6dd016d106b35566e66eaf02633"
+  },
+  "romfs/nativeNX/arc/player/com/f/562/wst.arc": {
+    "before": null,
+    "after": "0ee320a8026c2fca57b3c2c4bc6a70fec5068b3d17858217be02105109b9c40e"
+  },
+  "romfs/nativeNX/arc/player/com/m/559/arm.arc": {
+    "before": null,
+    "after": "1ae562d3be0065273d02b821d7b8a7a956b2e3cf3f073e376408e59429116c94"
+  },
+  "romfs/nativeNX/arc/player/com/m/559/body.arc": {
+    "before": null,
+    "after": "54941e08edb21316f4321240c4e68c7a4eb2f63d8169c10dc9958e8badd1e9ba"
+  },
+  "romfs/nativeNX/arc/player/com/m/559/helm.arc": {
+    "before": null,
+    "after": "79df7ba348479fe27c57bb7fca9623862e1f0591faa39ff3f5d0fbc7fb8a1e6f"
+  },
+  "romfs/nativeNX/arc/player/com/m/559/leg.arc": {
+    "before": null,
+    "after": "c57dacc413d2bb0bcce18db0f03437a3a9fa6f72c24a6af9c5a3ba29858ac5af"
+  },
+  "romfs/nativeNX/arc/player/com/m/559/wst.arc": {
+    "before": null,
+    "after": "a3fda1120dccb701df983ac74edf4f8c9c9301dcae68ce9e37e64c158adb2dce"
+  },
+  "romfs/nativeNX/arc/player/com/m/560/arm.arc": {
+    "before": null,
+    "after": "c3b3bd1b794a81640cbde8b407b9acaa1576579d893b2444cb1987e767d06da5"
+  },
+  "romfs/nativeNX/arc/player/com/m/560/body.arc": {
+    "before": null,
+    "after": "eb0c8bb820dfc4c9aaae771e4f0605e2c5d2bc15fb23915a5d375def471c0a4b"
+  },
+  "romfs/nativeNX/arc/player/com/m/560/helm.arc": {
+    "before": null,
+    "after": "21a75772a075095477bcebdce6faf3d73c6a77b1d14a110c0722a42eba32b7a4"
+  },
+  "romfs/nativeNX/arc/player/com/m/560/leg.arc": {
+    "before": null,
+    "after": "4a680274ec8737f0017e45c85c8d8aa48eb60eec6c27be7cb524b4acad702956"
+  },
+  "romfs/nativeNX/arc/player/com/m/560/wst.arc": {
+    "before": null,
+    "after": "26df46288db8d6d1b987ef6aac34fd914b07fff8f5591c9abd7435e9cb585af8"
+  },
+  "romfs/nativeNX/arc/player/com/m/561/arm.arc": {
+    "before": null,
+    "after": "e13732332e3594d99593545c0e98c81b5a7ecd25ce9be64d6ed70b3762c23dd0"
+  },
+  "romfs/nativeNX/arc/player/com/m/561/body.arc": {
+    "before": null,
+    "after": "1ff468be4eec4d6a514419dd2a9132ccb8d45200e063a4724754ecc71bf549f7"
+  },
+  "romfs/nativeNX/arc/player/com/m/561/helm.arc": {
+    "before": null,
+    "after": "8d75d2452c185fbb9d057ccdff332e38a78d890871618c1da53898cb453f34db"
+  },
+  "romfs/nativeNX/arc/player/com/m/561/leg.arc": {
+    "before": null,
+    "after": "1ebb7437fafcc20803a0ed34742026680617ae0541368b828030c03259bef36a"
+  },
+  "romfs/nativeNX/arc/player/com/m/561/wst.arc": {
+    "before": null,
+    "after": "cfbf1d8c157486ab6aae14c9660070fd8eb80e545898ef0ae0a480124481f176"
+  },
+  "romfs/nativeNX/arc/player/com/m/562/arm.arc": {
+    "before": null,
+    "after": "8a5b42bab6ff178b60bdf0b15b93d1745d5930adc7935f6600dc197d5572b05c"
+  },
+  "romfs/nativeNX/arc/player/com/m/562/body.arc": {
+    "before": null,
+    "after": "1d32218a1cb05eac60bf519591cc642e8d995e00daa50e2e5f06434942685bde"
+  },
+  "romfs/nativeNX/arc/player/com/m/562/helm.arc": {
+    "before": null,
+    "after": "537bf572ce97a3b065512adb91fb10680735217697b864de19181862a4837a62"
+  },
+  "romfs/nativeNX/arc/player/com/m/562/leg.arc": {
+    "before": null,
+    "after": "3e51d4874198ebc2b031609ae680e16f72a43905ee57036f02ce25549791c570"
+  },
+  "romfs/nativeNX/arc/player/com/m/562/wst.arc": {
+    "before": null,
+    "after": "c745c5851ea886b2a4db7040339041fb2ba61385ca0ef990848f854fae199f8f"
+  },
+  "romfs/nativeNX/arc/stage/m39d/a00.arc": {
+    "before": "1a62b0d390ab3374feb838e689dc800bcc0170d3144e5f117beef4957cd5813e",
+    "after": "4ef86f7edfa2b4bd6c589d4044fbed197a64aba5edd2a365b759a102c261633b"
+  },
+  "romfs/nativeNX/arc/stage/m39d/a01.arc": {
+    "before": "1b61633af0f08c3bd500b9463dad301c7c56f68ece1faaa842acaa073b41c175",
+    "after": "0c85b3a1807a9e8d673bbef005a1433724b9a7b67b7c727772e0893207d3bc9b"
+  },
+  "romfs/nativeNX/arc/stage/m43d/a00.arc": {
+    "before": null,
+    "after": "df8147542b731f627ff03d408673aeba35160b205cd27e4ec12baa2d1dc55cb5"
+  },
+  "romfs/nativeNX/arc/stage/m43d/a01.arc": {
+    "before": null,
+    "after": "faffd3696e5f76d31d7da0cf0f9080ef53cc050ec57a1a0081e812394a9661d3"
+  },
+  "romfs/nativeNX/arc/stage/m43d/a02.arc": {
+    "before": null,
+    "after": "92473ac58d6e533910a8c97f2de9782b47efba7497be81e0c6ebddd5d7a5b3af"
+  },
+  "romfs/nativeNX/arc/stage/m43d/m43d.arc": {
+    "before": null,
+    "after": "3b1a9bbcb85df062b0181e5f31c294ab5b0059263dfdabfaf5272bb09c29c93d"
+  },
+  "romfs/nativeNX/arc/weapon/w01/014.arc": {
+    "before": null,
+    "after": "ea24a828bd1a5fa2d37f9a26e41a0c52cdacffc66e8107de8d871d4487eedb29"
+  },
+  "romfs/nativeNX/arc/weapon/w01/063.arc": {
+    "before": null,
+    "after": "6378dfa3d005832f98a9fdc103a1664fcbca74a65f4ccaea01e11c0a8d17384b"
+  },
+  "romfs/nativeNX/arc/weapon/w02/045.arc": {
+    "before": null,
+    "after": "bf20dc7245405dfecfd5a8fcabc11f7eb5f3c90816de5577a024127447869690"
+  },
+  "romfs/nativeNX/arc/weapon/w04/027.arc": {
+    "before": null,
+    "after": "ae09ed0ee3c81bd058424eeb3fac038c826caa9557f9678094ed4b5aa73b3e74"
+  },
+  "romfs/nativeNX/arc/weapon/w04/028.arc": {
+    "before": null,
+    "after": "31b845f79049927ffe75f2ba5e075e50f9ebb4be6c13ca3c04d757184b84f0fb"
+  },
+  "romfs/nativeNX/arc/weapon/w07/049.arc": {
+    "before": null,
+    "after": "519169efb75ca7ee3ebd39c3bfb2ba953cdc6c24097eaec1922089d017b0d1eb"
+  },
+  "romfs/nativeNX/arc/weapon/w08/047.arc": {
+    "before": null,
+    "after": "9b961a7cb8667c62c1616f76e04675c513a589ceaca985fe0a0457a5abc71702"
+  },
+  "romfs/nativeNX/arc/weapon/w09/020.arc": {
+    "before": null,
+    "after": "6ed45f1c407a99d489a50b69216d887c15b9e67bffc8037ee3d7d593c7b833bd"
+  },
+  "romfs/nativeNX/arc/weapon/w10/036.arc": {
+    "before": null,
+    "after": "b3a43ec34be235ff032dd942cc5ec9fcf2e97b461cf0e806c13d7b449c9a4ceb"
+  },
+  "romfs/nativeNX/chS/quest/questData/questData_0011160_chS.gmd": {
+    "before": null,
+    "after": "635859088ae9f0c5c16f145dafbb93c88b9f58cab161165e2b7b5b9c9fe34fae"
+  },
+  "romfs/nativeNX/chS/quest/questData/questData_0011161_chS.gmd": {
+    "before": null,
+    "after": "366cdb55601c1085cbce7b0ed5023b70c1f9f8d70482341e66584a50dd2dde1d"
+  },
+  "romfs/nativeNX/chT/quest/questData/questData_0011160_chT.gmd": {
+    "before": null,
+    "after": "bb6135f2587bfddedc470c1cdb535de56095f7f80d268d6139dfd56b16e702dc"
+  },
+  "romfs/nativeNX/chT/quest/questData/questData_0011161_chT.gmd": {
+    "before": null,
+    "after": "69ff6835be0f9d3bd6f9650918de362f75ca9f811fe14311f37b281252f8340f"
+  },
+  "romfs/nativeNX/eng/quest/questData/questData_0011160_eng.gmd": {
+    "before": null,
+    "after": "960e2954e59f7e8645220e2a9ddd4c0c862802038ffc2dc1f4d22693a8534eb4"
+  },
+  "romfs/nativeNX/eng/quest/questData/questData_0011161_eng.gmd": {
+    "before": null,
+    "after": "3908f3af0e7b70ca7d1bc172411a94c59ceb0485239432355d41087b494b0021"
+  },
+  "romfs/nativeNX/fre/quest/questData/questData_0011160_fre.gmd": {
+    "before": null,
+    "after": "af6f67a7a039aa6817ae4be9c01e9e1141a534dc965b8fe95bd5136b71207158"
+  },
+  "romfs/nativeNX/fre/quest/questData/questData_0011161_fre.gmd": {
+    "before": null,
+    "after": "e2ebb332d7038f6197d06405c6fa9fa3158f169bdeb0e90a9c4ba6702890645f"
+  },
+  "romfs/nativeNX/ger/quest/questData/questData_0011160_ger.gmd": {
+    "before": null,
+    "after": "1b286f4cff3fa75bd3aedfc3acf2b85504eae6b684cbca70bafdfc9562aadeb1"
+  },
+  "romfs/nativeNX/ger/quest/questData/questData_0011161_ger.gmd": {
+    "before": null,
+    "after": "c1e7f07eae76bc6880a9f6c5e674a2c056902236ba2dd7b59014cbc5444a5bf3"
+  },
+  "romfs/nativeNX/ita/quest/questData/questData_0011160_ita.gmd": {
+    "before": null,
+    "after": "ddf14a840db8b948b2902a9e6407154140d9dbfde9521c492d2b2a8b60202ac8"
+  },
+  "romfs/nativeNX/ita/quest/questData/questData_0011161_ita.gmd": {
+    "before": null,
+    "after": "a8e824838ee0fe673ef932bbcb3a9fc6b6f3be14c44b5b62cd5ba75d63dca729"
+  },
+  "romfs/nativeNX/loc/arc/quest/q0011160.arc": {
+    "before": null,
+    "after": "7f9dbbef1c8adcd5b7bb66d64b991afd15ebba8d64747352ad73651f13f46df3"
+  },
+  "romfs/nativeNX/loc/arc/quest/q0011161.arc": {
+    "before": null,
+    "after": "321ff3f37e05f16d053a7f4d675d75ca8b95607403741e7ba2833e6d89cc9f8c"
+  },
+  "romfs/nativeNX/loc/quest/questData/questData_0011160.ext": {
+    "before": null,
+    "after": "f63755fac5d10045c1e1b236b3f5ecf7ed417eed32ad844946146872574927fc"
+  },
+  "romfs/nativeNX/loc/quest/questData/questData_0011161.ext": {
+    "before": null,
+    "after": "15cb99e72bbdcb384fa7ef414563d1eb9a20b7b5e778987ae08ce042fafab527"
+  },
+  "romfs/nativeNX/loc/quest/questLink/questLink_0011160.qdl": {
+    "before": null,
+    "after": "4c64337f2dee7f3943737dfb6d736626c9771cd7ca333076b3896a787183a4c9"
+  },
+  "romfs/nativeNX/loc/quest/questLink/questLink_0011161.qdl": {
+    "before": null,
+    "after": "b561df072dbd3d55e0d33f0b25f579df89181c5b1cffdce25b4e58fdea12673c"
+  },
+  "romfs/nativeNX/mhgu_de/dahren_mohran.bin": {
+    "before": "a0e1f161605e6859d032d5e440d03aa70038cfbf0aaed97be53842946aa20264",
+    "after": "95bbbc8b471beb54b95be20fe72e207bbaa24bfa1cbd7731c4091d9b9a4b6222"
+  },
+  "romfs/nativeNX/mhgu_de/micon_hd.tex": {
+    "before": "da6ea4c13db4f3f6940286a4e5ddb14256ba3299a11a1a57750967efff73c593",
+    "after": "d06071b8340729e25f0a07b150e96e8bd4dbc9630b391a7ab2f3cc64e1df23cc"
+  },
+  "romfs/nativeNX/mhgu_de/micon_sd.tex": {
+    "before": "a752ae0d95a3b804a4054270afbe931e1ad8deeecbd02300c360e7d8a734a853",
+    "after": "04a5f8c5d7c3ed005f4825605b72d9143b1ce538e00c0cb8123e33bcd36ccac9"
+  },
+  "romfs/nativeNX/mhgu_de/tundra.bin": {
+    "before": "7f2503cc98abf9aaaba576f82b7590e2044a521da0343c9e115d551bfbe8a021",
+    "after": "c56f198fbbd441254063cddaa90e107375320621e564a2eeb92ebf361ba2c732"
+  },
+  "romfs/nativeNX/spa/quest/questData/questData_0011160_spa.gmd": {
+    "before": null,
+    "after": "28f76e13e457d6edcaf6ded9d20f46371d0e0058c8423f1a9e155ea9d07115e3"
+  },
+  "romfs/nativeNX/spa/quest/questData/questData_0011161_spa.gmd": {
+    "before": null,
+    "after": "d3c0b1a88a9bdba27922a459f97efbdddf3ee5c245b9251334493105b84b3358"
+  }
+}
