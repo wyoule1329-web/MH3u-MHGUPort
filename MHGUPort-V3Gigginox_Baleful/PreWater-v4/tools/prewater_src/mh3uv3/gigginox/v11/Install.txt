@@ -1,0 +1,30 @@
+Gigginox G2 v11 | The Creeping Venom
+For the working v10 mod on MHGU 1.4 in Suyu
+
+Install
+
+1. Close MHGU. Open the enabled v10 mod folder containing exefs and romfs.
+2. Back up these two files outside the mod directory.
+
+   exefs/subsdk1
+   romfs/nativeNX/arc/enemy/ems044_12.arc
+
+3. Extract Gigginox-G2-v10-to-v11.zip directly into that folder. Merge the
+   folders and replace just those two files. Keep v10's em003_12.arc,
+   the existing IPS, and the other mod files. Keep one enabled copy.
+4. Restart MHGU and begin a fresh Hub G2 hunt in The Creeping Venom.
+
+What to check
+
+* Gigginox should start with the normal MH3U skin. During rage, look for
+  the dark skin, harder head and neck, and softer tail. The normal skin
+  and hitzones should return together when rage ends. Check a second roar.
+* Fightable Tundra Giggi are 50% larger in each dimension. Body collision,
+  camera collision and attack reach are scaled with the model. Damage,
+  animations' timing, the boss and the hatchling effect keep v10 values.
+* The poison sac should still settle, pulse twice and burst after 90
+  animation ticks. An interrupted move can still cancel the bomb.
+
+The checks were run offline. The exact rendering and player contact need
+confirmation in Suyu. No save changes are required. To roll back, close
+the game and restore the two v10 backups together.

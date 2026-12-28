@@ -1,0 +1,17 @@
+Lucent Nargacuga v8  |  Male Lambent Casque hair fix
+
+Use this patch with the working v7 mod. Only the male Blademaster
+Lambent Casque has an open crown. The other Lucent helmets keep
+their existing hair visibility settings.
+
+1. Close Suyu and back up the following v7 file outside the mod folder.
+   romfs/nativeNX/arc/player/com/m/569/helm.arc
+2. Extract Lucent-Lambent-Casque-v7-to-v8.zip into the existing mod
+   folder containing romfs and exefs. Merge romfs and replace helm.arc.
+3. Restart Suyu and check the Lambent Casque at the smithy. Rotate
+   the preview to check the front and back of your selected hairstyle.
+
+The patch changes only hair visibility. It keeps the character's selected
+hairstyle and color, including the option to wear no hair. Some longer
+hairstyles may overlap the helmet. The preview uses MH3U sample geometry.
+To undo, restore the single helm.arc from your backup or the v7 ZIP.

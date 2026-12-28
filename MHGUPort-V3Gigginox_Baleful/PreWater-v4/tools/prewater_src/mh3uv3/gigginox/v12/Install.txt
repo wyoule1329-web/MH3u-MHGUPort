@@ -1,0 +1,28 @@
+Gigginox G2 v12 | The Creeping Venom
+Incremental update for MHGU 1.4 with the v11 mod in Suyu
+
+Installation
+
+1. Close MHGU completely. Open the enabled v11 mod directory that
+   contains exefs and romfs.
+2. Back up both of these files outside the mod directory.
+
+   exefs/subsdk1
+   romfs/nativeNX/arc/enemy/em003_12.arc
+
+3. Extract Gigginox-G2-v11-to-v12.zip into the v11 directory. Merge the
+   folders. Replace both files together so the code and textures match.
+   Keep the existing IPS and the larger Giggi file ems044_12.arc.
+   Use one enabled copy of the mod.
+4. Start MHGU again and take a fresh Hub G2 hunt in The Creeping Venom.
+
+In the hunt
+
+Gigginox should start with the pale MH3U skin. During the rage roar,
+look for the dark back and neck as the head and neck harden and the tail
+softens. Watch for the pale skin and normal hitzones to return together.
+The same change should happen again on the next rage cycle.
+
+These were offline checks. The Suyu renderer has not been tested here.
+No changes to your save are required. To roll back, close MHGU and
+restore both v11 files together.

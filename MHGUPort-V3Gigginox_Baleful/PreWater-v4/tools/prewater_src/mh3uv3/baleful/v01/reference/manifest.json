@@ -1,0 +1,202 @@
+{
+  "exefs/FB08F1D20FD1204FE7070672777F869B.ips": {
+    "sha256": "f2175805cc94206f8e9d1ba1059e0ffdb243ccb984fad55d14b7cb0d975cdf36",
+    "bytes": 11833,
+    "replaces": "4e88bce162d399d8bc5d2eea218fef7c50008330c5196e984b2a72de26d81a69"
+  },
+  "exefs/subsdk1": {
+    "sha256": "ed507dbbd29148b9846bb81e4bd0d5637546fc756ba5d81f7783e46dd9166b7f",
+    "bytes": 2334664,
+    "replaces": "e8c74fd8a50e86ab88ee6bd7aa5549a7fbadd24681be7410285e98222ceb9809"
+  },
+  "romfs/nativeNX/arc/enemy/em003_13.arc": {
+    "sha256": "1311c40c844575d18ed7de0daa6a70b71dd558731a638848aa5eb36e3fe12628",
+    "bytes": 18711197,
+    "replaces": null
+  },
+  "romfs/nativeNX/arc/player/com/f/565/arm.arc": {
+    "sha256": "238a0856adf70b4015c1004ace15df99c271294c720bb792088d1d5781d34e14",
+    "bytes": 73027,
+    "replaces": null
+  },
+  "romfs/nativeNX/arc/player/com/f/565/body.arc": {
+    "sha256": "e4c6215fc97e57d236142f9644d58030afad769cc3bb6f5f56a3cee93954dd1a",
+    "bytes": 87280,
+    "replaces": null
+  },
+  "romfs/nativeNX/arc/player/com/f/565/helm.arc": {
+    "sha256": "c62dea2a3dee1711bc9432449e7dc0d13e02017d29541ce98f36510320e99ef8",
+    "bytes": 68749,
+    "replaces": null
+  },
+  "romfs/nativeNX/arc/player/com/f/565/leg.arc": {
+    "sha256": "adf35b371a3ce6aa759e3505ef376ab7a20bbae4fe53dd91725c38b4383f605b",
+    "bytes": 82519,
+    "replaces": null
+  },
+  "romfs/nativeNX/arc/player/com/f/565/wst.arc": {
+    "sha256": "1164bda268a9e0f883506a7d10a5d224c774472e9f21823f71cb06fecf3431be",
+    "bytes": 78503,
+    "replaces": null
+  },
+  "romfs/nativeNX/arc/player/com/f/566/arm.arc": {
+    "sha256": "5132387f7bd87206004a444f384189f1eb5c4640fa554bbd4971f021dd388e38",
+    "bytes": 69671,
+    "replaces": null
+  },
+  "romfs/nativeNX/arc/player/com/f/566/body.arc": {
+    "sha256": "da24b56e29cea65a5d5e50643c49adff5e5eb3cb0327f0aa34f0331855bb7102",
+    "bytes": 86936,
+    "replaces": null
+  },
+  "romfs/nativeNX/arc/player/com/f/566/helm.arc": {
+    "sha256": "29e2f8ba257e7d4acb91e1950ab3bc67825958da0b8654a6e8a7343b4623d1b1",
+    "bytes": 64689,
+    "replaces": null
+  },
+  "romfs/nativeNX/arc/player/com/f/566/leg.arc": {
+    "sha256": "697d521e4d06ada1242ba5987d018c0deb4621cd8193534cd5c4993996c7b558",
+    "bytes": 79574,
+    "replaces": null
+  },
+  "romfs/nativeNX/arc/player/com/f/566/wst.arc": {
+    "sha256": "bd1db283b0cf31e5af1c8b766e9cc477288892454902a415f1aa1bc2f9d1f754",
+    "bytes": 73528,
+    "replaces": null
+  },
+  "romfs/nativeNX/arc/player/com/m/565/arm.arc": {
+    "sha256": "e6a54fb1403455c629b1ecb6683f6e0d22e11eda876c454c3365c6615b1e7a7b",
+    "bytes": 72868,
+    "replaces": null
+  },
+  "romfs/nativeNX/arc/player/com/m/565/body.arc": {
+    "sha256": "9ecc17a31502ff5d95c64df7288fe8badc485a0efb725673bd049581d9e1206b",
+    "bytes": 86616,
+    "replaces": null
+  },
+  "romfs/nativeNX/arc/player/com/m/565/helm.arc": {
+    "sha256": "960d45f1c49f735df9baf75ef570b66a3faf7f3a760ba35bdc27bc00a7d2d935",
+    "bytes": 61036,
+    "replaces": null
+  },
+  "romfs/nativeNX/arc/player/com/m/565/leg.arc": {
+    "sha256": "cf86c23e078b5302b0552305e5acb3d2727294f96dc50774ad102214508eda05",
+    "bytes": 75691,
+    "replaces": null
+  },
+  "romfs/nativeNX/arc/player/com/m/565/wst.arc": {
+    "sha256": "7b83d0cfa8883f686472946c940188a2d0b5a0bedde0679c09572081184529f2",
+    "bytes": 78152,
+    "replaces": null
+  },
+  "romfs/nativeNX/arc/player/com/m/566/arm.arc": {
+    "sha256": "68738fd201806a169be0c52c3c4297fadc0c4ab3cc633dc2655d2db1604f6e17",
+    "bytes": 75420,
+    "replaces": null
+  },
+  "romfs/nativeNX/arc/player/com/m/566/body.arc": {
+    "sha256": "20bd545f0edb7f8d755a024f35c4e3fbf09179f868a54094a04ef537c82e8f68",
+    "bytes": 83684,
+    "replaces": null
+  },
+  "romfs/nativeNX/arc/player/com/m/566/helm.arc": {
+    "sha256": "e3c084528054dadd8f1573d5dd021a04599fccbe1dbb489e2c2c3edab5613575",
+    "bytes": 64875,
+    "replaces": null
+  },
+  "romfs/nativeNX/arc/player/com/m/566/leg.arc": {
+    "sha256": "1d764216dc5f00154c1e13700530e246b71c56aba0e91bda22a88c67fd7f05f2",
+    "bytes": 76321,
+    "replaces": null
+  },
+  "romfs/nativeNX/arc/player/com/m/566/wst.arc": {
+    "sha256": "70d5fbad0cef9b07374b6b95f1393e0d532d0e55902fc855c891f182dda173c0",
+    "bytes": 75313,
+    "replaces": null
+  },
+  "romfs/nativeNX/arc/weapon/w06/038.arc": {
+    "sha256": "2703a09661c0a51881af7ff4799054fa2b706699301dcfbbbab40e70368152d3",
+    "bytes": 83050,
+    "replaces": null
+  },
+  "romfs/nativeNX/arc/weapon/w07/052.arc": {
+    "sha256": "1a72aa40007958727b64551c9dcc3155cbef6080599471a8d4b4effb8bf4eb34",
+    "bytes": 83174,
+    "replaces": null
+  },
+  "romfs/nativeNX/arc/weapon/w11/062.arc": {
+    "sha256": "ef8dd7a8475c7778cf1e825653e920d2122e5d45ccc984c0cf79eaee820b3915",
+    "bytes": 73997,
+    "replaces": null
+  },
+  "romfs/nativeNX/arc/weapon/w12/031.arc": {
+    "sha256": "6dedd2b925848fef0b4571a256f823da3a07874d978fa0eb2a22715e7782e353",
+    "bytes": 77634,
+    "replaces": null
+  },
+  "romfs/nativeNX/chS/quest/questData/questData_0011163_chS.gmd": {
+    "sha256": "f6350fe735ebc8ddfff304b93ae07007764fdeaef9796953439cc0113b7a554c",
+    "bytes": 248,
+    "replaces": null
+  },
+  "romfs/nativeNX/chT/quest/questData/questData_0011163_chT.gmd": {
+    "sha256": "688655cd1de508c195fe0c0b3cff025ac09034447eed72d47ed76405e63cd94e",
+    "bytes": 240,
+    "replaces": null
+  },
+  "romfs/nativeNX/eng/quest/questData/questData_0011163_eng.gmd": {
+    "sha256": "1e16109836388f7fbafd9d750fa8d7c36f5c10fd94d68b1adc0ba983b74d9d30",
+    "bytes": 336,
+    "replaces": null
+  },
+  "romfs/nativeNX/fre/quest/questData/questData_0011163_fre.gmd": {
+    "sha256": "7b1464ed371f4ad84f2144e5e1febf31de054f8deb1a66bcf071cf83f0482a56",
+    "bytes": 279,
+    "replaces": null
+  },
+  "romfs/nativeNX/ger/quest/questData/questData_0011163_ger.gmd": {
+    "sha256": "3fbc368e9342344800987e4a779ee4a88ef3996553f365a32fcf8ea714e2f371",
+    "bytes": 274,
+    "replaces": null
+  },
+  "romfs/nativeNX/ita/quest/questData/questData_0011163_ita.gmd": {
+    "sha256": "33875cc15205ca49670fab14aded8c42957452d3846637fe70c29f3092b70606",
+    "bytes": 258,
+    "replaces": null
+  },
+  "romfs/nativeNX/loc/arc/quest/q0011163.arc": {
+    "sha256": "a48f430a54cb9643430a06391b211cef2a0086577011e0f4329f9dd3b1d40e4f",
+    "bytes": 35364,
+    "replaces": null
+  },
+  "romfs/nativeNX/loc/quest/questData/questData_0011163.ext": {
+    "sha256": "6121a3298cae9a3018b2c3a78633878722f0720f58213cae8d4b253e83cfd229",
+    "bytes": 369,
+    "replaces": null
+  },
+  "romfs/nativeNX/loc/quest/questLink/questLink_0011163.qdl": {
+    "sha256": "01b6e39bc4125d8f27acb3f8bc9976bf56cd4b3a8a6d6a6ee4a681f3be107be2",
+    "bytes": 308,
+    "replaces": null
+  },
+  "romfs/nativeNX/mhgu_de/micon_hd.tex": {
+    "sha256": "9abddc851c26522ca041a1736aa3e0a326d929c1b36944ed750199863a2da890",
+    "bytes": 1048600,
+    "replaces": "3315091c95095f31062cc8afb1d7d3b3cdac3e652937b7b98c631052ba4833fd"
+  },
+  "romfs/nativeNX/mhgu_de/micon_sd.tex": {
+    "sha256": "0c5c42d2e6e30583b13499d2a2ea99829e417f7dac9114b2837db90c6879079a",
+    "bytes": 262168,
+    "replaces": "d39947edd808c908a97da7d60ec02e019cabe9f9871e4ff580c711971e088c73"
+  },
+  "romfs/nativeNX/mhgu_de/tundra.bin": {
+    "sha256": "adf4544105f81bc8bc6dc7b84007dbb9d5a1dffa5ee6ce05dd8c145dc20466d5",
+    "bytes": 162400,
+    "replaces": "1c351f83a2da14a87f4123422fceb813b7070a68fd0b24e569c9f4465513c404"
+  },
+  "romfs/nativeNX/spa/quest/questData/questData_0011163_spa.gmd": {
+    "sha256": "0a2908076376d1069d419a0e4f7b3b5e9c66dc5c28d0e59be5ff3456eb6e672b",
+    "bytes": 288,
+    "replaces": null
+  }
+}

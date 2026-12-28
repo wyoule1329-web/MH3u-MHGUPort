@@ -1,0 +1,45 @@
+Baleful Gigginox v1  |  Static in the Tundra  |  MHGU 1.4 on Suyu
+
+Requires the working Gigginox v20 installation, including the earlier PreWater
+and Jhen content. This ZIP is an incremental mod update.
+
+1. Close the game and Suyu. Back up your save and the entire active v20 mod
+   folder outside the mods directory.
+2. Open the active mod folder containing exefs and romfs. Extract the contents
+   of Baleful-Gigginox-G2-v1-for-v20.zip directly into that folder. Merge the
+   directories and accept five file replacements. Keep one merged mod enabled.
+   The five files are subsdk1, the .ips file, tundra.bin and both micon sheets.
+   If the folder has neither exefs nor romfs, check the destination before
+   extracting. Keep the source kit and guide outside the mod.
+3. Restart Suyu. Look for Static in the Tundra under Hub G2 just after
+   The Creeping Venom. The regular G2 unlock applies. The target starts in
+   area 6. The subquest is to wound the head.
+
+What to check in Suyu
+* Compare the gold icon on the board, target camera, results and Monster List.
+  The hunt and capture totals have their own entry.
+* Watch for the gold body to turn red on enrage, then return to gold.
+  During rage the head and neck harden and the tail softens.
+* Move away from laid sacs. Both former hatch actions now use delayed electric
+  bursts. Baleful has no Giggi hatch action. Check that regular Gigginox can
+  still hatch Giggi and use the delayed venom bomb in The Creeping Venom.
+* Check main rewards, head wound, carves, shiny drops and captures. The four
+  new parts are B.Giggi Piel, B.Giggi Hide+, B.Giggi Talon and B.Giggi Claw+.
+  The recipes also use Lightning Sac, Fearsome Maw and Giggi Extract. Each
+  forge yields two B.Giggi Scrap+.
+* Under Forge Armor look for Gigginox Z. Both five-piece sets are Rarity 8.
+  Under Forge Weapons look for Specter of Grief, Law of the Guilty,
+  Double Deathbolts and Bloodfreezer. All four are direct forges.
+  Open Field-Guide.html in a browser for the interactive materials checklist.
+
+This build adapts the v20 Gigginox controller to MH3U Baleful data. The icon
+uses the working Gigginox outline in Baleful colors. The hunt uses the MHGU
+engine for movement and electrical effects. Balance and recipes are adapted
+for G2. New equipment, item and Notes text is English in all seven language
+slots. The quest has separate localized entries. The included tests run
+offline. Live Suyu visuals, hit timing, smithy menus and saves are untested.
+
+Rollback
+Close Suyu. Replace the entire merged folder with the v20 backup and restore
+the matching pre-update save. Restoring only five files would leave new
+archives in place. Keep saves containing Baleful gear with this version.

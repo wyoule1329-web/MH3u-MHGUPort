@@ -1,0 +1,12 @@
+name = "giggi"
+title = "Giggi"
+kind = "monster"
+game = "3u"
+version = "1.0.0"
+requires_core = "6.0.1"
+profile = "prewater"
+overlay = "mh3uv3"
+requires = ["tundra"]
+class = "Flying Wyvern"
+code = "ems044_12"
+portrait = ".github/icons/Giggi.png"

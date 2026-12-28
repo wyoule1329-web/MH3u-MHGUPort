@@ -1,0 +1,35 @@
+Gigginox G2 v14 | The Creeping Venom
+Incremental update for MHGU 1.4 and the installed v13 mod on Suyu
+
+1. Close MHGU. Open the enabled v13 mod folder that contains exefs
+   and romfs. Back up these three files outside the mod folder.
+
+   exefs/subsdk1
+   romfs/nativeNX/arc/enemy/em003_12.arc
+   romfs/nativeNX/arc/enemy/ems044_12.arc
+
+2. Extract Gigginox-G2-v13-to-v14.zip directly into that folder.
+   Merge directories and replace all three files together. Keep
+   everything else including the existing IPS. Use one enabled copy.
+
+3. Restart MHGU and start a fresh G2 hunt of The Creeping Venom.
+
+In the hunt
+
+Watch Gigginox through several attacks, the rage roar and recovery.
+His entire body should stay visible. The usual poison cloud, purple
+glands and change of skin are still present.
+
+Let a complete egg clutch hatch with room for more monsters. Look for
+independent Giggi where the three paths reach the floor, then watch
+through the next attack. New Giggi should keep moving and can be hunted.
+The visual hatch ends as before. MHGU can limit the number of live
+monsters and choose alternate locations. The patch aims for up to three
+new Giggi, with a target of at most five live Giggi in the room.
+A successful Giggi body carve should give one Monster Essence.
+
+The update was verified offline. Rendering, enemy creation and carves
+in a live Suyu hunt still need confirmation.
+
+To roll back, close MHGU and restore all three backed-up files together.
+No save changes are required.

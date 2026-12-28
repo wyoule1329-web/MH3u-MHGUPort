@@ -1,0 +1,1035 @@
+{
+  "title": "MHGU Definitive Edition-MH3uV3.zip",
+  "download": "https://drive.google.com/file/d/1MjyApnnk9ml4JcevEsm8C4Z_0Vb5T4O_/view?usp=drive_link",
+  "folder": "MHGU Definitive Edition-MH3uV2.5",
+  "sha256": "f7a23498a5f3c1a5901e829824263ebda86265febd231bd1984584d82f8089d1",
+  "size": 2446298042,
+  "entries": 5682,
+  "sources": [
+    "gigginox/v01",
+    "gigginox/v02",
+    "gigginox/v03",
+    "gigginox/v04",
+    "gigginox/v05",
+    "gigginox/v06",
+    "gigginox/v07",
+    "gigginox/v08",
+    "gigginox/v09",
+    "gigginox/v10",
+    "gigginox/v11",
+    "gigginox/v12",
+    "gigginox/v13",
+    "gigginox/v14",
+    "gigginox/v15",
+    "gigginox/v16",
+    "gigginox/v17",
+    "gigginox/v18",
+    "gigginox/v19",
+    "gigginox/v20",
+    "baleful/v01",
+    "baleful/v02",
+    "baleful/v03",
+    "baleful/v04",
+    "baleful/v05",
+    "baleful/v06",
+    "gear/v07",
+    "gear/v08",
+    "gear/v09",
+    "gear/v10",
+    "palico/v11",
+    "tundra/v12",
+    "tundra/v13",
+    "tundra/v14",
+    "tundra/v15",
+    "tundra/v16",
+    "tundra/v17",
+    "hunts/v18"
+  ],
+  "changes": {
+    "exefs/FB08F1D20FD1204FE7070672777F869B.ips": [
+      "baleful/v01",
+      11833,
+      "f2175805cc94206f8e9d1ba1059e0ffdb243ccb984fad55d14b7cb0d975cdf36"
+    ],
+    "exefs/subsdk1": [
+      "hunts/v18",
+      2334664,
+      "a4e6abef033b34b9db1835f0fd369fbcf67609fc4418acd7a42508c3041b5376"
+    ],
+    "romfs/nativeNX/arc/enemy/em003_12.arc": [
+      "baleful/v05",
+      18639291,
+      "d5cd676870fe4afdc32f977a1fbd5eb18988cc8a44fd8f8608250a8dec7a0fa2"
+    ],
+    "romfs/nativeNX/arc/enemy/em003_13.arc": [
+      "baleful/v05",
+      18706087,
+      "1af988f1ecdd700d026ce7e10823389a6ee5253539fed33c98a6eb22ae109c5d"
+    ],
+    "romfs/nativeNX/arc/enemy/em092_12.arc": [
+      "gigginox/v01",
+      17603363,
+      "4374ca5e1c0fe23b1e41f03cfa80098cc0f37bc58c136a1c4069fc6336226bca"
+    ],
+    "romfs/nativeNX/arc/enemy/em092_13.arc": [
+      "gigginox/v01",
+      17518862,
+      "5d6bc81d084ea45115e894e5dd20ad4106f7f0117de11dbaa2139b457d0dc89d"
+    ],
+    "romfs/nativeNX/arc/enemy/ems044_12.arc": [
+      "gigginox/v14",
+      8696891,
+      "a9a435f0bf726d6439cf8535d32fcd147375febb291cc647c7d3594c5a9073d5"
+    ],
+    "romfs/nativeNX/arc/enemy/ems049_00.arc": [
+      "gigginox/v01",
+      8814484,
+      "84e060bd8dbcde27fe9ffb257f1cadc6149e47c0fe254f5c7d5b463bdacca6fa"
+    ],
+    "romfs/nativeNX/arc/player/com/f/557/helm.arc": [
+      "gear/v10",
+      54205,
+      "1ad59848a87e99be8d9f78e06c5f677de21dd41c7b5be1b6af2c01dba2c2b447"
+    ],
+    "romfs/nativeNX/arc/player/com/f/558/helm.arc": [
+      "gear/v10",
+      57914,
+      "aef5a2e04d91da7ab7b8106c73fd64d44df5a4ec58d342c6a8510deb3ffb447c"
+    ],
+    "romfs/nativeNX/arc/player/com/f/559/arm.arc": [
+      "gigginox/v01",
+      85210,
+      "a9d883786d5c819c6afa32c5fe390dfa2077014fc2ea1c566ef9fb0555dec2f3"
+    ],
+    "romfs/nativeNX/arc/player/com/f/559/body.arc": [
+      "gigginox/v01",
+      102635,
+      "429db6680c00043629bc93afdbff2865788c27ba08a7b7b5d4853ed502d41466"
+    ],
+    "romfs/nativeNX/arc/player/com/f/559/helm.arc": [
+      "gigginox/v01",
+      73781,
+      "6911289bf1b0233a9464b87d4ec869e4c0582bf821cae20be75857f6aa3d480f"
+    ],
+    "romfs/nativeNX/arc/player/com/f/559/leg.arc": [
+      "gigginox/v01",
+      90543,
+      "2ce0cc0d391fec27bc9ad21056ed99d9385fcadaacdb91df52a70ed063c6256d"
+    ],
+    "romfs/nativeNX/arc/player/com/f/559/wst.arc": [
+      "gigginox/v01",
+      100122,
+      "fa24740542122e5c5d7cb6b5ff80b50d06747c9f39689b3adcac6f9601322fb0"
+    ],
+    "romfs/nativeNX/arc/player/com/f/560/arm.arc": [
+      "gigginox/v01",
+      81241,
+      "8296efbb42402d24bdc3424b48f7b0e88b9e5de2d4e443d97351aa454c60fa3a"
+    ],
+    "romfs/nativeNX/arc/player/com/f/560/body.arc": [
+      "gigginox/v01",
+      108495,
+      "6308a9eb3df80a4c772f30a15d5a9cd93541cf6c44f80dddaf2ca9a822698e26"
+    ],
+    "romfs/nativeNX/arc/player/com/f/560/helm.arc": [
+      "gigginox/v01",
+      81322,
+      "4fd39b29809d383ac7c7ca6038cbb3d65b53520c21f4af5c84fe56c1c6cc80a9"
+    ],
+    "romfs/nativeNX/arc/player/com/f/560/leg.arc": [
+      "gigginox/v01",
+      94420,
+      "bbc7fd8496e91669fe4813b6d22475dbb5a7119476ffba5f1f28fcbe098308d4"
+    ],
+    "romfs/nativeNX/arc/player/com/f/560/wst.arc": [
+      "gigginox/v01",
+      82956,
+      "a09f24197538de480fc5a63e95b38b6dc47e7fe92b63b391adb67655ec5b8871"
+    ],
+    "romfs/nativeNX/arc/player/com/f/561/arm.arc": [
+      "gigginox/v01",
+      84260,
+      "7fccee8598ab1084e11250e4d841e262ff51fca4297871eadeb1374da28c50b9"
+    ],
+    "romfs/nativeNX/arc/player/com/f/561/body.arc": [
+      "gigginox/v01",
+      102421,
+      "43bca5a034f0f84d4c02cfbe67cdc7e98e350f0ce8141e115b732747c5162606"
+    ],
+    "romfs/nativeNX/arc/player/com/f/561/helm.arc": [
+      "gigginox/v01",
+      73999,
+      "7899705a4c3ce465b890f15579ff5139afba5d3b2087431b765126a6c05122e0"
+    ],
+    "romfs/nativeNX/arc/player/com/f/561/leg.arc": [
+      "gigginox/v01",
+      89533,
+      "966f821e00f925701a412e9ed0644ab4a2bc0b86c6aff750f8afbf438239ff5a"
+    ],
+    "romfs/nativeNX/arc/player/com/f/561/wst.arc": [
+      "gigginox/v01",
+      98030,
+      "4ba9f912428728726b2e12881d500e5c550770b5159594d881ea724431ad08b1"
+    ],
+    "romfs/nativeNX/arc/player/com/f/562/arm.arc": [
+      "gigginox/v01",
+      81771,
+      "09193b7ce003e500af2332c8c4b854015611617979f153f076ad4a87096867b2"
+    ],
+    "romfs/nativeNX/arc/player/com/f/562/body.arc": [
+      "gigginox/v01",
+      107002,
+      "479a70e3279a25af75c7d5be856c41c3533c7478e3a80046822af51fd2e996d8"
+    ],
+    "romfs/nativeNX/arc/player/com/f/562/helm.arc": [
+      "gigginox/v01",
+      79537,
+      "ac3f49dc505b6a12b41b15e55fbc8aef59a55bb48a3b6def2a367001dd583d5f"
+    ],
+    "romfs/nativeNX/arc/player/com/f/562/leg.arc": [
+      "gigginox/v01",
+      92331,
+      "f18ef0ada1cfe5462f731d08fcf52e7484ffb6dd016d106b35566e66eaf02633"
+    ],
+    "romfs/nativeNX/arc/player/com/f/562/wst.arc": [
+      "gigginox/v01",
+      80281,
+      "0ee320a8026c2fca57b3c2c4bc6a70fec5068b3d17858217be02105109b9c40e"
+    ],
+    "romfs/nativeNX/arc/player/com/f/563/arm.arc": [
+      "baleful/v06",
+      76094,
+      "c28071980a64c06153ac9968753a93a3d77b88e1cd95fd99064cd4aa57499c71"
+    ],
+    "romfs/nativeNX/arc/player/com/f/563/body.arc": [
+      "baleful/v06",
+      89527,
+      "aec20d27534d5207c9857e306e16249641afe2447502865a7937d2810298df8e"
+    ],
+    "romfs/nativeNX/arc/player/com/f/563/helm.arc": [
+      "gigginox/v01",
+      71351,
+      "b8c6c751b68075263b1ef3399fa5bc92efa00bafe2e38c013ee63811cdd1dc19"
+    ],
+    "romfs/nativeNX/arc/player/com/f/563/leg.arc": [
+      "baleful/v06",
+      85075,
+      "14b01ef3a1c8a0ff6b86010c0e01cf3fa7b092f63a44cb06f6ebaa62b10a3c8e"
+    ],
+    "romfs/nativeNX/arc/player/com/f/563/wst.arc": [
+      "gigginox/v01",
+      81632,
+      "8f216a4acaf0215a980478dc70168447a531e52f375aa0c67031b19960264908"
+    ],
+    "romfs/nativeNX/arc/player/com/f/564/arm.arc": [
+      "gigginox/v01",
+      74535,
+      "d3c874aaa7792e1bc8d7239eac162701cfc7692b1be40e15097f87402333e48f"
+    ],
+    "romfs/nativeNX/arc/player/com/f/564/body.arc": [
+      "baleful/v06",
+      89535,
+      "49e661e220061c3f80133f6c4cfe845804a8e9bb992a95d3c35214608db17ffb"
+    ],
+    "romfs/nativeNX/arc/player/com/f/564/helm.arc": [
+      "gigginox/v01",
+      66786,
+      "93675bc69ffed2c2d9b7e6800bb46f2c481e4e0a56d568a15736cbac6e8b3fab"
+    ],
+    "romfs/nativeNX/arc/player/com/f/564/leg.arc": [
+      "baleful/v06",
+      82610,
+      "cf50e64bb92cbcf513266bbc1b1438b3280ae9a0e3584a9ecbe874539f54a41d"
+    ],
+    "romfs/nativeNX/arc/player/com/f/564/wst.arc": [
+      "baleful/v06",
+      76196,
+      "0b9b43c8463568f2fad8205744a33511e50e84ac29b0b52dd26deab11bf6bc06"
+    ],
+    "romfs/nativeNX/arc/player/com/f/565/arm.arc": [
+      "baleful/v06",
+      73013,
+      "dad09751f42144ea18b280e387feb1867ece426ba42937306644551b2dae673f"
+    ],
+    "romfs/nativeNX/arc/player/com/f/565/body.arc": [
+      "baleful/v06",
+      87268,
+      "2acf06912be79c62e112c02c3bebfc1a66918a8297c41bd8c0cedb40539f7e7c"
+    ],
+    "romfs/nativeNX/arc/player/com/f/565/helm.arc": [
+      "baleful/v01",
+      68749,
+      "c62dea2a3dee1711bc9432449e7dc0d13e02017d29541ce98f36510320e99ef8"
+    ],
+    "romfs/nativeNX/arc/player/com/f/565/leg.arc": [
+      "baleful/v06",
+      82502,
+      "a6c8b7b015467f1b0ca8cd5a26fedca145539c3e6aa8338ff9941f6019117a63"
+    ],
+    "romfs/nativeNX/arc/player/com/f/565/wst.arc": [
+      "baleful/v01",
+      78503,
+      "1164bda268a9e0f883506a7d10a5d224c774472e9f21823f71cb06fecf3431be"
+    ],
+    "romfs/nativeNX/arc/player/com/f/566/arm.arc": [
+      "baleful/v01",
+      69671,
+      "5132387f7bd87206004a444f384189f1eb5c4640fa554bbd4971f021dd388e38"
+    ],
+    "romfs/nativeNX/arc/player/com/f/566/body.arc": [
+      "baleful/v06",
+      86915,
+      "5a28a4922f0eaf1755792cd621d1adc3d550928ddeb874104fb3c1960fe5b11d"
+    ],
+    "romfs/nativeNX/arc/player/com/f/566/helm.arc": [
+      "baleful/v01",
+      64689,
+      "29e2f8ba257e7d4acb91e1950ab3bc67825958da0b8654a6e8a7343b4623d1b1"
+    ],
+    "romfs/nativeNX/arc/player/com/f/566/leg.arc": [
+      "baleful/v06",
+      79554,
+      "6bf28873184ac80c6933922333255fe12e78b926227459ee1de84e70969fa087"
+    ],
+    "romfs/nativeNX/arc/player/com/f/566/wst.arc": [
+      "baleful/v06",
+      73530,
+      "68866f6473f2cc59e97eaf7ee15fcb215b35da13320fe24e2d001d8755998454"
+    ],
+    "romfs/nativeNX/arc/player/com/f/569/arm.arc": [
+      "gear/v07",
+      69310,
+      "fa18ec079078486ad66420a5719aa3e05efb0ff4f2c168378b48e1854ee17acb"
+    ],
+    "romfs/nativeNX/arc/player/com/f/569/body.arc": [
+      "gear/v07",
+      89652,
+      "39240c9cd500a2cbc8cdf58903553ca6df2bf15b0ebe3d14855584b007c63b57"
+    ],
+    "romfs/nativeNX/arc/player/com/f/569/helm.arc": [
+      "gear/v07",
+      73089,
+      "fb8e8415d3d8084090bfe5fc6515fb55aba669d5976f4b37721dd9a3a4239cc7"
+    ],
+    "romfs/nativeNX/arc/player/com/f/569/leg.arc": [
+      "gear/v07",
+      78455,
+      "03613c98ef26337743025edff6bf9b1d1720c8eb71e7945f875614c96857035b"
+    ],
+    "romfs/nativeNX/arc/player/com/f/569/wst.arc": [
+      "gear/v07",
+      74599,
+      "dcbd5b75a56daaa7b09e42903f4d5ae0987d52a44705ae5172120cd9e7c2654c"
+    ],
+    "romfs/nativeNX/arc/player/com/f/570/arm.arc": [
+      "gear/v07",
+      76308,
+      "bcae591915c957f0e6d05eab41db439154124a52c3e47cd2696a3224651093f9"
+    ],
+    "romfs/nativeNX/arc/player/com/f/570/body.arc": [
+      "gear/v07",
+      86080,
+      "9df768168bab4875a39b95e2e5cde47c723c9af4f1f59a60adfb16d539453164"
+    ],
+    "romfs/nativeNX/arc/player/com/f/570/helm.arc": [
+      "gear/v07",
+      73443,
+      "ff801a9d7af8bcac2425ad7e61dd76638c2fddf28c6c145e156a4224455dfd6c"
+    ],
+    "romfs/nativeNX/arc/player/com/f/570/leg.arc": [
+      "gear/v07",
+      79057,
+      "c3680eea175f188dbf38c73d8cee5d8278ac8d9505f023ff472e0fd7740afb30"
+    ],
+    "romfs/nativeNX/arc/player/com/f/570/wst.arc": [
+      "gear/v07",
+      73168,
+      "6958980d9ae3a2ea42c4cb2166a581cde527a4626d602526932a59fb9c1ef47a"
+    ],
+    "romfs/nativeNX/arc/player/com/m/557/helm.arc": [
+      "gear/v10",
+      66140,
+      "89a57e0035fd80115668fc197cae4e76b0f3134243b7ec44b2d9cbe2354d06fd"
+    ],
+    "romfs/nativeNX/arc/player/com/m/558/helm.arc": [
+      "gear/v10",
+      71869,
+      "564d49270b60bf9250d1815802ff685566e8cfc4c3e14ea5c5d7d6cee5fd2709"
+    ],
+    "romfs/nativeNX/arc/player/com/m/559/arm.arc": [
+      "gigginox/v01",
+      84681,
+      "1ae562d3be0065273d02b821d7b8a7a956b2e3cf3f073e376408e59429116c94"
+    ],
+    "romfs/nativeNX/arc/player/com/m/559/body.arc": [
+      "gigginox/v01",
+      107744,
+      "54941e08edb21316f4321240c4e68c7a4eb2f63d8169c10dc9958e8badd1e9ba"
+    ],
+    "romfs/nativeNX/arc/player/com/m/559/helm.arc": [
+      "gigginox/v01",
+      85676,
+      "79df7ba348479fe27c57bb7fca9623862e1f0591faa39ff3f5d0fbc7fb8a1e6f"
+    ],
+    "romfs/nativeNX/arc/player/com/m/559/leg.arc": [
+      "gigginox/v01",
+      85549,
+      "c57dacc413d2bb0bcce18db0f03437a3a9fa6f72c24a6af9c5a3ba29858ac5af"
+    ],
+    "romfs/nativeNX/arc/player/com/m/559/wst.arc": [
+      "gigginox/v01",
+      77049,
+      "a3fda1120dccb701df983ac74edf4f8c9c9301dcae68ce9e37e64c158adb2dce"
+    ],
+    "romfs/nativeNX/arc/player/com/m/560/arm.arc": [
+      "gigginox/v01",
+      85855,
+      "c3b3bd1b794a81640cbde8b407b9acaa1576579d893b2444cb1987e767d06da5"
+    ],
+    "romfs/nativeNX/arc/player/com/m/560/body.arc": [
+      "gigginox/v01",
+      104114,
+      "eb0c8bb820dfc4c9aaae771e4f0605e2c5d2bc15fb23915a5d375def471c0a4b"
+    ],
+    "romfs/nativeNX/arc/player/com/m/560/helm.arc": [
+      "gigginox/v01",
+      73638,
+      "21a75772a075095477bcebdce6faf3d73c6a77b1d14a110c0722a42eba32b7a4"
+    ],
+    "romfs/nativeNX/arc/player/com/m/560/leg.arc": [
+      "gigginox/v01",
+      78072,
+      "4a680274ec8737f0017e45c85c8d8aa48eb60eec6c27be7cb524b4acad702956"
+    ],
+    "romfs/nativeNX/arc/player/com/m/560/wst.arc": [
+      "gigginox/v01",
+      104745,
+      "26df46288db8d6d1b987ef6aac34fd914b07fff8f5591c9abd7435e9cb585af8"
+    ],
+    "romfs/nativeNX/arc/player/com/m/561/arm.arc": [
+      "gigginox/v01",
+      82730,
+      "e13732332e3594d99593545c0e98c81b5a7ecd25ce9be64d6ed70b3762c23dd0"
+    ],
+    "romfs/nativeNX/arc/player/com/m/561/body.arc": [
+      "gigginox/v01",
+      106879,
+      "1ff468be4eec4d6a514419dd2a9132ccb8d45200e063a4724754ecc71bf549f7"
+    ],
+    "romfs/nativeNX/arc/player/com/m/561/helm.arc": [
+      "gigginox/v01",
+      83373,
+      "8d75d2452c185fbb9d057ccdff332e38a78d890871618c1da53898cb453f34db"
+    ],
+    "romfs/nativeNX/arc/player/com/m/561/leg.arc": [
+      "gigginox/v01",
+      84294,
+      "1ebb7437fafcc20803a0ed34742026680617ae0541368b828030c03259bef36a"
+    ],
+    "romfs/nativeNX/arc/player/com/m/561/wst.arc": [
+      "gigginox/v01",
+      75584,
+      "cfbf1d8c157486ab6aae14c9660070fd8eb80e545898ef0ae0a480124481f176"
+    ],
+    "romfs/nativeNX/arc/player/com/m/562/arm.arc": [
+      "gigginox/v01",
+      87181,
+      "8a5b42bab6ff178b60bdf0b15b93d1745d5930adc7935f6600dc197d5572b05c"
+    ],
+    "romfs/nativeNX/arc/player/com/m/562/body.arc": [
+      "gigginox/v01",
+      104397,
+      "1d32218a1cb05eac60bf519591cc642e8d995e00daa50e2e5f06434942685bde"
+    ],
+    "romfs/nativeNX/arc/player/com/m/562/helm.arc": [
+      "gigginox/v01",
+      75276,
+      "537bf572ce97a3b065512adb91fb10680735217697b864de19181862a4837a62"
+    ],
+    "romfs/nativeNX/arc/player/com/m/562/leg.arc": [
+      "gigginox/v01",
+      79254,
+      "3e51d4874198ebc2b031609ae680e16f72a43905ee57036f02ce25549791c570"
+    ],
+    "romfs/nativeNX/arc/player/com/m/562/wst.arc": [
+      "gigginox/v01",
+      105789,
+      "c745c5851ea886b2a4db7040339041fb2ba61385ca0ef990848f854fae199f8f"
+    ],
+    "romfs/nativeNX/arc/player/com/m/563/arm.arc": [
+      "gigginox/v01",
+      74417,
+      "a1588845e25be4b07e8865c09680db95556832900b2a4f95cbf281a29e1166f7"
+    ],
+    "romfs/nativeNX/arc/player/com/m/563/body.arc": [
+      "gigginox/v01",
+      88833,
+      "5ebf879b9c69d79fb99e1d37d2bc945e5663c485d7593de92b0980959894ffac"
+    ],
+    "romfs/nativeNX/arc/player/com/m/563/helm.arc": [
+      "gigginox/v01",
+      64941,
+      "8a2ffe43f291e0591449bba3aba8768b11fab967d4094369c3c57b05a384f250"
+    ],
+    "romfs/nativeNX/arc/player/com/m/563/leg.arc": [
+      "gigginox/v01",
+      78866,
+      "3f096350285c41db11ea1e65c70853a404f0093fd4390de7ac97f2e44cc17b54"
+    ],
+    "romfs/nativeNX/arc/player/com/m/563/wst.arc": [
+      "gigginox/v01",
+      81132,
+      "dc20ebcb195c68980fc470a18e2775f298b3bf9f614f81405048e9d0513b95b2"
+    ],
+    "romfs/nativeNX/arc/player/com/m/564/arm.arc": [
+      "gigginox/v01",
+      77319,
+      "25e925ef5988817d0d68b54a30264c4965609789121f80435d182d3e421c801a"
+    ],
+    "romfs/nativeNX/arc/player/com/m/564/body.arc": [
+      "gigginox/v01",
+      86458,
+      "986840789771adbd8183a877daa341f0388db29448ac83e2c8c7c7a8e47b5cde"
+    ],
+    "romfs/nativeNX/arc/player/com/m/564/helm.arc": [
+      "gigginox/v01",
+      67655,
+      "b04e46a1e5905f98c880d7a2e59716c8bc87aec12b0bd875f735a8b6fa20175e"
+    ],
+    "romfs/nativeNX/arc/player/com/m/564/leg.arc": [
+      "baleful/v06",
+      78998,
+      "f96285a56b947b8e71e4dad8678b55201105c57697463114fb208307c602cf70"
+    ],
+    "romfs/nativeNX/arc/player/com/m/564/wst.arc": [
+      "gigginox/v01",
+      77613,
+      "59abb96e15c114600fb45611ad81644fc05e5d1c4667832a1728ede3305e3c0c"
+    ],
+    "romfs/nativeNX/arc/player/com/m/565/arm.arc": [
+      "baleful/v01",
+      72868,
+      "e6a54fb1403455c629b1ecb6683f6e0d22e11eda876c454c3365c6615b1e7a7b"
+    ],
+    "romfs/nativeNX/arc/player/com/m/565/body.arc": [
+      "baleful/v01",
+      86616,
+      "9ecc17a31502ff5d95c64df7288fe8badc485a0efb725673bd049581d9e1206b"
+    ],
+    "romfs/nativeNX/arc/player/com/m/565/helm.arc": [
+      "baleful/v01",
+      61036,
+      "960d45f1c49f735df9baf75ef570b66a3faf7f3a760ba35bdc27bc00a7d2d935"
+    ],
+    "romfs/nativeNX/arc/player/com/m/565/leg.arc": [
+      "baleful/v01",
+      75691,
+      "cf86c23e078b5302b0552305e5acb3d2727294f96dc50774ad102214508eda05"
+    ],
+    "romfs/nativeNX/arc/player/com/m/565/wst.arc": [
+      "baleful/v01",
+      78152,
+      "7b83d0cfa8883f686472946c940188a2d0b5a0bedde0679c09572081184529f2"
+    ],
+    "romfs/nativeNX/arc/player/com/m/566/arm.arc": [
+      "baleful/v01",
+      75420,
+      "68738fd201806a169be0c52c3c4297fadc0c4ab3cc633dc2655d2db1604f6e17"
+    ],
+    "romfs/nativeNX/arc/player/com/m/566/body.arc": [
+      "baleful/v01",
+      83684,
+      "20bd545f0edb7f8d755a024f35c4e3fbf09179f868a54094a04ef537c82e8f68"
+    ],
+    "romfs/nativeNX/arc/player/com/m/566/helm.arc": [
+      "baleful/v01",
+      64875,
+      "e3c084528054dadd8f1573d5dd021a04599fccbe1dbb489e2c2c3edab5613575"
+    ],
+    "romfs/nativeNX/arc/player/com/m/566/leg.arc": [
+      "baleful/v06",
+      76306,
+      "e3f72cd4e54ebe281e570b38805b5684169dc1e66b77cdd68c908d42061e01ae"
+    ],
+    "romfs/nativeNX/arc/player/com/m/566/wst.arc": [
+      "baleful/v01",
+      75313,
+      "70d5fbad0cef9b07374b6b95f1393e0d532d0e55902fc855c891f182dda173c0"
+    ],
+    "romfs/nativeNX/arc/player/com/m/569/arm.arc": [
+      "gear/v07",
+      70014,
+      "6d10c65e9a082cf37bad3dd050b5f77f57b2a63cace114d7e5b8932a8e047839"
+    ],
+    "romfs/nativeNX/arc/player/com/m/569/body.arc": [
+      "gear/v07",
+      92637,
+      "eb98e444225d803f6dc02556c61c312195303ad4ec68a461e146944949f38e1e"
+    ],
+    "romfs/nativeNX/arc/player/com/m/569/helm.arc": [
+      "gear/v08",
+      70263,
+      "0412050bc4a5efce1a0db71e323cda34ebdd658da2ffee05ec63087613bc014d"
+    ],
+    "romfs/nativeNX/arc/player/com/m/569/leg.arc": [
+      "gear/v07",
+      75307,
+      "30a81cc7b9925aa1e5ee938e45853f01ccdc0f0bbb9c83d824b7091e8e51f5d4"
+    ],
+    "romfs/nativeNX/arc/player/com/m/569/wst.arc": [
+      "gear/v07",
+      74999,
+      "edfa257dd5ae4e967c2655b90d0e1f42f11a09ecd8485eaed6c01a368579e3f7"
+    ],
+    "romfs/nativeNX/arc/player/com/m/570/arm.arc": [
+      "gear/v07",
+      77803,
+      "fdb6b8264eaba8e9b4e640306ef865f7068af73fe19f87ab08b81bec6f7dad5b"
+    ],
+    "romfs/nativeNX/arc/player/com/m/570/body.arc": [
+      "gear/v07",
+      92814,
+      "bae5113cb1486c79a5fd589fe8552992da86da1f53fefe8632a24b6b1aaee4a7"
+    ],
+    "romfs/nativeNX/arc/player/com/m/570/helm.arc": [
+      "gear/v07",
+      71677,
+      "fc1ddae52faaada20a85d84f1ecf62a0545959d1ab5a60db3df220a1a9077c49"
+    ],
+    "romfs/nativeNX/arc/player/com/m/570/leg.arc": [
+      "gear/v07",
+      74336,
+      "1e85d3783cafe8ac9393bae1658c057ae645e0c40b3e12c510438a1363a7db28"
+    ],
+    "romfs/nativeNX/arc/player/com/m/570/wst.arc": [
+      "gear/v07",
+      68097,
+      "8f8d0fcbbc5ad23ddd8b18e312a276767a0bc2bc621de0aad64e27478995ea7f"
+    ],
+    "romfs/nativeNX/arc/stage/m38d/a00.arc": [
+      "tundra/v16",
+      1993822,
+      "84384332711530c6a47122617947f3cf09b8aadf2884a3514754d9ba6e26f588"
+    ],
+    "romfs/nativeNX/arc/stage/m38d/a01.arc": [
+      "tundra/v16",
+      1949846,
+      "abf9b21beaaf1fd896462c3d23690e4e2f5b1eb5fc8ea44ca5c356c35983dbcf"
+    ],
+    "romfs/nativeNX/arc/stage/m38d/a02.arc": [
+      "tundra/v16",
+      1723740,
+      "33e6647c70d189297f2d91ec8bb1460a845ae2983ce859b3a7a028ead3af2612"
+    ],
+    "romfs/nativeNX/arc/stage/m38d/a03.arc": [
+      "tundra/v16",
+      1629261,
+      "9171b49c34f0602e5a8db2ae201587cdbfd9c84f370e0f03c6489d5e042c5c7f"
+    ],
+    "romfs/nativeNX/arc/stage/m38d/a04.arc": [
+      "tundra/v16",
+      1768889,
+      "d6eebcd9959e0925ecee1c33d0f06d0588ee229fe83c50b0570005e0ad6c490d"
+    ],
+    "romfs/nativeNX/arc/stage/m38d/a05.arc": [
+      "tundra/v17",
+      1851713,
+      "a3c8202c056a83086bce3650f0b41dc465550f870b259525e599be44f6f50c76"
+    ],
+    "romfs/nativeNX/arc/stage/m38d/a06.arc": [
+      "tundra/v16",
+      1943736,
+      "1695af1ba5f40e04b6284a41201f1299c16f3cdaae5043e153078d21cd95a01e"
+    ],
+    "romfs/nativeNX/arc/stage/m38d/a07.arc": [
+      "tundra/v17",
+      934134,
+      "d2c46b2008f39dd29422d04c459bbb7d289b2b13b19e596cb8e8d03ec1eaa8dc"
+    ],
+    "romfs/nativeNX/arc/stage/m38d/a08.arc": [
+      "tundra/v17",
+      1727722,
+      "447d721367e90ee285073d0ccd325fa40d1a7972c9ae20511021b7a0f6c50fe1"
+    ],
+    "romfs/nativeNX/arc/stage/m38d/a09.arc": [
+      "tundra/v16",
+      1567475,
+      "c37558cdafc913f2c3a0a328298b91fb2a8a6823b124d038688aedb73a8a2ba1"
+    ],
+    "romfs/nativeNX/arc/stage/m39d/a00.arc": [
+      "gigginox/v01",
+      867537,
+      "4ef86f7edfa2b4bd6c589d4044fbed197a64aba5edd2a365b759a102c261633b"
+    ],
+    "romfs/nativeNX/arc/stage/m39d/a01.arc": [
+      "gigginox/v01",
+      874260,
+      "0c85b3a1807a9e8d673bbef005a1433724b9a7b67b7c727772e0893207d3bc9b"
+    ],
+    "romfs/nativeNX/arc/stage/m43d/a00.arc": [
+      "gigginox/v01",
+      510886,
+      "df8147542b731f627ff03d408673aeba35160b205cd27e4ec12baa2d1dc55cb5"
+    ],
+    "romfs/nativeNX/arc/stage/m43d/a01.arc": [
+      "gigginox/v01",
+      517381,
+      "faffd3696e5f76d31d7da0cf0f9080ef53cc050ec57a1a0081e812394a9661d3"
+    ],
+    "romfs/nativeNX/arc/stage/m43d/a02.arc": [
+      "gigginox/v01",
+      983267,
+      "92473ac58d6e533910a8c97f2de9782b47efba7497be81e0c6ebddd5d7a5b3af"
+    ],
+    "romfs/nativeNX/arc/stage/m43d/m43d.arc": [
+      "gigginox/v01",
+      1668092,
+      "3b1a9bbcb85df062b0181e5f31c294ab5b0059263dfdabfaf5272bb09c29c93d"
+    ],
+    "romfs/nativeNX/arc/weapon/w01/014.arc": [
+      "gigginox/v01",
+      80024,
+      "ea24a828bd1a5fa2d37f9a26e41a0c52cdacffc66e8107de8d871d4487eedb29"
+    ],
+    "romfs/nativeNX/arc/weapon/w01/063.arc": [
+      "gigginox/v01",
+      80520,
+      "6378dfa3d005832f98a9fdc103a1664fcbca74a65f4ccaea01e11c0a8d17384b"
+    ],
+    "romfs/nativeNX/arc/weapon/w01/064.arc": [
+      "gigginox/v01",
+      76181,
+      "042130eeb803d177da7d8d361541d470e22af4ca79cbe3603955e0cba30f268e"
+    ],
+    "romfs/nativeNX/arc/weapon/w02/045.arc": [
+      "gigginox/v01",
+      79605,
+      "bf20dc7245405dfecfd5a8fcabc11f7eb5f3c90816de5577a024127447869690"
+    ],
+    "romfs/nativeNX/arc/weapon/w03/057.arc": [
+      "gigginox/v01",
+      79318,
+      "4312e6011474df69084aa375d43eba281b60dad2af24fd6d764317aaba30a133"
+    ],
+    "romfs/nativeNX/arc/weapon/w04/027.arc": [
+      "gigginox/v01",
+      86723,
+      "ae09ed0ee3c81bd058424eeb3fac038c826caa9557f9678094ed4b5aa73b3e74"
+    ],
+    "romfs/nativeNX/arc/weapon/w04/028.arc": [
+      "gigginox/v01",
+      78363,
+      "31b845f79049927ffe75f2ba5e075e50f9ebb4be6c13ca3c04d757184b84f0fb"
+    ],
+    "romfs/nativeNX/arc/weapon/w06/037.arc": [
+      "gigginox/v01",
+      80052,
+      "0496b4e58409ed9430acbb1ffcd269b149f1e5ac37db14c3b893a4380c9edbdb"
+    ],
+    "romfs/nativeNX/arc/weapon/w06/038.arc": [
+      "baleful/v01",
+      83050,
+      "2703a09661c0a51881af7ff4799054fa2b706699301dcfbbbab40e70368152d3"
+    ],
+    "romfs/nativeNX/arc/weapon/w07/049.arc": [
+      "gigginox/v01",
+      84900,
+      "519169efb75ca7ee3ebd39c3bfb2ba953cdc6c24097eaec1922089d017b0d1eb"
+    ],
+    "romfs/nativeNX/arc/weapon/w07/050.arc": [
+      "gigginox/v01",
+      82346,
+      "e8e83c46df651055e2678c85bb11fd4bf931d7d002fbc277fa95c82d97752752"
+    ],
+    "romfs/nativeNX/arc/weapon/w07/052.arc": [
+      "baleful/v01",
+      83174,
+      "1a72aa40007958727b64551c9dcc3155cbef6080599471a8d4b4effb8bf4eb34"
+    ],
+    "romfs/nativeNX/arc/weapon/w08/047.arc": [
+      "gigginox/v01",
+      82627,
+      "9b961a7cb8667c62c1616f76e04675c513a589ceaca985fe0a0457a5abc71702"
+    ],
+    "romfs/nativeNX/arc/weapon/w09/020.arc": [
+      "gigginox/v01",
+      93064,
+      "6ed45f1c407a99d489a50b69216d887c15b9e67bffc8037ee3d7d593c7b833bd"
+    ],
+    "romfs/nativeNX/arc/weapon/w10/036.arc": [
+      "gear/v10",
+      89966,
+      "e30b460f3b44fcb81bfe3b94872dfbe9a8af52d0c1c63c4d93b7d04a74856fea"
+    ],
+    "romfs/nativeNX/arc/weapon/w11/032.arc": [
+      "gear/v07",
+      75010,
+      "7b043817b481620508815b2f0b9d8c4bad45243e7c59d1ee808e8ba0d0f0c6dd"
+    ],
+    "romfs/nativeNX/arc/weapon/w11/061.arc": [
+      "gigginox/v01",
+      73475,
+      "83436a91d4dce90900922af2a76887d5d9881db7d1a531fcddf74e384cc38911"
+    ],
+    "romfs/nativeNX/arc/weapon/w11/062.arc": [
+      "baleful/v01",
+      73997,
+      "ef8dd7a8475c7778cf1e825653e920d2122e5d45ccc984c0cf79eaee820b3915"
+    ],
+    "romfs/nativeNX/arc/weapon/w12/029.arc": [
+      "gigginox/v01",
+      81851,
+      "905bae47f5fc9cf419f538d682a8c389ad562cd8ec6232f735c398b2eb24b14f"
+    ],
+    "romfs/nativeNX/arc/weapon/w12/031.arc": [
+      "baleful/v01",
+      77634,
+      "6dedd2b925848fef0b4571a256f823da3a07874d978fa0eb2a22715e7782e353"
+    ],
+    "romfs/nativeNX/chS/quest/questData/questData_0011160_chS.gmd": [
+      "gigginox/v01",
+      407,
+      "635859088ae9f0c5c16f145dafbb93c88b9f58cab161165e2b7b5b9c9fe34fae"
+    ],
+    "romfs/nativeNX/chS/quest/questData/questData_0011161_chS.gmd": [
+      "gigginox/v01",
+      404,
+      "366cdb55601c1085cbce7b0ed5023b70c1f9f8d70482341e66584a50dd2dde1d"
+    ],
+    "romfs/nativeNX/chS/quest/questData/questData_0011162_chS.gmd": [
+      "gigginox/v01",
+      245,
+      "4c13611d1559388b573f8844780544746333b332afa86d3a3872454066bcd446"
+    ],
+    "romfs/nativeNX/chS/quest/questData/questData_0011163_chS.gmd": [
+      "baleful/v01",
+      248,
+      "f6350fe735ebc8ddfff304b93ae07007764fdeaef9796953439cc0113b7a554c"
+    ],
+    "romfs/nativeNX/chT/quest/questData/questData_0011160_chT.gmd": [
+      "gigginox/v01",
+      398,
+      "bb6135f2587bfddedc470c1cdb535de56095f7f80d268d6139dfd56b16e702dc"
+    ],
+    "romfs/nativeNX/chT/quest/questData/questData_0011161_chT.gmd": [
+      "gigginox/v01",
+      395,
+      "69ff6835be0f9d3bd6f9650918de362f75ca9f811fe14311f37b281252f8340f"
+    ],
+    "romfs/nativeNX/chT/quest/questData/questData_0011162_chT.gmd": [
+      "gigginox/v01",
+      237,
+      "1cbf3b85abf970208ea84f2c1330fe31771e350f9402869503d6296f480d7b15"
+    ],
+    "romfs/nativeNX/chT/quest/questData/questData_0011163_chT.gmd": [
+      "baleful/v01",
+      240,
+      "688655cd1de508c195fe0c0b3cff025ac09034447eed72d47ed76405e63cd94e"
+    ],
+    "romfs/nativeNX/eng/quest/questData/questData_0011160_eng.gmd": [
+      "gigginox/v01",
+      377,
+      "960e2954e59f7e8645220e2a9ddd4c0c862802038ffc2dc1f4d22693a8534eb4"
+    ],
+    "romfs/nativeNX/eng/quest/questData/questData_0011161_eng.gmd": [
+      "gigginox/v01",
+      376,
+      "3908f3af0e7b70ca7d1bc172411a94c59ceb0485239432355d41087b494b0021"
+    ],
+    "romfs/nativeNX/eng/quest/questData/questData_0011162_eng.gmd": [
+      "gigginox/v01",
+      304,
+      "8706393cedbc24bbb17117c3eca3251361541895ad82621fdf4069c767d49601"
+    ],
+    "romfs/nativeNX/eng/quest/questData/questData_0011163_eng.gmd": [
+      "baleful/v01",
+      336,
+      "1e16109836388f7fbafd9d750fa8d7c36f5c10fd94d68b1adc0ba983b74d9d30"
+    ],
+    "romfs/nativeNX/fre/quest/questData/questData_0011160_fre.gmd": [
+      "gigginox/v01",
+      426,
+      "af6f67a7a039aa6817ae4be9c01e9e1141a534dc965b8fe95bd5136b71207158"
+    ],
+    "romfs/nativeNX/fre/quest/questData/questData_0011161_fre.gmd": [
+      "gigginox/v01",
+      434,
+      "e2ebb332d7038f6197d06405c6fa9fa3158f169bdeb0e90a9c4ba6702890645f"
+    ],
+    "romfs/nativeNX/fre/quest/questData/questData_0011162_fre.gmd": [
+      "gigginox/v01",
+      264,
+      "5adddf4ad046ce64f59a7de9b2a09fff71987ccabc1ed8887616912246cb060a"
+    ],
+    "romfs/nativeNX/fre/quest/questData/questData_0011163_fre.gmd": [
+      "baleful/v01",
+      279,
+      "7b1464ed371f4ad84f2144e5e1febf31de054f8deb1a66bcf071cf83f0482a56"
+    ],
+    "romfs/nativeNX/ger/quest/questData/questData_0011160_ger.gmd": [
+      "gigginox/v01",
+      425,
+      "1b286f4cff3fa75bd3aedfc3acf2b85504eae6b684cbca70bafdfc9562aadeb1"
+    ],
+    "romfs/nativeNX/ger/quest/questData/questData_0011161_ger.gmd": [
+      "gigginox/v01",
+      418,
+      "c1e7f07eae76bc6880a9f6c5e674a2c056902236ba2dd7b59014cbc5444a5bf3"
+    ],
+    "romfs/nativeNX/ger/quest/questData/questData_0011162_ger.gmd": [
+      "gigginox/v01",
+      262,
+      "0eea741f8715aa3ac87a0224a3168321b34157ad11d6dcea5e3d7c11826b9142"
+    ],
+    "romfs/nativeNX/ger/quest/questData/questData_0011163_ger.gmd": [
+      "baleful/v01",
+      274,
+      "3fbc368e9342344800987e4a779ee4a88ef3996553f365a32fcf8ea714e2f371"
+    ],
+    "romfs/nativeNX/ita/quest/questData/questData_0011160_ita.gmd": [
+      "gigginox/v01",
+      379,
+      "ddf14a840db8b948b2902a9e6407154140d9dbfde9521c492d2b2a8b60202ac8"
+    ],
+    "romfs/nativeNX/ita/quest/questData/questData_0011161_ita.gmd": [
+      "gigginox/v01",
+      387,
+      "a8e824838ee0fe673ef932bbcb3a9fc6b6f3be14c44b5b62cd5ba75d63dca729"
+    ],
+    "romfs/nativeNX/ita/quest/questData/questData_0011162_ita.gmd": [
+      "gigginox/v01",
+      248,
+      "2c917cd6937ee9f989b6051a59d234f23f0d4f4ee88854a4efe308b740b40971"
+    ],
+    "romfs/nativeNX/ita/quest/questData/questData_0011163_ita.gmd": [
+      "baleful/v01",
+      258,
+      "33875cc15205ca49670fab14aded8c42957452d3846637fe70c29f3092b70606"
+    ],
+    "romfs/nativeNX/loc/arc/quest/q0011160.arc": [
+      "gigginox/v01",
+      35581,
+      "7f9dbbef1c8adcd5b7bb66d64b991afd15ebba8d64747352ad73651f13f46df3"
+    ],
+    "romfs/nativeNX/loc/arc/quest/q0011161.arc": [
+      "gigginox/v01",
+      35589,
+      "321ff3f37e05f16d053a7f4d675d75ca8b95607403741e7ba2833e6d89cc9f8c"
+    ],
+    "romfs/nativeNX/loc/arc/quest/q0011162.arc": [
+      "gigginox/v16",
+      35564,
+      "4d416cb194f45f3e4a7f160cbd64fef94dbf10521de2caffcde6cf8a8b717767"
+    ],
+    "romfs/nativeNX/loc/arc/quest/q0011163.arc": [
+      "baleful/v01",
+      35364,
+      "a48f430a54cb9643430a06391b211cef2a0086577011e0f4329f9dd3b1d40e4f"
+    ],
+    "romfs/nativeNX/loc/arc/quest/q0011294.arc": [
+      "palico/v11",
+      35543,
+      "0d1efc6757fddf6c47271fb21f4eb04d5b988d388f5b19f09ebc0f38f2372413"
+    ],
+    "romfs/nativeNX/loc/arc/quest/q0011299.arc": [
+      "hunts/v18",
+      35946,
+      "ada0a62c5c2bc7ee903fbb40551bd026d2261e27aa8b081b5b73e8fba0d24c36"
+    ],
+    "romfs/nativeNX/loc/arc/result.arc": [
+      "palico/v11",
+      405329,
+      "5314e3bb86dc1f0e4e490af5c62a373e96e6f96c6a2a34890915d2e08f366bac"
+    ],
+    "romfs/nativeNX/loc/arc/stage/map_com/m38.arc": [
+      "tundra/v15",
+      12629253,
+      "a61fcd0817432debaff3f7a251eaf2957187b30e64b15eba25d206d5e0c0fb67"
+    ],
+    "romfs/nativeNX/loc/quest/questData/questData_0011160.ext": [
+      "gigginox/v01",
+      369,
+      "f63755fac5d10045c1e1b236b3f5ecf7ed417eed32ad844946146872574927fc"
+    ],
+    "romfs/nativeNX/loc/quest/questData/questData_0011161.ext": [
+      "gigginox/v01",
+      369,
+      "15cb99e72bbdcb384fa7ef414563d1eb9a20b7b5e778987ae08ce042fafab527"
+    ],
+    "romfs/nativeNX/loc/quest/questData/questData_0011162.ext": [
+      "gigginox/v01",
+      369,
+      "2a73a8eda3689fcd2483a61750f74ddd0ef31680c485d618005a5d05351f810c"
+    ],
+    "romfs/nativeNX/loc/quest/questData/questData_0011163.ext": [
+      "baleful/v01",
+      369,
+      "6121a3298cae9a3018b2c3a78633878722f0720f58213cae8d4b253e83cfd229"
+    ],
+    "romfs/nativeNX/loc/quest/questData/questData_0011299.ext": [
+      "hunts/v18",
+      369,
+      "29e0cbbfeb78dde85f8bca9f4e09ca8e837bbb393d6ce88fb4f0ad38cdc0a70d"
+    ],
+    "romfs/nativeNX/loc/quest/questLink/questLink_0011160.qdl": [
+      "gigginox/v01",
+      308,
+      "4c64337f2dee7f3943737dfb6d736626c9771cd7ca333076b3896a787183a4c9"
+    ],
+    "romfs/nativeNX/loc/quest/questLink/questLink_0011161.qdl": [
+      "gigginox/v01",
+      308,
+      "b561df072dbd3d55e0d33f0b25f579df89181c5b1cffdce25b4e58fdea12673c"
+    ],
+    "romfs/nativeNX/loc/quest/questLink/questLink_0011162.qdl": [
+      "gigginox/v01",
+      308,
+      "294da8a417e9eb63649e1c17090f8e741238cac051b925518518df3471e0c025"
+    ],
+    "romfs/nativeNX/loc/quest/questLink/questLink_0011163.qdl": [
+      "baleful/v01",
+      308,
+      "01b6e39bc4125d8f27acb3f8bc9976bf56cd4b3a8a6d6a6ee4a681f3be107be2"
+    ],
+    "romfs/nativeNX/mhgu_de/dahren_mohran.bin": [
+      "gigginox/v01",
+      137752,
+      "95bbbc8b471beb54b95be20fe72e207bbaa24bfa1cbd7731c4091d9b9a4b6222"
+    ],
+    "romfs/nativeNX/mhgu_de/micon_hd.tex": [
+      "baleful/v02",
+      1048600,
+      "8c7d3a2a67b7366a456f27ee2fc8241a8037dee7bb41df6d9b04e060ffacbdec"
+    ],
+    "romfs/nativeNX/mhgu_de/micon_sd.tex": [
+      "baleful/v02",
+      262168,
+      "9208d186e67c986e005cb7ac85b5fb2e1d37432450aa82c65b983584bcbf1053"
+    ],
+    "romfs/nativeNX/mhgu_de/tundra.bin": [
+      "gear/v07",
+      162400,
+      "3a130feb5b8aa7bd9abe2d4b18d7f4ded0b4e596b146f1dff9b37e26cbc6745d"
+    ],
+    "romfs/nativeNX/spa/quest/questData/questData_0011160_spa.gmd": [
+      "gigginox/v01",
+      443,
+      "28f76e13e457d6edcaf6ded9d20f46371d0e0058c8423f1a9e155ea9d07115e3"
+    ],
+    "romfs/nativeNX/spa/quest/questData/questData_0011161_spa.gmd": [
+      "gigginox/v01",
+      447,
+      "d3c0b1a88a9bdba27922a459f97efbdddf3ee5c245b9251334493105b84b3358"
+    ],
+    "romfs/nativeNX/spa/quest/questData/questData_0011162_spa.gmd": [
+      "gigginox/v01",
+      271,
+      "38c71b9a6b6be32102e8fe7ee695c4e109259e76ca963ad851abf85a758e9218"
+    ],
+    "romfs/nativeNX/spa/quest/questData/questData_0011163_spa.gmd": [
+      "baleful/v01",
+      288,
+      "0a2908076376d1069d419a0e4f7b3b5e9c66dc5c28d0e59be5ff3456eb6e672b"
+    ]
+  }
+}

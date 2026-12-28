@@ -1,0 +1,20 @@
+MHGU Gear v10    |    Sand Barioth and Worldseer's Bow
+
+Use this incremental update on the working merged v9 mod.
+
+1. Close Suyu. Keep a backup of the active mod outside the mods folder.
+2. Extract Sand-Barioth-and-Worldseer-v9-to-v10.zip into the existing
+   mod folder containing romfs and exefs. Merge romfs and replace the
+   five matching .arc files. Keep the v9 exefs and other files in place.
+3. Restart Suyu. At the smithy, rotate Barioth Helm Z to see the back
+   and crown. Check the matching Cap Z as well. The hunter's own hair
+   should be hidden. Hair built into the equipment should remain.
+4. Preview Worldseer's Bow and check both limbs and the center ornament.
+   Draw and sheathe it in a hunt to check the moving parts.
+
+To undo this update, close Suyu and extract the separate
+Restore-Sand-Barioth-and-Worldseer-v9.zip into that same mod folder.
+It restores the five original v9 files. Keep the rollback and source
+ZIPs outside the active mod. No save changes are required.
+
+The preview uses offline model renders. In-game testing is still needed.

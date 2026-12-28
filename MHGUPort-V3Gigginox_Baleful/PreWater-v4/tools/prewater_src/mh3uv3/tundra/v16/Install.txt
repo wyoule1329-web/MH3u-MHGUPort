@@ -1,0 +1,22 @@
+Tundra v16  |  Snow, cave air and Area 5 floor
+
+1. Close Suyu and back up your merged v15 mod outside the active mods folder.
+2. Open the mod folder that contains romfs and exefs. Extract
+   Tundra-Snow-and-Caves-v15-to-v16.zip there and replace the ten matching
+   room files under romfs/nativeNX/arc/stage/m38d.
+3. Restart Suyu and enter a fresh Tundra hunt.
+
+Keep v15 installed. Its separate shared map contains the working Area 7 climb,
+jump-down edges and exits. The v16 overlay changes only a00.arc through a09.arc.
+Keep the source ZIP, notes and comparison image outside the mod folder.
+
+What to check
+  • Areas 1 and 2 should have brighter snow with detail in direct light.
+    Area 7 should have brighter snowbanks and the v15 ice reflection mask.
+  • Area 5 has solid ground under the pale strip next to the wall. The ice
+    beside it has less glare. The comparison image uses a diagnostic renderer.
+  • Areas 4–7 omit the low V-shaped drift and mist sheets. Normal cave fog,
+    wind sounds and exterior snowfall are retained.
+
+To roll back, close Suyu and restore the ten room archives from your backup
+or from the v15 terrain ZIP. Save data and quest files are untouched.

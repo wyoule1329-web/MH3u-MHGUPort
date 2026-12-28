@@ -1,0 +1,72 @@
+{
+  "romfs/nativeNX/arc/player/com/m/564/leg.arc": {
+    "slot": 564,
+    "material": 2,
+    "sha256": "bfd6fbf44e05bd223bd5413d26f390310d7f2d0830590c53f8ea951e575fdd66"
+  },
+  "romfs/nativeNX/arc/player/com/m/566/leg.arc": {
+    "slot": 566,
+    "material": 2,
+    "sha256": "1d764216dc5f00154c1e13700530e246b71c56aba0e91bda22a88c67fd7f05f2"
+  },
+  "romfs/nativeNX/arc/player/com/f/563/body.arc": {
+    "slot": 563,
+    "material": 3,
+    "sha256": "b8b7b057a362fa5fbb1ef036eb8bc7275de513619f2d8dd5e5482b80eeff59cd"
+  },
+  "romfs/nativeNX/arc/player/com/f/563/arm.arc": {
+    "slot": 563,
+    "material": 0,
+    "sha256": "76b624ec50926b5de9ee76bc0c77094461f9feffa989742bbba8df354191477a"
+  },
+  "romfs/nativeNX/arc/player/com/f/563/leg.arc": {
+    "slot": 563,
+    "material": 0,
+    "sha256": "a6f37a52e1ef0b20fa036ac21baa97e3f6eeb21152ea269e382870c4c2e6c7e5"
+  },
+  "romfs/nativeNX/arc/player/com/f/564/body.arc": {
+    "slot": 564,
+    "material": 3,
+    "sha256": "bb4aa9536ffa7703ae5b78eb5dbbca265039e0da02b666be476c024267972ce6"
+  },
+  "romfs/nativeNX/arc/player/com/f/564/wst.arc": {
+    "slot": 564,
+    "material": 1,
+    "sha256": "df0a1db4e1f762b0fb3f415d8dca8ce12b35e277edc0c91e410fd94cb7c29cb8"
+  },
+  "romfs/nativeNX/arc/player/com/f/564/leg.arc": {
+    "slot": 564,
+    "material": 0,
+    "sha256": "aca6ebdde9faa3a304d2ec6b595090b5b388312c2d70060b930418341ede21bf"
+  },
+  "romfs/nativeNX/arc/player/com/f/565/body.arc": {
+    "slot": 565,
+    "material": 3,
+    "sha256": "e4c6215fc97e57d236142f9644d58030afad769cc3bb6f5f56a3cee93954dd1a"
+  },
+  "romfs/nativeNX/arc/player/com/f/565/arm.arc": {
+    "slot": 565,
+    "material": 0,
+    "sha256": "238a0856adf70b4015c1004ace15df99c271294c720bb792088d1d5781d34e14"
+  },
+  "romfs/nativeNX/arc/player/com/f/565/leg.arc": {
+    "slot": 565,
+    "material": 0,
+    "sha256": "adf35b371a3ce6aa759e3505ef376ab7a20bbae4fe53dd91725c38b4383f605b"
+  },
+  "romfs/nativeNX/arc/player/com/f/566/body.arc": {
+    "slot": 566,
+    "material": 3,
+    "sha256": "da24b56e29cea65a5d5e50643c49adff5e5eb3cb0327f0aa34f0331855bb7102"
+  },
+  "romfs/nativeNX/arc/player/com/f/566/wst.arc": {
+    "slot": 566,
+    "material": 1,
+    "sha256": "bd1db283b0cf31e5af1c8b766e9cc477288892454902a415f1aa1bc2f9d1f754"
+  },
+  "romfs/nativeNX/arc/player/com/f/566/leg.arc": {
+    "slot": 566,
+    "material": 0,
+    "sha256": "697d521e4d06ada1242ba5987d018c0deb4621cd8193534cd5c4993996c7b558"
+  }
+}

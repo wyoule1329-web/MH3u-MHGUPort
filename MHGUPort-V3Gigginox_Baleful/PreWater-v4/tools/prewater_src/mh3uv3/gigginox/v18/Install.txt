@@ -1,0 +1,19 @@
+Gigginox G2 v18 | The Creeping Venom | MHGU 1.4 on Suyu
+
+Requires the working v17 mod.
+
+1. Close MHGU. Back up the enabled mod's exefs/subsdk1 outside Suyu's
+   mods folder.
+2. Extract Gigginox-G2-v17-to-v18.zip into that same mod folder and
+   replace exefs/subsdk1. Keep the existing IPS and romfs in place.
+   Enable just one copy of the mod and restart the game.
+3. Start a fresh G2 quest, The Creeping Venom. Watch the body during
+   attacks, the rage roar and recovery. Also check after changing areas.
+   The front sweep uses the head and neck. The back sweep uses the tail.
+   Both have a lighter pass and a stronger return. Each pass should
+   hurt only during the swing. The poison cloud can still obscure him.
+
+This update has passed offline checks. Damage and rendering in a live
+hunt still need confirmation.
+
+To roll back, close MHGU and restore your v17 exefs/subsdk1.

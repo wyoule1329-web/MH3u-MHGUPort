@@ -1,0 +1,23 @@
+Gigginox G2 v8 | The Creeping Venom
+For the working v7 mod on MHGU 1.4 in Suyu
+
+1. Close MHGU. In Suyu, open the game's mod data location. Open the
+   enabled v7 mod folder containing both exefs and romfs.
+2. Back up exefs/subsdk1 outside the mod directory. If you customized
+   that module, compare it with the v7 hash in upgrade.json first.
+   This update replaces the whole module.
+3. Extract Gigginox-G2-v7-to-v8.zip into that v7 folder. Merge exefs
+   and replace only exefs/subsdk1. Keep the existing IPS and romfs.
+   Use a single enabled copy of the mod.
+4. Relaunch the game and start a fresh G2 hunt in The Creeping Venom.
+   Watch the back and wings. Expect the normal v7 hide at the start,
+   the dark MH3U hide when Gigginox goes into rage, then the normal
+   hide when rage ends. An ordinary roar should leave the skin alone.
+
+The swap is immediate. The purple glands, red underside and broken
+parts can remain visible across both states. No save edits are needed.
+The material switch has passed offline tests. A live hunt is still
+needed to confirm the appearance and timing in Suyu.
+
+To roll back, close the game and restore the backed-up v7 subsdk1.
+The source ZIP is for rebuilding and does not go inside the mod.

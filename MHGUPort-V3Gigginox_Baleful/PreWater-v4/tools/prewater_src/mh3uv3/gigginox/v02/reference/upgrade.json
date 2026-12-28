@@ -1,0 +1,14 @@
+{
+  "romfs/nativeNX/arc/enemy/em003_12.arc": {
+    "v1": "56a5d23e3b4d47d1c633ff63be1b36f9c436b6445505dd88a32dff75fda20206",
+    "v2": "ad91298296771265631f61c29039ad134ed9445e18165f87ff1bf566cb4db336"
+  },
+  "romfs/nativeNX/mhgu_de/micon_hd.tex": {
+    "v1": "fe867ad3680db0f05cf92238a19f76512464ee4e1927e38f49729ad5412eb394",
+    "v2": "3315091c95095f31062cc8afb1d7d3b3cdac3e652937b7b98c631052ba4833fd"
+  },
+  "romfs/nativeNX/mhgu_de/micon_sd.tex": {
+    "v1": "a9ccfca5e98c615e9df4488fabfb662f9794f5fb784972825254f88728540851",
+    "v2": "d39947edd808c908a97da7d60ec02e019cabe9f9871e4ff580c711971e088c73"
+  }
+}

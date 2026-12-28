@@ -1,0 +1,43 @@
+Gigginox G2 v5  /  The Creeping Venom
+MHGU 1.4 on Suyu  •  Upgrade from the existing Gigginox v4 installation
+
+1. Close MHGU. Back up your active mod folder and save outside Suyu’s mod directory.
+2. Extract Gigginox-G2-v4-to-v5.zip into your active v4 mod folder. Merge both
+   exefs and romfs. Replace all three files below. Keep the existing IPS,
+   quest archive, quest data and other v4 files. Enable a single merged copy.
+
+   exefs/subsdk1
+   romfs/nativeNX/arc/enemy/em003_12.arc
+   romfs/nativeNX/arc/enemy/ems044_12.arc
+
+   Check that you have no extra romfs/romfs or exefs/exefs level. If you edited
+   these files independently, compare the v4 hashes in upgrade.json before
+   overwriting them. This ZIP contains complete replacements for these files.
+3. Start a fresh Hub G2 → The Creeping Venom hunt. Do not resume an old save
+   state. To roll back, close the game and restore the three files from v4.
+
+What to check in a solo hunt
+
+• Slay Gigginox and confirm the end countdown, rewards and Gigginox hunt tally.
+  A capture should count too. Killing a small Giggi should leave the hunt open.
+  Check a normal Khezu quest separately.
+• Check the pale skin, pink-purple organs at both ends and on the chest, then
+  the dark rage skin and the return to pale. Wounds use separate surfaces.
+• Look for the egg on the floor during laying, then three spreading larvae.
+  The magenta bomb is a separate action. The spit, bomb and poison contacts
+  use the stronger venom status. The hatching clutch does not inflict venom.
+• Check the independent Giggi in areas 5 and 6, especially at ground level.
+
+Scope and limits
+
+The v5 code updates the active objective at kill or capture time. It preserves
+the native Khezu ID in the base quest and spawn records for compatibility with
+the existing controller. The name override and clear handling are scoped to
+quest 11162. There are no edits to quest ordering, loot, equipment or map data.
+
+The sac models now use independent world effects at a ground point. They do
+not have their own health or collision. The moving larvae at hatch are visual
+effects. Fightable Giggi still come from the separate v4 area spawns and use
+the Zamite controller. Bomb damage uses the monster’s existing contact event.
+An interrupted move can skip the hatch cue. Appearance, timing, venom, AI,
+quest completion and multiplayer behavior still need live testing on Suyu.

@@ -1,0 +1,68 @@
+The Creeping Venom    /    Gigginox G2 v3    /    Suyu test build
+
+Scope
+These checks use local MH3U source data, the packed mod, decoded model poses
+and simulated GU services. No live Suyu or Switch hunt was run.
+The first section compares the full build with Jhen v6. The last section
+checks the one-file update over the released Gigginox v2 builds.
+
+Full build and private actor checks
+PASS all prior quest slots preserved, one new quest.
+PASS G2 unlock with any of 43 standard G2 quests.
+PASS rank award handling and preceding quests.
+PASS 512 px atlas, results fallback binding for Gigginox and both Jhens with live, latched and temporary quest IDs. Control menus and day quests pass.
+PASS 1024 px atlas, results fallback binding for Gigginox and both Jhens with live, latched and temporary quest IDs. Control menus and day quests pass.
+PASS 10 armor and 6 weapon listings. New item history entries.
+PASS hunting and capture tallies persist separately from Khezu.
+PASS Monster List ID 168, name, visibility, Notes portrait.
+PASS solo and posted quest actor, reward override, target camera, results, Tundra owner and ordinary Khezu.
+PASS all 1781 previous quest-group records preserve IDs, flags and save order. One append.
+PASS original 706 simulated regular Hub entries keep their relative order over two passes.
+PASS G2 69 to 70 entries. One placement requested by the actual patched V2 board routine.
+G2 order: [11259, 11162, 11213, 11232]
+PASS 20 armor models in neutral, stride and crouch test poses, 19022 surface vertices and 6014 edge vertices. Max error 0.0091 model units.
+PASS hips use GU joint 0. No stray cloth dependencies. Four helms have face visibility on for all 32 hairstyles and retain hair masks.
+PASS 123 model material bindings against local MRL libraries.
+PASS 27 archives including gear, monster and effects. 146 textures and 156 material texture references, all resolved locally.
+PASS 1024 x 1024 body and native texture formats. Mean absolute RGB conversion error 1.479 on a scale of 0 to 255.
+PASS collision and camera bone references. Mesh switches for three intact and three broken states.
+PASS poison configuration for 19 projectile hits, 9 contact hits and 16 effect files.
+PASS all 132 motion slots across 6 banks, 39 loop seams, no missing host slot or length mismatch.
+PASS Tundra areas 2 through 6, all 20 ordered routes, 14 directed gates, sleep paths, patrol records and timers.
+PASS quest links, seven language entries, G2 header, area 6 spawn, main and subquest pools, five carve and shiny tables, capture and three part reward pools.
+PASS original Tundra sections preserved, new monster strings, 6 materials used, 1 scrap, 10 armor and 6 weapon recipes.
+PASS item and Monster List upper bounds. Every unrelated IPS entry unchanged.
+PASS Gigginox scale 0.70, normal body and rage texture animation.
+PASS hd icon. Mean channel error vs Gigginox and Barioth 1.05 57.42
+PASS sd icon. Mean channel error vs Gigginox and Barioth 1.77 57.52
+PASS 43 source DSP payloads and coefficient tables, cue joints and one MH3U roar request per roar slot.
+PASS motion plan for roar, landing, retreat, body press, sacs and all nine aimed spit slots. 61 distinct source clips.
+PASS 20 attack groups within MH3U radius bounds. All contact group indices in bounds.
+PASS 10 ground choice tables total 100 each. Only 75 weight bytes changed. All branch destinations unchanged.
+PASS MH3U 004 Gigginox and 026 Giggi identified separately from 052 Baleful. Both skins and body match normal sources. No Baleful-only waves or 052 references.
+INFO MH3U shares 3 motion banks, decision table, contact timing and volume files byte-for-byte between these two species.
+PASS two normal / rage / calm texture key sequences on the visible m03 material. Live event dispatch requires the game.
+PASS seven sustained flight slots use MH3U wingbeats, separate from ceiling and landing poses.
+PASS 16 private EFLs with 52 smoke emitters and 5 brood models. No residual private line, ribbon or lightning-model units.
+PASS clutch and hatch at 73 and 114, poison bomb / burst at 140 and 170, second at 64 and 94. Sequence lengths, masks, textures, models and triangles resolved.
+PASS 24 contact intervals, 5 shell volume tables and projectile bounds. These are data checks, not a live damage simulation.
+PASS Gigginox-G2-v3-for-Jhen-v6.zip 42 files. ZIP CRC and every stored file verified.
+PASS Gigginox-G2-v3-with-Jhen-v6-for-PreWater-v4.zip 121 files. ZIP CRC and every stored file verified.
+PASS both installs produce identical files, 37 additions over Jhen v6, 5 changes, all 283 existing mod quest headers preserved.
+
+Upgrade from Gigginox v2
+PASS v2 + one-file update equals v3 on all 42 files. ZIP CRC verified.
+Changed path romfs/nativeNX/arc/enemy/em003_12.arc
+PASS v2 + one-file update equals v3 on all 121 files. ZIP CRC verified.
+Changed path romfs/nativeNX/arc/enemy/em003_12.arc
+PASS 37 of 669 resources inside the private Gigginox archive changed.
+PASS Preview decoded with ffmpeg, 674 video frames and 22.47 s of audio.
+
+Practical limits
+The engine still uses GU Khezu targeting, action selection and projectile logic.
+The hatching sac emits three moving Giggi meshes without autonomous AI or
+separate health. The poison bomb uses a timed contact and burst. Neither sac
+is an independently damageable object. Check skin transitions, air travel,
+remaining electric behavior and damage timing during a hunt. Tail or wing
+clipping is possible during laying and sleep. The preview uses manual skin
+selection and illustrative effects, so it cannot verify these events in-game.

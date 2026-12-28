@@ -1,0 +1,24 @@
+Gigginox and Baleful Gigginox v3  |  MHGU 1.4 on Suyu
+Visual hotfix for the working Baleful v2 installation, including regular Gigginox v20.
+
+1. Close Suyu. Open your active mod folder containing romfs and exefs.
+   Back up these files outside the mods folder.
+
+   romfs/nativeNX/arc/enemy/em003_12.arc    Gigginox
+   romfs/nativeNX/arc/enemy/em003_13.arc    Baleful Gigginox
+
+2. Extract Gigginox-and-Baleful-v2-to-v3.zip into that same mod folder.
+   Merge romfs and replace both archives. Leave the other files in place.
+   Keep a single merged mod enabled.
+
+3. Restart Suyu. In Hub G2, try The Creeping Venom and Static in the Tundra.
+   Watch the body during attacks before the first rage roar and after recovery.
+   Regular Gigginox should keep its pale skin and Baleful should stay gold.
+   Look for the dark or red skin during rage. Green Baleful and purple
+   Gigginox markings should still change independently as parts break.
+
+This patch targets the bright, translucent body effect. It keeps the original
+attack particles, including the electric discharge and the poison cloud.
+No icons, quest data, equipment, save files or executable files are replaced.
+
+To roll back, close Suyu and restore the two backed-up archives.

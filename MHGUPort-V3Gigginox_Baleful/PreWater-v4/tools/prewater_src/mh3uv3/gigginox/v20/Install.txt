@@ -1,0 +1,21 @@
+Gigginox X armor v20 | MHGU 1.4 | Requires the working v19 mod
+
+1. Close MHGU. Back up your save and the active mod's
+   romfs/nativeNX/mhgu_de/tundra.bin outside the mods folder.
+2. Extract Gigginox-G2-v19-to-v20.zip into the v19 folder that already
+   contains romfs and exefs. Replace only tundra.bin. Keep v19 enabled
+   as one merged mod.
+3. Restart and check Gigginox X at the smithy. Both sets are Rarity 8.
+   The values below are defense per piece before bonuses.
+
+Level          1    2    3    4    5    6    7
+Blademaster  108  114  120  128  132  140  150
+Gunner        64   68   72   77   80   85   91
+
+Level 7 uses one True Armor Sphere and one Fearsome Maw per piece.
+Level 6 was the old maximum. Existing level 6 armor now has one more
+upgrade available. The standard cap and limit levels follow Khezu X.
+
+To roll back, close MHGU and restore the backed-up tundra.bin. If you
+saved after upgrading a piece to level 7, keep that save with v20 and
+use a pre-upgrade save with v19. Older versions only support level 6.

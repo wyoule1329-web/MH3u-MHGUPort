@@ -1,0 +1,18 @@
+67 Giggi slots 38 available motions 24 sounds
+Gigginox 671 resources
+PASS 77 ARM routing simulations for solo, posted, unrelated quests and stage requests.
+PASS Giggi and Gigginox names. Other quest lookups fall through unchanged.
+PASS Texture links resolve inside both enemy archives.
+palettes [(0, 1), (1, 4), (2, 4), (3, 2), (4, 6), (5, 7)]
+PASS Old violet albedo absent. Calm texture is the only whole-body map. The three native rage tracks tint the material and restore white.
+PASS All three part switches route intact and broken surfaces to different pairs of textures.
+PASS Three Giggi spawn records in rooms 5 and 6. Six species. Target, spawn coordinates, objectives and rewards preserved.
+PASS Entry 301 appended in seven languages. All earlier names, recipes and tables preserved.
+PASS Clutch omits poison effects. Bomb gas at frames 130 and 114. Slot 3 restored to its projectile at 170.
+PASS Poison removed from the two clutch contacts. Bomb hit records line up with gas start frames.
+PASS Gigginox voice, part records, carves, AI table, travel routes and roster data preserved.
+PASS 39 loop joins. Peak joint turn 45.0 degrees per tick.
+PASS 132 motion slots, all frames, joint references and loops for Gigginox
+PASS 21 loop joins. Peak joint turn 43.5 degrees per tick.
+PASS 67 motion slots, all frames, joint references and loops for Giggi
+PASS All five ZIP members verified by CRC and SHA-256.

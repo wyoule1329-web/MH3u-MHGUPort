@@ -1,0 +1,45 @@
+Gigginox G2 v4  /  The Creeping Venom
+MHGU 1.4 on Suyu  •  Incremental update for an existing Gigginox v3 installation
+
+1. Close MHGU. Back up your active mod and save outside Suyu's mod directory.
+2. Extract Gigginox-G2-v3-to-v4.zip into the existing v3 mod folder, where exefs
+   and romfs already sit together. Merge BOTH folders and replace the four files
+   when prompted. Keep a single active copy of the mod. The new exefs/subsdk1
+   selects the small monster archive in this quest.
+3. Check the paths below. If you've independently modified any of the four v3
+   files, compare your hashes to upgrade.json before replacing them. The ZIP
+   contains whole replacement files and will overwrite other edits to those files.
+
+   Replaced
+   exefs/subsdk1
+   romfs/nativeNX/arc/enemy/em003_12.arc
+   romfs/nativeNX/loc/arc/quest/q0011162.arc
+   romfs/nativeNX/mhgu_de/tundra.bin
+
+   Added
+   romfs/nativeNX/arc/enemy/ems044_12.arc
+
+4. Launch Hub G2 → The Creeping Venom. Try a solo hunt first.
+5. To roll back, close MHGU and restore the entire v3 mod from your backup.
+   This also removes the added small monster archive.
+
+What to look for
+
+• Gigginox should start pale, turn violet during rage and go pale again when calm.
+  Compare head, belly and tail before and after each break.
+• Look for Giggi in areas 5 and 6. Three small monster spawn records were
+  reassigned in this quest only. Check attack, damage, carve and room re-entry.
+• Watch for a clutch opening with three larvae, a separate poison sac bursting
+  on the ground, and normal aimed spit. A shot while laying would indicate a
+  remaining host action event. The zone and a short clip would help identify it.
+• Afterwards, check a normal Zamite hunt and a normal Khezu hunt.
+
+Limits of this test build
+
+The two sac models are animated parts of Gigginox. Neither can be attacked
+separately. The three larvae emerging from the clutch are visual. Fightable
+Giggi spawn through the quest's small monster groups independently of hatching.
+They use MH3U Giggi assets on the GU Zamite controller. No new Giggi Notes
+slot is added. Gigginox keeps the GU Khezu controller. The host game selects
+actions, damage events and projectiles. Live rage transitions, sac visibility,
+AI, latch behavior and collisions still need testing on Suyu.

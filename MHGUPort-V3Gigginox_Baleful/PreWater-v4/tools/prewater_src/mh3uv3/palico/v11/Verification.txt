@@ -1,0 +1,43 @@
+Palico monster materials and Green Nargacuga rewards v11
+Offline verification on the final v10-to-v11 ZIP
+
+PASS Nargacuga Mantle ID 1135 in both Green quest tables (4%, 3%), both bonus slots (4%) and private result data. Each quest pool totals 100%.
+PASS ZIP integrity, module hashes, 86 loot payloads and all directory bounds.
+PASS 133 quest IDs, 379 rule pairs. Both buddy pages, repeated frames, off-page isolation, counts and empty slots.
+PASS Green, Lucent, unrelated and absent quest contexts. Mixed hunt exclusions checked.
+PASS Late population and malformed list safeguards.
+PASS Existing + shortcut sent the converted IDs and original quantities to the simulated box on both pages.
+PASS 17 resource aliases with live and cached quest IDs, unavailable tables, unrelated keys, types and quests.
+Offline ARM tests. Native GU UI, box and resource services simulated. No live hunt or personal save used.
+
+Exact rebuild matches. Original 979 result resources compare equal. Both branches, reserved space, text hash and the two bonus item IDs are the only runtime differences.
+Green quest matches v10 except the final item ID of each reward pool. Other 16 resources unchanged.
+Green bonus chances and quantities match the original G-rank Nargacuga rare slots.
+Unmapped quest controls checked on both buddy pages using representative IDs for 2001 quest IDs. G-rank Nargacuga 11340 included.
+Palico mapping targets cross-checked against v10 materials. No new item IDs or save conversion.
+Restore ZIP matches the two existing v10 files exactly. Remove the added result.arc on rollback.
+
+Save selection regression with the v11 runtime and synthetic data
+PASS  system at 0x42715000 reproduced v8 fallback. v11 retains the v9 previews for Glacial blades, Lambent, expanded gear and ordinary gear in separate slots. Same exact character merges, restores and file operations.
+PASS  system_backup at 0x32000000 reproduced v8 fallback. v11 retains the v9 previews for Glacial blades, Lambent, expanded gear and ordinary gear in separate slots. Same exact character merges, restores and file operations.
+PASS  All three original headers restored ahead of unmarked system and backup writes.
+PASS  Save, backup and restart after changing armor or leaving gear unchanged. Entire output images, mod files and file operations match v8 byte for byte.
+PASS  Direct packing before character load restores the original preview first.
+PASS  Missing, truncated, unreadable, damaged, unlinked, mismatched, newer, unused, full, Prowler and unrelated data left alone. Older matching files accepted after unchanged saves.
+PASS  All 14 weapon classes, armor IDs at both ends of the mod range, and out-of-range controls. Normal and expanded equipment boxes covered.
+PASS  Paired equipment file without main split, invalid pair, wrong sequence, wrong character and disabled extended box.
+ARM tests use synthetic save images and emulated filesystem calls. No personal saves or Suyu session used.
+
+Limitations
+The two Palico list offsets follow the mod's result selector and the
+game's message order. Native loot generation, resource residency, the
+actual UI and in-game inventory transfers still need a live test.
+On 18 ambiguous quest and monster combinations the code relies on the
+per-monster resource and avoids a blanket replacement that could also
+convert items from a regular monster on the same hunt. Some parts map
+to the nearest available port material where no exact equivalent exists.
+
+Installed files and SHA-256 digests
+fa910cf67c33aca562487e99add90269a583a4225320b3b4ebaedb8db87e63d2  exefs/subsdk1
+5314e3bb86dc1f0e4e490af5c62a373e96e6f96c6a2a34890915d2e08f366bac  romfs/nativeNX/loc/arc/result.arc
+0d1efc6757fddf6c47271fb21f4eb04d5b988d388f5b19f09ebc0f38f2372413  romfs/nativeNX/loc/arc/quest/q0011294.arc

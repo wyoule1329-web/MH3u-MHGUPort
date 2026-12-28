@@ -1,0 +1,22 @@
+{
+  "exefs/subsdk1": {
+    "v3": "82d01c9728851b9ad8b485bd8813a3fae8c1859d69830b24dd6baafdfb668ded",
+    "v4": "88fa9c931d6a9a1d4fba7717a3517ba81d10a9edb3909cdb58197a579710afa9"
+  },
+  "romfs/nativeNX/arc/enemy/em003_12.arc": {
+    "v3": "ea2110f201403868b441eac6d77ee2f7b07277b08461adc4e96a37c1056e2855",
+    "v4": "cfda5104c929bbe9d0c8d9cb1b0158e2b0e888a91261fa5a169d41e686b5ca38"
+  },
+  "romfs/nativeNX/arc/enemy/ems044_12.arc": {
+    "v3": null,
+    "v4": "33129e1db9ee163f6c16317805c6bf635c202bda544c6ac1b97f8c0d63702f19"
+  },
+  "romfs/nativeNX/loc/arc/quest/q0011162.arc": {
+    "v3": "05f2108494f084d8543d5c93ef9c51cb1e69a4cc4c0d6350419d798dc924e9a7",
+    "v4": "b50428379d6e573f1e393a87c552eef85c73a9e4b1159e79003fc94941fa87c1"
+  },
+  "romfs/nativeNX/mhgu_de/tundra.bin": {
+    "v3": "2d24591b2b3343aef5e22ea12821277be20a513456dbaf8cc6c0d4dcd64392a9",
+    "v4": "c5053e6fc1e4583d7a43399ee321898451645b4359ce0bd0bfee351a61f5eb2e"
+  }
+}

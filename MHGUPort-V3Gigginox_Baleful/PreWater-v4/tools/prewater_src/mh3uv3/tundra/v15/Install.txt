@@ -1,0 +1,30 @@
+Tundra terrain update  |  v14 to v15
+
+Close Suyu. Back up your current merged v14 mod outside the active mods
+folder. Extract Tundra-Terrain-v14-to-v15.zip into the folder containing
+romfs and exefs. Merge romfs and replace the eleven matching files. Start
+a new hunt after restarting Suyu. Keep the source ZIP and guide separate.
+
+This update contains the shared Tundra map and ten room archives.
+  romfs/nativeNX/loc/arc/stage/map_com/m38.arc
+  romfs/nativeNX/arc/stage/m38d/a00.arc through a09.arc
+
+To undo, restore all eleven files from the backup. The old v14 patch alone
+included only five of them.
+
+Area 7
+Climb at the gold point on Area-7.png. Turn back toward the lower floor.
+Run off the edge marked orange just left of the climb on the map. Three
+more stretches are marked along the left side. Rocks and tight corners
+still have guards. The markers appear only in the guide.
+
+Lighting and terrain
+Look for more snow detail around the trees in Area 1 and on the bright
+ground in Area 2. In Area 7, check the reflective ice on both levels.
+Ground joins have been adjusted in camp and Areas 1 through 9.
+
+Verification
+The packaged floor, wall, texture references, mesh data and exits passed
+offline checks. Jump input and animation, exposure and seam appearance
+still need an in-game check. No quest, equipment, monster or save data
+is included in this patch.

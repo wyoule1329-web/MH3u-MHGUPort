@@ -1,0 +1,26 @@
+Gigginox G2 v13 | The Creeping Venom
+Incremental update for an installed v12 mod on MHGU 1.4 in Suyu
+
+1. Close MHGU. In Suyu, open the enabled v12 mod folder containing
+   exefs and romfs. Back up exefs/subsdk1 outside the mod folder.
+2. Extract Gigginox-G2-v12-to-v13.zip into that folder. Merge exefs
+   and replace subsdk1. Keep all of romfs and the existing IPS file.
+   Enable only one copy of the mod.
+3. Restart MHGU and take a fresh Hub G2 quest, The Creeping Venom.
+
+What to look for
+
+Check the Giggi already in areas 5 and 6. They should be close to the
+size of the three Giggi in the hatching animation. Watch a complete
+egg hatch with room for more monsters. After Gigginox moves on to the
+next attack, look around the area for Giggi you can still fight.
+
+The game picks the spawn positions. Up to three new Giggi are requested
+per hatch, limited by available slots and five live Giggi in the area.
+A poison bomb should release venom without calling Giggi.
+
+The patch was checked offline. In-game size, spawn locations and survival
+after the animation still need confirmation in Suyu.
+
+To roll back, close MHGU and restore your v12 exefs/subsdk1 backup.
+The patch does not require a save edit.

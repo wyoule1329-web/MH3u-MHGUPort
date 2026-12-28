@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tundra · Transition positions</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b1925;color:#e5f0f5;font:15px/1.5 system-ui, sans-serif}
+main{max-width:1200px;margin:auto;padding:30px 4vw 22px}
+h1,h2,p{margin:0}h1{font-size:clamp(24px,3.6vw,36px);letter-spacing:-1.2px;line-height:1.2;margin:6px 0 9px}
+p,.muted,footer{color:#a1baca}header{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.kicker{font-size:11px;letter-spacing:2.2px;text-transform:uppercase;font-weight:700;color:#7fe5dd}
+button{appearance:none;background:#152c3c;color:#d7e9ed;border:1px solid #2b475b;border-radius:7px;cursor:pointer;font:inherit;font-size:14px;padding:8px 14px;min-height:38px}
+button:hover{border-color:#7de9e2}button:focus-visible{outline:2px solid #fbbe72;outline-offset:3px}
+button[aria-pressed=true]{background:#93f0e4;border-color:#93f0e4;color:#09242c;font-weight:700}
+nav,.bar{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+nav{margin:23px 0 14px}nav span{margin-right:8px}
+nav button{flex:1;max-width:95px;min-width:39px}
+section{display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:14px}
+.plot,aside{background:#102434;border:1px solid #254253;border-radius:13px;overflow:hidden}
+.plot{display:flex;flex-direction:column}
+aside{padding:21px}
+h2{font-size:24px;letter-spacing:-.5px;margin:3px 0 14px}
+.toolbar{display:flex;justify-content:space-between;padding:14px 16px;align-items:center;flex-wrap:wrap;gap:10px}
+.toolbar button{font-size:13px;padding:5px 11px;min-height:32px}
+.graph{background:#0d202f;flex:1;display:grid;place-items:center;border-block:1px solid #244354;min-height:300px}
+svg{width:100%;max-height:545px;display:block}
+label{cursor:pointer;font-size:13px}input{vertical-align:-2px;accent-color:#68dfd0;width:16px;height:16px}
+.legend{padding:13px 16px;display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:#b5cedb}
+i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid}
+.now{color:#8aefe2}.then{color:#ffbf78}
+i.now{background:#276a70}i.then{border-style:dashed}i.walls{border-radius:0;height:2px;background:#83a2b6;color:#83a2b6;vertical-align:3px}
+#choices{margin-bottom:14px}#choices button{flex:1}
+table{border-collapse:collapse;width:100%;font-size:13px;font-variant-numeric:tabular-nums;margin-top:17px}
+td,th{text-align:right;padding:7px 3px;border-bottom:1px solid #233f4f}
+td:first-child,th:first-child{text-align:left;color:#b5cbd7}
+td:last-child{color:#99eee2}th{font-weight:600}
+#reverse{width:100%;margin-top:18px}
+.note{font-size:13px;line-height:1.55;margin-top:16px}
+footer{font-size:12px;margin-top:15px}
+@media(max-width:900px){section{grid-template-columns:1fr}main{padding:18px 4%}.graph{min-height:0}aside{padding:17px}nav{gap:5px}nav span{width:100%}nav button{padding:5px;min-width:30px}nav button:first-of-type{min-width:55px}}
+</style>
+<main>
+<header><div><div class="kicker">MHGU &nbsp; / &nbsp; Tundra &nbsp; / &nbsp; v12</div><h1>Transition positions</h1><p>Compare each exit and the return landing in the same area.</p></div></header>
+<nav id="zones" aria-label="Starting area"><span class="muted">Starting area</span></nav>
+<section>
+<div class="plot">
+<div class="toolbar"><div class="bar"><button id="all">Whole area</button><button id="zoom">Exit detail</button></div><label><input type="checkbox" id="old" checked> Show v11</label></div>
+<div class="graph"><svg viewBox="0 0 700 520" role="img" id="diagram" aria-label="Overhead view of exit triggers and return positions"></svg></div>
+<div class="legend"><span><i class="now"></i>v12 trigger</span><span><i class="then"></i>v11 trigger</span><span>▲ &nbsp;Landing and facing</span><span><i class="walls"></i>Wall cross-section</span></div>
+</div>
+<aside><div class="kicker" id="caption"></div><h2 id="heading"></h2>
+<div id="choices" class="bar" aria-label="Destination"></div>
+<p class="note" id="tip"></p>
+<table><thead><tr><th>Map units</th><th class="then">v11</th><th class="now">v12</th></tr></thead><tbody id="numbers"></tbody></table>
+<button id="reverse"></button>
+</aside>
+</section>
+<footer>Top-down view in local map units. Positive X points right and positive Z points down. The circle shows the exit trigger. The arrow marks where you arrive when coming back. Wall lines show a single height, so slopes and overhead passages can look different in play. Coordinates are rounded for display.</footer>
+</main>
+<script>
+const D=/*ROUTE_DATA*/;
+const el=id=>document.getElementById(id);
+const area=n=>+n===0?'Camp':'Area '+n;
+const makeButton=(parent,text,active,action)=>{let b=document.createElement('button');b.innerText=text;b.setAttribute('aria-pressed',active);b.onclick=action;el(parent).appendChild(b)};
+let a=5,b=7,detail=true;
+function draw(){
+ let first=D[0][a][1],next=D[1][a][1],edges=Object.keys(next).map(Number),v=next[b],u=first[b];
+ el('heading').textContent=area(a)+' → '+area(b);
+ el('caption').textContent='Travel from '+area(a);
+ el('reverse').textContent='Show reverse   '+area(b)+' → '+area(a);
+ el('zones').innerHTML='<span class="muted">Starting area</span>';
+ for(let j=0;j<10;j++)makeButton('zones',j||'Camp',j===a,()=>{a=j;b=+Object.keys(D[1][a][1])[0];draw()});
+ el('choices').replaceChildren();
+ for(let j of edges)makeButton('choices',j||'Camp',j===b,()=>{b=j;draw()});
+ el('zoom').setAttribute('aria-pressed',detail);el('all').setAttribute('aria-pressed',!detail);
+ let shift=Math.hypot(u[0]-v[0],u[2]-v[2]);
+ el('tip').textContent='The trigger center moved '+Math.round(shift).toLocaleString('en-US')+' units horizontally.'+(a===5&&b===7?' The opening through the wall now follows the passage to Area 7.':a===9?' The route to Area 8 bends around the wall.':'');
+ el('numbers').innerHTML=['Trigger X','Trigger Y','Trigger Z','Radius','Height','Return X','Return Y','Return Z','Facing'].map((n,i)=>'<tr><td>'+n+'</td>'+[u,v].map(x=>'<td>'+Number(x[i].toFixed(1))+(i===8?'°':'')+'</td>').join('')+'</tr>').join('');
+ let xs=[],zs=[];
+ function bound(x,z,r=0){xs.push(x+r,x-r);zs.push(z+r,z-r)}
+ for(let j of edges)if(!detail||j===b)for(let e of [next[j],first[j]]){
+  bound(e[0],e[2],e[3]*(detail?.15:.43));bound(e[5],e[7],detail?210:450)
+ }
+ if(!detail)bound(0,0,1200);
+ let cx=(Math.min(...xs)+Math.max(...xs))/2,cz=(Math.min(...zs)+Math.max(...zs))/2;
+ let s=Math.min(555/(Math.max(...xs)-Math.min(...xs)),402/(Math.max(...zs)-Math.min(...zs)));
+ const X=x=>+(350+(x-cx)*s).toFixed(2),Z=z=>+(260+(z-cz)*s).toFixed(2);
+ const circle=(x,y,r,color,fill='none',attr='')=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" stroke="'+color+'" fill="'+fill+'" '+attr+'/>';
+ const path=(d,color,width=1,attr='')=>'<path d="'+d+'" stroke="'+color+'" stroke-width="'+width+'" fill="none" '+attr+'/>';
+ const text=(x,y,t,c,size=14)=>'<text x="'+x+'" y="'+y+'" text-anchor="middle" font-family="system-ui" font-weight="600" font-size="'+size+'" fill="'+c+'">'+t+'</text>';
+ let g='',step=[100,200,250,500,1000,2000,5000].find(i=>i*s>57);
+ for(let i=-16000;i<=16000;i+=step){
+ if(X(i)>0&&X(i)<700)g+=path('M'+X(i)+' 0v520','#193547');
+ if(Z(i)>0&&Z(i)<520)g+=path('M0 '+Z(i)+'h700','#193547')}
+ let segments=ar=>ar.map(([x,z,r,t])=>'M'+X(x)+','+Z(z)+'L'+X(r)+','+Z(t)).join(' ');
+ g+=path(segments(D[1][a][0]),'#698b9f',1.4);
+ if(el('old').checked&&a===5){
+ let keep=new Set(D[1][a][0].map(p=>p.join(',')));
+ g+=path(segments(D[0][a][0].filter(p=>!keep.has(p.join(',')))),'#c59a71',1,'stroke-dasharray="4 5" opacity="0.7"')}
+ if(!detail)for(let j of edges)if(j!==b){
+  let q=next[j],x=X(q[0]),z=Z(q[2]);
+  g+=circle(x,z,s*q[3],'#456b7d','#29475a30','stroke-width="1.3"')+circle(x,z,17,'#678da2','#102c40')+text(x,z+5,j||'C','#a6cbdc',15)}
+ for(let n of (el('old').checked?[0,1]:[1])){
+ let e=n?v:u,c=n?'#80f7e5':'#fabc7c',x=X(e[0]),z=Z(e[2]),rx=X(e[5]),rz=Z(e[7]),angle=e[8];
+ g+=circle(x,z,e[3]*s,c,n?'#3de3c51a':'#feb4680c',n?'stroke-width="2.4"':'stroke-width="2" stroke-dasharray="8 6"');
+ g+=circle(x,z,n?17:5,c,n?'#0a3b42':c);
+ if(n)g+=text(x,z+5,b||'C',c,16);
+ g+='<g transform="translate('+rx+' '+rz+') rotate('+(-angle)+')"><path stroke="#081623" stroke-width="2" fill="'+c+'" d="M0 15 L-10 -10 L0 -6 L10 -10 Z"/></g>';
+ }
+ let w=s*step;g+='<rect x="14" y="468" height="41" width="'+(w+26)+'" fill="#0b1b28" rx="4"/>'+path('M26 494v5h'+w+'v-5','#acbdc9',2)+text(26+w/2,488,step+' units','#bbd6e6',12);
+ el('diagram').innerHTML=g;
+}
+el('all').onclick=()=>{detail=false;draw()};el('zoom').onclick=()=>{detail=true;draw()};
+el('old').onchange=draw;el('reverse').onclick=()=>{[a,b]=[b,a];draw()};draw();
+</script></html>

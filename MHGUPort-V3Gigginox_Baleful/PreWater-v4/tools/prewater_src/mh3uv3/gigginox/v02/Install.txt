@@ -1,0 +1,26 @@
+GIGGINOX G2 v2    /    THE CREEPING VENOM
+MHGU 1.4 on Suyu    /    Test build
+
+UPDATING YOUR WORKING GIGGINOX v1
+
+1. Close MHGU. Back up the active mod folder and save outside Suyu's mod directory.
+2. Extract Gigginox-G2-v1-to-v2.zip into the mod folder that already contains romfs and exefs. Merge romfs and replace all three matching files. Keep everything else, including exefs. Use just the one updated copy of the mod.
+3. Start MHGU and open Hub G2 → The Creeping Venom. The mission, gear and Monster List numbers are unchanged. No new save is needed.
+4. To roll back, close MHGU and restore the backup. Retain a matching save backup if you remove the underlying mod.
+
+The update requires Gigginox v1 on Jhen v6. Both the original v1 update and its cumulative edition are supported. Check reference/upgrade.json if you edited the mod after installing v1. The two atlas files cover the full icon sheets. Any independent changes to those files since v1 will be overwritten.
+
+For a clean Jhen v6 install without Gigginox, the source builder's 42-file Gigginox-G2-v2-for-Jhen-v6.zip installs v2 directly. Merge both exefs and romfs into the existing mod. The builder can also make a cumulative v2 ZIP for the original supplied PreWater v4. Install only the ZIP for your starting point.
+
+CHANGES
+
+- Both target icon sheets use the turquoise and red MH3U portrait. The existing v1 board, HUD, results and Monster List redirects are retained.
+- Gigginox uses MH3U's 0.70 base scale and violet skin with a red underside. Normal quest size variance remains enabled. The violet skin stays on during rage.
+- Both roar slots use MH3U action 5 and its bind cry. The private monster archive contains 43 MH3U sound replacements. Standard Khezu has no file replacement.
+- Reworked jump, landing, retreat, poison spit, gas, body press, sleep and wake-up motions. Adapted 20 attack hitbox groups and 10 weighted ground decisions. MHGU still runs the Khezu controller, including targeting, travel, combat windows and projectile logic. Egg laying and Giggi spawning are absent.
+
+TEST IN SUYU
+
+Check the icon on the quest board, ZL camera, Hunter's Notes and a qualifying size result. Watch the head rise as the roar starts. Check the hit timing for the forward press, the backward spit, landings, and both poison attacks. Try a room change and watch for wing clipping as it rests and wakes. Compare a normal Khezu hunt before and after. Stop and restore the backup if the game fails to load.
+
+The verification log covers simulations, resource links, sound payloads, hit geometry, movement plans, and archive contents. The preview renders the converted bones and textures with selected sound cues at 60 animation ticks per second. Live Suyu playback, lighting, collision and AI remain unverified. The offline floor check still finds some wing penetration during the two rest transitions.

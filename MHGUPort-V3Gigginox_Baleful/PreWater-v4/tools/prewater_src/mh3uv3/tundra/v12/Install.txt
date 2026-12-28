@@ -1,0 +1,38 @@
+MHGU Tundra transitions   |   v11 to v12
+
+1. Close Suyu. Back up your current mod outside the active mods folder.
+2. In your merged v11 mod, open the folder that contains romfs and exefs.
+3. Extract Tundra-Transitions-v11-to-v12.zip into that folder. Merge romfs
+   and replace the single matching file below.
+
+   romfs/nativeNX/loc/arc/stage/map_com/m38.arc
+
+4. Restart Suyu. All quests that use this Tundra map share the change.
+   No change to exefs, other maps or save files is needed.
+
+To undo, close Suyu and extract Restore-Tundra-v11.zip to that same folder.
+It contains the original m38.arc from this project's v11. If you have your
+own edits to m38.arc, restore your backup instead. Keep the rollback and
+source ZIPs outside the mod folder.
+
+What changed
+
+All 14 connections already led to the correct areas. The 28 directional
+exit positions, trigger radii and heights now follow the supplied MH3U
+day and night data. Each landing uses MH3U's horizontal position and facing.
+The hunter starts 5 map units above the local floor, as in the rest of the
+port. This accommodates small differences in the converted terrain.
+
+The approach from 5 to 7 needed a local opening in the wall collision.
+The camp start and cart return, existing monster routes, camera collision,
+projectile collision and v11 rewards were left intact.
+
+In-game checks
+
+Try Harvest Tour in the Tundra. Walk from camp into 1 and back. Approach
+the narrow 5 to 7 passage from the cave, cross, turn around and return.
+Check the sloped passage between 8 and 9 in both directions. Check that
+the landing faces into the room and that standing still never returns you
+to the previous area. The offline viewer shows both builds' positions.
+
+Offline checks passed. Suyu and a live hunt were not run.

@@ -1,0 +1,10 @@
+{
+  "exefs/subsdk1": {
+    "v15": "e7267916b30e1374350d3b46c9d49501a523536e10fc817e3a90c77db5a694f0",
+    "v16": "3e06e5bbe4a5e4fee50713e9214893b446a8d9b31331601b26d15240eb1551ab"
+  },
+  "romfs/nativeNX/loc/arc/quest/q0011162.arc": {
+    "v15": "e9b94c5f4bc26da0bfc6a7bce8dc1e625d59453bd06cb0c81034e606bc57f745",
+    "v16": "4d416cb194f45f3e4a7f160cbd64fef94dbf10521de2caffcde6cf8a8b717767"
+  }
+}

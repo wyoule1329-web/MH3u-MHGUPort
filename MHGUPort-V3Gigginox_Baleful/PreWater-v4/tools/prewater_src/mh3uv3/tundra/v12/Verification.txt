@@ -1,0 +1,40 @@
+Area 5 wall mesh   27 faces trimmed, 872 preserved, 974 faces after splitting
+PASS   Both ZIPs open. Rebuild matches v12 exactly. Restore matches the v11 archive hash.
+PASS   526 of 537 payloads identical. Only 10 area records and one Area 5 wall mesh changed. Camp start, bed, boxes, camera and projectile meshes retained.
+PASS   All 10 floor meshes use MH3U horizontal coordinates. The converted floor heights differ.
+PASS   26 non-camp monster links with four anchors each. Seven movement tables retained, including 14 Barioth shortcuts.
+PASS   All 28 directional connections match both MH3U banks for trigger XYZ, radius, height, landing X/Z and heading. All rooms can reach camp.
+PASS   All landing heights use local ground plus 5. Largest vertical adjustment from MH3U is 13.83 map units.
+PASS   Smallest arrival gap outside all return triggers is 472.2 units. No immediate return, overlapping hits on sampled routes or false start at camp.
+PASS   84 floor paths across trigger rims. Narrowest sampled wall margin is 102.0 units. 28 forward walks and 28 connections to the previous interior landing points passed.
+Offline geometry and data checks only. The engine, actual collision response and camera have not been run in Suyu.
+
+From   To    Minimum approach clearance   Arrival gap
+   0    1                      255.9         610.1
+   1    0                      151.0         529.8
+   1    2                      135.9         687.9
+   1    3                      381.3         874.7
+   1    8                      193.1        1000.9
+   2    1                      561.3         581.5
+   2    3                      270.5         797.6
+   2    4                      142.6        1120.4
+   2    6                      384.7         686.6
+   3    1                      536.8         602.4
+   3    2                      280.5         693.1
+   3    5                      343.4         531.0
+   3    6                      441.4         767.1
+   4    2                      213.5         720.5
+   4    5                      118.2         759.4
+   4    7                      174.1         901.3
+   5    3                      277.0         953.6
+   5    4                      178.7         711.4
+   5    6                      254.4         801.4
+   5    7                      102.0         698.7
+   6    2                      232.8         674.4
+   6    3                      189.9         884.9
+   6    5                      361.2         472.2
+   7    4                      192.8         597.7
+   7    5                      192.8         594.6
+   8    1                      356.5         604.3
+   8    9                      381.7         800.0
+   9    8                      204.3         734.0

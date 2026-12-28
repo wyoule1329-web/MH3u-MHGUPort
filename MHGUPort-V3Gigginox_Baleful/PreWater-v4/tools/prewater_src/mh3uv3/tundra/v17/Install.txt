@@ -1,0 +1,21 @@
+Tundra v17  |  Scenery and cave repairs
+
+1. Close Suyu. Keep a backup of your merged v16 mod outside the active mods folder.
+2. Extract Tundra-Scenery-v16-to-v17.zip into that existing mod folder, the one
+   containing romfs and exefs. Replace a05.arc, a07.arc and a08.arc under
+   romfs/nativeNX/arc/stage/m38d.
+3. Restart Suyu and depart on a fresh Tundra hunt.
+
+Keep all previous files in place, including the shared map from v15. Only the
+three room archives go into the mod. The comparison and source kit are separate.
+
+Things to check during a hunt
+  • Area 8 — Tilt up above the snowy pass. The clouds should blend smoothly.
+    Look across the valley for the outlines of distant pines.
+  • Area 7 — Look up from the raised ice at the gap between the cliffs. The
+    small floating triangle should be gone. Climbing and jumping are unchanged.
+  • Area 5 — Check the floor behind the white gathering plants and turn toward
+    the wall behind the large bones. Look for bright triangles as you move.
+
+To undo v17, close Suyu and restore those three archives from your v16 backup
+or the Tundra-Snow-and-Caves-v15-to-v16.zip archive.

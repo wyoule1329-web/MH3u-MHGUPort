@@ -1,0 +1,10 @@
+{
+  "exefs/subsdk1": {
+    "v16": "3e06e5bbe4a5e4fee50713e9214893b446a8d9b31331601b26d15240eb1551ab",
+    "v17": "24068701f8c1ee5aadc9144dccacfa53b71af8d29c05da71f132a3f5bd7c5ae2"
+  },
+  "romfs/nativeNX/arc/enemy/em003_12.arc": {
+    "v16": "d695ec6e56505522358ea6f6b8fa66f6c1ad93bf39b4db40571df7e7b205996c",
+    "v17": "971b04c40d35a84803e9862bc9bc8bb176d074914a44a2e74cb2f3fe84369faf"
+  }
+}

@@ -1,0 +1,43 @@
+MHGU 1.4    |    Palico monster materials and Green Nargacuga rewards    |    v11
+
+Install over the working merged v10 mod
+1. Exit Suyu. Back up the active mod outside the mods directory.
+2. Open the existing mod folder containing exefs and romfs. Extract
+   Palico-Monster-Materials-v10-to-v11.zip there. Merge the folders
+   and replace the matching files. Keep the rest of v10 in place.
+3. Restart Suyu. Do not enable a second copy of the runtime.
+   No save conversion is needed. Items collected before v11 stay as they were.
+
+This update contains three files
+  exefs/subsdk1
+  romfs/nativeNX/loc/arc/result.arc
+  romfs/nativeNX/loc/arc/quest/q0011294.arc
+
+The supplied v10 mod had no loose result.arc. If another mod overrides that
+path, keep its backup and make sure only one version is active. The same
+applies to subsdk1 and the Green Nargacuga quest archive.
+
+Check in game
+  Bring two gathering Palicoes to Green Nargacuga. On the results screen
+  look for G.Narga Shard, G.Narga Dapples, G.Narga Razor+ and Hvy G.Narga
+  Fang in place of ordinary Nargacuga parts. Narga Medulla and Nargacuga
+  Mantle are intentional shared drops. Gathering items remain as collected.
+  Try taking items normally and using + on separate runs. Compare the
+  inventory with the items shown. Ordinary Nargacuga keeps its own drops.
+  Lucent Nargacuga keeps its own materials, including Cloudy Moonshard.
+
+  The last slot in each of Green's two quest reward pools can now give
+  one Nargacuga Mantle. The weights are 4% in A and 3% in B per draw.
+  The corresponding capture and break tables also have 4% mantle slots.
+  These are separate rolls. A single hunt does not guarantee a mantle.
+  This update does not edit body carves or field shinies.
+
+Undo
+  Exit Suyu and restore your v10 backup. Alternatively, extract
+  Restore-Palico-Materials-v10.zip into the same folder and remove the
+  loose romfs/nativeNX/loc/arc/result.arc added by v11. If you had your
+  own override at that path, restore it from backup instead.
+  Keep the restore and source ZIPs outside the active mod folder.
+
+Tests ran offline with simulated game services. In-game behavior still
+needs confirmation. See Verification.txt for coverage and limitations.

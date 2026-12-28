@@ -1,0 +1,25 @@
+Save selection gear v9  |  MHGU 1.4 on Suyu
+
+This is an incremental update for the working merged PreWater, Jhen,
+Gigginox and Baleful v8 installation. It replaces one mod file.
+
+1. Close Suyu. Back up the entire save directory, including the system,
+   system_backup and mhgu_de files, and keep a copy of the v8 exefs/subsdk1
+   outside your mods folder.
+2. Extract Save-Selection-Gear-v8-to-v9.zip into the same active mod folder
+   that contains exefs and romfs. Merge exefs and replace subsdk1.
+   Keep the existing IPS, romfs and all save files in place. Enable one
+   merged copy. Keep the source ZIP outside the mod and save folders.
+3. Restart Suyu. Choose Continue and highlight the hunter who saved with
+   modded gear. Check the weapon and each armor piece. Switch slots and
+   switch back if you have a second character. No re-equipping or save
+   conversion is required.
+4. If a preview looks wrong, exit without saving. To undo the update,
+   restore your v8 exefs/subsdk1. The v5 quest-fix ZIP also contains that
+   same file. You can leave the v6, v7 and v8 gear updates installed.
+
+The patch covers hunter weapons and armor. Prowlers use the previous
+behavior. The mod uses the existing equipment records for the preview.
+If a matching record is unavailable the game keeps its fallback.
+Only synthetic saves and offline ARM tests were used. Live Suyu testing
+is still needed.

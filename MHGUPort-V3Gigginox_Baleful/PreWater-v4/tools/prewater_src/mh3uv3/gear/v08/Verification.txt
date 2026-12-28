@@ -1,0 +1,10 @@
+PASS  One replacement file in the patch. ZIP integrity and ARC directory verified.
+PASS  All 32 hair masks updated. All 32 face masks and all other XFS fields preserved.
+PASS  Three textures, the model and the material file match v7 exactly.
+PASS  No other armor, weapon, inventory, quest or executable files included.
+SHA256 f36150b333b83c97018e5b11123f380b02dfed6ae607f141a9b638adac0d8847 Lucent-Lambent-Casque-v7-to-v8.zip
+PASS  Patched XFS matches both male open-headgear references in the supplied PreWater files.
+PASS  Visible hair in two offline views for all 13 non-bald male MH3U samples. Intentional bald style has no added hair.
+Offline tests use reference hair meshes. Suyu and the complete set of in-game hairstyles are untested.
+PASS  Merged the update into a copy of v7. Only m/569/helm.arc changed. All 21 other files match v7.
+PASS  Building from the extracted v7 directory or its ZIP produces identical patches.

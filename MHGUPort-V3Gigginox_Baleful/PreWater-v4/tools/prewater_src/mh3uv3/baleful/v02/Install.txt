@@ -1,0 +1,28 @@
+Baleful Gigginox v2   |   Static in the Tundra   |   MHGU 1.4 on Suyu
+
+Install over the working Baleful Gigginox G2 v1 mod.
+
+1. Close the game and Suyu. Open the enabled mod folder that contains both
+   exefs and romfs. Back up the following three files outside the mods folder.
+
+   romfs/nativeNX/arc/enemy/em003_13.arc
+   romfs/nativeNX/mhgu_de/micon_hd.tex
+   romfs/nativeNX/mhgu_de/micon_sd.tex
+
+2. Extract Baleful-Gigginox-v1-to-v2.zip into that mod folder. Merge romfs
+   and accept the three replacements. Leave exefs and all other files in
+   place. Keep one merged mod enabled. If you installed a separate custom
+   icon pack after Baleful v1, these two sheets will supersede it.
+
+3. Restart Suyu. Open Hub G2 and select Static in the Tundra.
+
+In the hunt
+* Check the lime and cyan portrait on the board, target camera, Monster
+  List and results. The SD and HD sheets use the same pixel design.
+* Check the yellow bolts, charged sac and delayed electric burst in area 6.
+* The intact eye, belly and tail markings should stay green when the body
+  turns red, then remain green as the body returns to gold. Breaking a part
+  should replace only its markings with the wound texture.
+
+For rollback, close Suyu and restore the three v1 files from your backup.
+The ZIP has no quest, save, equipment, item or executable changes.

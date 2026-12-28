@@ -1,0 +1,21 @@
+Area 5    All 181 flat face centers in the two adjoining floor batches supported.
+          Wall overlay separated and pale glaze absent at both overlapping triangles.
+Area 7    One isolated ice face removed. All other faces and every vertex identical.
+Area 8    Cloud cap and haze in order on 81,900 test rays from five viewpoints.
+          All 12 pine batches use cutouts. Nine batches updated, 349 triangles.
+ZIP       Three room models changed. All 78 other archive members match v16.
+          No shared map, collision, transitions, quest, save or executable files included.
+Checks passed. In-game testing in Suyu is still needed.
+
+Build and installation checks
+  A second build produced the same ZIP byte for byte.
+  A test extraction over all ten v16 rooms and the v15 shared map replaced
+  only a05.arc, a07.arc and a08.arc. The shared map stayed byte-identical.
+  The optional restore ZIP returned all eleven files to their original hashes.
+
+Visual checks
+  Before and after model renders use the same camera for each pair.
+  The Area 7 comparison isolates the ice pass against a plain sky. The
+  in-game camera and culling were inferred from the reference image.
+  The images demonstrate geometry and material behavior in a diagnostic
+  renderer. The patch has not been play-tested in Suyu.

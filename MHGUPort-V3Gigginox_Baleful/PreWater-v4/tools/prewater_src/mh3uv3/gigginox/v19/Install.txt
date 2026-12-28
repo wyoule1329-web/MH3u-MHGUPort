@@ -1,0 +1,23 @@
+Gigginox G2 v19  |  The Creeping Venom  |  v18 required
+
+1. Close MHGU. In the active v18 mod, back up this file outside the
+   Suyu mod directory.
+
+   romfs/nativeNX/arc/enemy/em003_12.arc
+
+2. Extract Gigginox-G2-v18-to-v19.zip into the same mod folder that
+   contains romfs and exefs. Replace only em003_12.arc. Keep v18's
+   exefs, quest and Giggi files. Use just one enabled copy of this mod.
+
+3. Restart MHGU and depart on The Creeping Venom from the G2 board.
+   Time departure to the first controllable frame, then repeat once.
+   Compare with the previous minute-plus wait. Check an egg hatch
+   and a delayed venom burst if you get the chance.
+
+The update repairs the resource list. Suyu loading speed has not been
+measured here. No shader cache or save changes are needed.
+
+Rollback
+Close MHGU and restore your backup. The same file is in the v16-to-v17
+update, which was the last release to change the boss archive before
+v19. Restore just that ARC. Keep your v18 exefs/subsdk1.

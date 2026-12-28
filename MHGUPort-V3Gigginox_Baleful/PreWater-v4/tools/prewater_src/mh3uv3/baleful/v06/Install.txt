@@ -1,0 +1,20 @@
+Gigginox and Baleful v6  |  Armor material fix  |  MHGU 1.4 on Suyu
+
+Use this with the working merged v5 mod. The ZIP only contains romfs.
+
+1. Close Suyu. Keep a backup of the v5 mod outside the mods folder.
+2. Extract Gigginox-and-Baleful-v5-to-v6.zip into the same mod folder
+   containing romfs and exefs. Merge romfs and replace 14 armor files.
+3. Leave the v5 exefs folder and monster files in place. Keep only the
+   merged copy enabled. The source kit and comparison image stay outside
+   the mod folder.
+4. Restart Suyu. At Forge Armor, select Gigginox Leggings X and Z and
+   rotate the model to check the shin plates and boots.
+
+The patch covers both male Gunner leggings and the affected female armor
+for both sets. For female Blademaster armor it covers chest, arms and
+legs. For female Gunner armor it covers chest, waist and legs. It leaves
+the armor colors, recipes, stats, quests and v5 spawn fix intact.
+
+To undo, close Suyu and restore the corresponding armor files from your
+backup. The v5 quest-selection ZIP by itself does not contain armor.

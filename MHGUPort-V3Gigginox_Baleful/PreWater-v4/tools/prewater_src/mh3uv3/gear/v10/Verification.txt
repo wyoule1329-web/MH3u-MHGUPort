@@ -1,0 +1,22 @@
+Gear v10    |    Sand Barioth and Worldseer's Bow
+Offline checks on the packaged update
+
+PASS romfs/nativeNX/arc/player/com/m/557/helm.arc 32 hair masks, art unchanged, closed
+PASS romfs/nativeNX/arc/player/com/f/557/helm.arc 32 hair masks, art unchanged, open
+PASS romfs/nativeNX/arc/player/com/m/558/helm.arc 32 hair masks, art unchanged, open
+PASS romfs/nativeNX/arc/player/com/f/558/helm.arc 32 hair masks, art unchanged, open
+PASS romfs/nativeNX/arc/weapon/w10/036.arc 8 mip levels, original RGB blocks, both models and materials intact
+PASS  Both ZIPs contain the same five RomFS paths. The rollback matches the original v9 files.
+PASS  No changes to exefs, saves, equipment tables, stats, recipes or other gear.
+PASS  Equipment lookup confirmed for both headpieces and the bow. MH3U bow 011 maps to GU bow 036.
+PASS  All 128 hairstyle entries checked. The closed helm matches GU male 342 and 343.
+PASS  Four views of each variant with sample hunter meshes. Open designs keep the face.
+v9   Full-size pixel comparison against MH3U   False holes 1594    False fills 218
+v10   Full-size pixel comparison against MH3U   False holes 0    False fills 0
+PASS  Independently decoded MH3U BC2 and Switch BC3. All 16,384 cutout decisions agree.
+PASS  All 8 levels match the downsampled transparency pattern. RGB unchanged at every level.
+PASS  bow036 936 triangle centers checked. No cutout mismatches.
+PASS  ya036 91 triangle centers checked. No cutout mismatches.
+
+Renders use sample MH3U face and hair geometry, the packaged equipment and simplified lighting.
+The bow is shown in its bind pose. Live smithy and hunt behavior in Suyu remain untested.

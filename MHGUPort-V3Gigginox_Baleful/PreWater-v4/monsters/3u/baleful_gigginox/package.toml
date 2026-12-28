@@ -1,0 +1,12 @@
+name = "baleful_gigginox"
+title = "Baleful Gigginox"
+kind = "monster"
+game = "3u"
+version = "1.0.0"
+requires_core = "6.0.1"
+profile = "prewater"
+overlay = "mh3uv3"
+requires = ["tundra"]
+class = "Flying Wyvern"
+code = "em003_13"
+portrait = ".github/icons/Baleful_Gigginox.png"

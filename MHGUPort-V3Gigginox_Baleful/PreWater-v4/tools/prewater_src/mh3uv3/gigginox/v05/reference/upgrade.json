@@ -1,0 +1,14 @@
+{
+  "exefs/subsdk1": {
+    "v4": "88fa9c931d6a9a1d4fba7717a3517ba81d10a9edb3909cdb58197a579710afa9",
+    "v5": "5b365caf59625297493d02f90393ed091a6df8b8a18f101f8d1fb139c2e8414a"
+  },
+  "romfs/nativeNX/arc/enemy/em003_12.arc": {
+    "v4": "cfda5104c929bbe9d0c8d9cb1b0158e2b0e888a91261fa5a169d41e686b5ca38",
+    "v5": "1c9c6d6eb1c28721556cd23194bf3d346d117814d37190a85e2616b3dc67ea06"
+  },
+  "romfs/nativeNX/arc/enemy/ems044_12.arc": {
+    "v4": "33129e1db9ee163f6c16317805c6bf635c202bda544c6ac1b97f8c0d63702f19",
+    "v5": "6031701546e3e066b3b53c21d85700420f9e55fd25190daa376071d4398bebbb"
+  }
+}

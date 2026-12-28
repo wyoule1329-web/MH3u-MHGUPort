@@ -1,0 +1,28 @@
+Gigginox and Baleful v5    |    MHGU 1.4 on Suyu
+
+This update goes over the working v4 pair with the widened sweeps.
+It needs the rest of the merged mod, including the existing IPS file.
+
+1. Close Suyu completely. Back up the three v4 files listed below outside
+   the mod directory. The original v4 ZIP also contains all three.
+2. Extract Gigginox-and-Baleful-v4-to-v5.zip into the enabled mod folder
+   that already contains exefs and romfs. Merge the folders and replace
+   these three files together.
+
+   exefs/subsdk1
+   romfs/nativeNX/arc/enemy/em003_12.arc
+   romfs/nativeNX/arc/enemy/em003_13.arc
+
+3. Use one enabled merged copy of this mod. Keep the source ZIP outside
+   Suyu. Start Suyu again.
+
+Quick check at the G2 board
+   The Creeping Venom     Regular Gigginox, poison and Giggi hatches
+   Static in the Tundra   Baleful Gigginox, electricity and no hatches
+
+Try The Creeping Venom, then Static in the Tundra, then The Creeping
+Venom again without restarting Suyu between hunts. The first monster
+should return with its regular skin and poison attacks. Both variants
+keep their own rage changes. No save edits or new unlocks are required.
+
+To roll back, close Suyu and restore all three v4 files together.

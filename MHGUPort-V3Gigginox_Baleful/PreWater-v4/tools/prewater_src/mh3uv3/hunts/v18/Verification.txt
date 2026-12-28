@@ -1,0 +1,52 @@
+Hunts v18  |  Offline verification
+
+The patch contains three files. The archive passed CRC checks. A clean
+rebuild from the merged v17 inputs produced the same decompressed files.
+All three NSO segment hashes were checked before and after the changes.
+
+White Squall  •  11299
+The loose and embedded quest headers match. Only the rank byte changed,
+from 14 to 13. The remaining 18 members of the quest archive match v17.
+The ARM board code ran twice per build with the project's quest group
+table, original and modded headers, and simulated native UI services.
+The board has 1,783 group entries. White Squall moved from G4 to position
+39 of G3, after quest 11307. G3 increased from 79 to 80 entries. G4
+decreased from 146 to 145. Other quests kept their relative order.
+
+Tundra  •  11 quests
+23 additional Zamite placement entries now resolve to the existing Giggi
+archive. Counts describe spawn records. A record can represent a group.
+
+  Quest      Area and count
+  11156      4 (1)
+  11157      4 (4), 5 (3)
+  11158      4 (2), 8 (2)
+  11198      4 (3), 6 (3)
+  11297      4 (3)
+  11298      4 (2)
+
+The Creeping Venom keeps its 18 Giggi entries, including hatch reserves.
+11159, 11163, 11295 and 11296 had no Zamite records to replace. The checks
+covered the resource path, name, scale, unrelated species, non-Tundra
+quests and all five existing Monster Essence carve tables. The prior
+Gigginox and Baleful tests also passed 30 simulated hatch sequences and
+both electric sac moves with the opposite quest ID left in the posting.
+No stage, transition, egg, spawn-time or placement data changed.
+
+Green Nargacuga  •  11294
+The supplied regular and Green files share their flick animations and
+forward shot profiles. The joint-142 release events occur at frames 42
+and 175 of motions 2/8 and 2/22. The rear slam's joint-143 event at
+frame 117 of motion 2/21 is excluded as requested. The runtime uses
+the three original forward profiles at -20, 0 and 20 degrees. Rage
+adds the two outside rays at -40 and 40 degrees.
+
+The ARM tests covered both request layouts, discovery of projectile
+resources, calm, tired and enraged fans, skipped frames, a missing manager,
+allocation failure, partial failure, repeat prevention, all 254 other
+bank-2 slots, all 24 primary request kinds and regular and Lucent controls.
+
+Scope
+These checks run the mod's ARM code under Unicorn with simulated game
+services. They verify requests, state and data. Live visuals, collisions,
+damage, actual quest unlocking and multiplayer have not been tested in Suyu.

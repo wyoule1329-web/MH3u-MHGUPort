@@ -1,0 +1,25 @@
+Gigginox G2 v17 | The Creeping Venom | MHGU 1.4 on Suyu
+
+Install over your working v16 mod.
+
+1. Close MHGU. Back up these two files outside Suyu's mods folder.
+
+   exefs/subsdk1
+   romfs/nativeNX/arc/enemy/em003_12.arc
+
+2. Extract Gigginox-G2-v16-to-v17.zip into that same enabled mod folder.
+   Merge exefs and romfs and replace both files together. Keep your
+   v16 quest archive, IPS and Giggi files in place. Enable one copy of
+   the mod. No save changes are needed.
+
+3. Start a fresh G2 hunt of The Creeping Venom. Look for purple marks
+   on the intact head, chest and tail. Watch for any flicker on jumps,
+   stretches and poison attacks, especially near the edge of the screen.
+   Confirm the dark skin appears during rage and clears on recovery.
+   Break only one part and check that the other two still look intact.
+   The poison cloud can still obscure part of the body.
+
+The release passed offline model and code checks. The final in-game
+appearance still needs a Suyu check.
+
+To roll back, close MHGU and restore both backed-up v16 files together.

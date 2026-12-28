@@ -1,0 +1,23 @@
+Tundra v16   |   Static checks on the distribution ZIP
+
+PASS  Camp   Snow recovery  3943 vertices, median peak 98 to 106         Disabled air meshes 0
+PASS  Area 1 Snow recovery  9855 vertices, median peak 68 to 85          Disabled air meshes 0
+PASS  Area 2 Snow recovery  8379 vertices, median peak 67 to 79          Disabled air meshes 0
+PASS  Area 3 Snow recovery  9590 vertices, median peak 74 to 81          Disabled air meshes 0
+PASS  Area 4 Snow recovery  unchanged                                    Disabled air meshes 2
+PASS  Area 5 Snow recovery  unchanged                                    Disabled air meshes 2
+  Area 5   Ice glare reduced locally and bloom lowered. All 38 previously unsupported faces now have solid backing.
+           16 shared floor vertices, 22 new vertices, 266 interior samples covered.
+PASS  Area 6 Snow recovery  unchanged                                    Disabled air meshes 2
+PASS  Area 7 Snow recovery  15306 vertices, median peak 75 to 88         Disabled air meshes 1
+PASS  Area 8 Snow recovery  12347 vertices, median peak 63 to 69         Disabled air meshes 0
+PASS  Area 9 Snow recovery  6447 vertices, median peak 54 to 58          Disabled air meshes 0
+
+PASS  Ten room archives rebuild exactly. 305 unchanged compressed members.
+PASS  All v15 index strips retained. Only Area 5 adds triangles.
+PASS  Seven cave drift and mist draws disabled in Areas 4 to 7.
+PASS  Texture files, audio, outdoor snowfall and both Area 7 ice reflection draws retained.
+PASS  No shared map replacement. The v15 climb, drops, collision and exits stay installed.
+No Suyu session. Screen brightness and final rendering still require an in-game check.
+
+SHA-256  cec8aafdd81690fcba4d1b03889cf1f96e6df51d3a41b3c3eeb820ca669d4c8e

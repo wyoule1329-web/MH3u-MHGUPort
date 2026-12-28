@@ -1,0 +1,24 @@
+Gigginox and Baleful Gigginox v4  |  MHGU 1.4 on Suyu
+
+Install over the working v3 mod containing both G2 quests.
+
+1. Close Suyu and the game. Open the enabled mod folder containing exefs
+   and romfs. Back up these three files outside Suyu's mods directory.
+
+   exefs/subsdk1
+   romfs/nativeNX/arc/enemy/em003_12.arc
+   romfs/nativeNX/arc/enemy/em003_13.arc
+
+2. Extract Gigginox-and-Baleful-v3-to-v4.zip directly into that folder.
+   Merge exefs and romfs. Replace all three files together and keep one
+   merged copy of the mod enabled. Leave the existing IPS file in place.
+
+3. Restart Suyu. Try The Creeping Venom and Static in the Tundra under
+   Hub G2. Both the light swing and stronger return should register more
+   reliably near the outer mouth and tail, especially during quick turns.
+   Check that a hunter clear of the swing stays safe during recovery.
+
+The two monsters retain their v3 skin fix, rage behavior, effects, equipment
+and quest data. The damage values and active frames remain the same.
+
+To roll back, close Suyu and restore all three v3 backups together.

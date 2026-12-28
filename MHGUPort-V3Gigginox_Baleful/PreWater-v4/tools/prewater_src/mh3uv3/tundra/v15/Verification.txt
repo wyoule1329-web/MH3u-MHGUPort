@@ -1,0 +1,84 @@
+Tundra v15   |   Offline verification only. No Suyu or console session.
+
+PASS   Only the Area 7 hunter wall changed in m38.arc. All exit volumes, arrivals, floors, cameras, projectile and navigation records are unchanged.
+PASS   Area 7 contact surface, side stops and upper lip match the camp climb types. Wall data, face references, bounds and spatial grid rebuilt.
+PASS   Five lanes reach the climb and clear the lip on the upper floor. The wall is about 490 units high above the approach.
+PASS   Grid 30. Both entrances (4 and 5) reach the foot. Connected upper ground includes a clear radius of 1939 map units.
+PASS   Grid 20. Both entrances (4 and 5) reach the foot. Connected upper ground includes a clear radius of 1958 map units.
+PASS   4 linked stretches, 10 edge sections. 90 sample arcs with at least 89.5 units of wall clearance.
+       Each launch and landing joins the correct walkable region. Tests assume the engine accepts the directional jump type.
+  Highlight rolloff on 7724 vertices
+  Area 0 shading joins 124 edge matches 103 blend lifts 385 underlaps 139
+PASS   Area 0. 139 covered edges, original strips retained, added faces up, 53432 indices.
+       Peak stage light 3.00 to 2.61, bloom 1.00 to 0.62.
+  Highlight rolloff on 12234 vertices
+  Area 1 shading joins 107 edge matches 3 blend lifts 1596 underlaps 114
+PASS   Area 1. 114 covered edges, original strips retained, added faces up, 43360 indices.
+       Peak stage light 5.00 to 2.65, bloom 0.68 to 0.20.
+  Highlight rolloff on 8727 vertices
+  Area 2 shading joins 272 edge matches 259 blend lifts 196 underlaps 19
+PASS   Area 2. 19 covered edges, original strips retained, added faces up, 34820 indices.
+       Peak stage light 2.00 to 1.62, bloom 1.00 to 0.24.
+  Highlight rolloff on 5696 vertices
+  Area 3 shading joins 468 edge matches 742 blend lifts 521 underlaps 69
+PASS   Area 3. 69 covered edges, original strips retained, added faces up, 48144 indices.
+       Peak stage light 2.52 to 2.29, bloom 0.86 to 0.46.
+  Area 4 shading joins 117 edge matches 0 blend lifts 856 underlaps 22
+PASS   Area 4. 22 covered edges, original strips retained, added faces up, 40618 indices.
+  Area 5 shading joins 25 edge matches 71 blend lifts 1268 underlaps 359
+PASS   Area 5. 359 covered edges, original strips retained, added faces up, 45488 indices.
+  Area 6 shading joins 29 edge matches 95 blend lifts 1176 underlaps 55
+PASS   Area 6. 55 covered edges, original strips retained, added faces up, 44992 indices.
+  Highlight rolloff on 14495 vertices
+  Area 7 shading joins 57 edge matches 0 blend lifts 1126 underlaps 152
+PASS   Area 7. 152 covered edges, original strips retained, added faces up, 40832 indices.
+       Peak stage light 1.10 to 0.98, bloom 0.86 to 0.26.
+  Highlight rolloff on 5745 vertices
+  Area 8 shading joins 59 edge matches 183 blend lifts 24 underlaps 2
+PASS   Area 8. 2 covered edges, original strips retained, added faces up, 64164 indices.
+       Peak stage light 0.82 to 0.79, bloom 0.86 to 0.57.
+  Highlight rolloff on 2588 vertices
+  Area 9 shading joins 527 edge matches 0 blend lifts 684 underlaps 17
+PASS   Area 9. 17 covered edges, original strips retained, added faces up, 39632 indices.
+       Peak stage light 4.00 to 3.12, bloom 0.81 to 0.52.
+PASS   948 terrain edge strips. Original texture files and all untouched compressed members verified. All eleven archives rebuild exactly.
+ZIP SHA-256 426b8e170f4324d2c5502d7bfc6c218e2497b695c5050719a3501d226fc05758
+PASS   All 93 entry and exit combinations connect across the room on both floor grids. Includes camp start, every return route and all earlier interior approach points.
+PASS   Every trigger center lies on connected walkable ground. Each exit has a reachable inner half with room above a 150-unit hunter. All areas can reach camp.
+PASS   Six additional straight lines through the 1 to 3 opening reached only Area 3 before wall contact.
+PASS   84 sampled approaches met only the intended exit, including a half-radius and lower-half-height stress check plus a separate spherical contact test.
+PASS   28 arrival heading walks and 28 paths to the prior interior positions stay clear of exits. Minimum gap from spawn to any return is 305 units.
+These are offline geometric checks. Conservative volumes are test assumptions. No game or Suyu run, timed transition, camera or multiplayer test is claimed.
+
+0 = camp. Gap is measured in the starting room from its reverse landing.
+Wall clearance and vertical headroom are sampled minima in map units.
+Cells are reachable inner target cells on the 20-unit grid.
+From   To    Gap   Wall margin    Headroom   Cells
+   0    1    350         247.8       172.4     645
+   1    0    430         145.1       193.0     403
+   1    2    400         121.9       193.8     456
+   1    3    330         385.5       190.1     573
+   1    8    425         191.7       192.4     382
+   2    1    510         554.3       190.6    1340
+   2    3    510         301.7       195.1     245
+   2    4    510         121.2       194.2     461
+   2    6    495         365.3       194.5     756
+   3    1    510         454.0       194.1     926
+   3    2    510         333.8       195.2     402
+   3    5    510         333.1       194.3     975
+   3    6    510         453.2       195.0     721
+   4    2    315         193.7       195.0     904
+   4    5    510         122.9       193.8     314
+   4    7    420         184.0       165.5     418
+   5    3    350         274.3       193.4     547
+   5    4    510         216.0       194.5     319
+   5    6    350         250.7       194.0     299
+   5    7    305         107.0       190.1     112
+   6    2    345         267.8       194.5     370
+   6    3    510         194.7       185.4     403
+   6    5    510         365.9       191.4     636
+   7    4    510         240.7       194.2     542
+   7    5    510         172.3        52.9     724
+   8    1    510         353.9       170.1     965
+   8    9    510         391.9       191.5     989
+   9    8    510         216.1       131.9     638

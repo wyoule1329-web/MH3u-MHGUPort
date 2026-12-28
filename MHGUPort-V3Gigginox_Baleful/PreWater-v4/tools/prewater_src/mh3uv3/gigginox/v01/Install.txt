@@ -1,0 +1,40 @@
+GIGGINOX G2 v1   /   THE CREEPING VENOM   /   TEST BUILD
+
+Use ONE update for MHGU 1.4 in Suyu.
+
+Already using the Jhen G4 v6 build with both Jhens and the night map?
+Use Gigginox-G2-v1-for-Jhen-v6.zip (42 files).
+
+Starting with the original supplied PreWater v4 install?
+Use Gigginox-G2-v1-with-Jhen-v6-for-PreWater-v4.zip (121 files).
+It includes the Jhen and Hallowed Jhen v6 files and the Great Desert night map.
+
+These are updates for those two specific installs. Both keep the v6 artwork. Other forks or later edits to the same files can conflict.
+
+INSTALL
+
+1. Close the game. In Suyu, right-click MHGU and back up the save from its save data location. Open the mod data location and copy the entire current mod folder outside that location.
+2. Extract one ZIP into the active mod folder that already contains exefs and romfs. Merge folders and replace matching files. Keep all other files. The two folders must sit side by side. Avoid an extra ZIP folder level.
+3. Enable only the updated copy of the mod. Start with a solo hunt on the backed-up profile. To roll back, close the game and restore both the original mod folder and the matching save backup.
+
+HUNT
+
+Hub G2 / The Creeping Venom / 11162 / Tundra / 50 minutes / 12,600z
+Hunt a Gigginox. Wound its head for the subquest. The hunt uses standard quest sizing. It does not force a gold crown. The simulated full board placed it after La Vie en Rose. Page position can vary with available quests.
+
+TEST IN SUYU
+
+- Check the board portrait, then Hunter’s Notes > Monster List. Gigginox uses entry 168. Record the Khezu and Red Khezu counts before starting.
+- Start in the Tundra, find the target in area 6, and check the ZL portrait. Check the skin and underside while it attacks, climbs and turns. Test poison hits and misses from the front and side.
+- Try to wound the head, chest and tail independently. Check the head subquest. Let it leave a room, follow it, then leave and return. The five planned rooms are 2, 3, 4, 5 and 6.
+- Test a slay and a capture separately. Check carves, shinies, rewards, portrait and name on the post-hunt size screen when it appears. Save and reload. Look for separate counts.
+- At the smithy check Forge Armor and Forge Weapons. Check each recipe in Recipes.csv. Try on the X set with a helmet. Forge and equip a weapon, then reload.
+- Hunt ordinary Khezu and Red Khezu, then Gigginox again without restarting. Check the correct model, icon, loot and count for each. Check both Jhen quests and the night map.
+
+WHAT WAS VERIFIED
+
+Verification.txt records simulated mod logic and archive checks. The mod was not run in Suyu here. Actual attack timing, poison impact, climbing, break triggers, area handoffs, size screens, smithy behavior and save persistence still need in-game verification.
+
+The model, skeleton and pose animations are from the supplied Wii U MH3U data. The build maps 68 distinct MH3U clips onto 132 host slots. Khezu's controller still handles attack selection, timing, movement, sounds and projectile trajectories. Egg laying, Giggi spawning and the dark enrage skin swap are absent. Night-map and existing quest files come from v6. No separate icon redesign is included.
+
+The six weapons are direct-forge entries with custom balance. The two Gigginox X sets use six hunt materials and produce Gigginox Scrap+. The quest has seven language entries. New equipment and Notes text use English.

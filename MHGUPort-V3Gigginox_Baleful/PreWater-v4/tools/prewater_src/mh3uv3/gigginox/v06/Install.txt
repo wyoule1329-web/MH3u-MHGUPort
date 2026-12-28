@@ -1,0 +1,33 @@
+Gigginox G2 v6  /  The Creeping Venom
+MHGU 1.4 on Suyu  •  Requires the working Gigginox v5 installation
+
+1. Close the game. In Suyu, open MHGU's mod data folder. Open your enabled
+   v5 mod, where romfs and exefs sit together. Back up this file outside
+   the mod directory before replacing it.
+
+   romfs/nativeNX/arc/enemy/em003_12.arc
+
+2. Extract Gigginox-G2-v5-to-v6.zip there. Merge romfs and replace that one
+   file. Keep the rest of v5, including exefs. Check for duplicate mods or
+   an extra romfs/romfs folder. The source ZIP is for rebuilding only.
+
+3. Start a fresh Hub G2 hunt in The Creeping Venom. Avoid resuming a save
+   state. Watch from the side through one complete, uninterrupted attack.
+
+   • When the tail curls over the back, look for a pink clutch developing
+     between the shoulders. Three larvae spring out when the clutch opens.
+   • When the tail drops behind the body, look for a purple bulb at ground
+     level that collapses as the existing venom hit starts. A ranged spit
+     is a different attack and should not produce a sac.
+   • Check that the next move clears the model, including after a stagger.
+
+This update binds the 3D sacs to the attacks in the Gigginox model. They
+follow the motion and can disappear if the hunt interrupts it. Neither sac
+is an independent target. The hatching larvae are visual. Fightable Giggi
+still use the v5 area spawns. No quest, behavior code, save, reward, gear,
+icon, ordinary Khezu archive or venom damage record is replaced.
+
+The supplied preview and checks are offline. Live Suyu behavior is unverified.
+If you need to roll back, close MHGU and restore your backed-up v5 archive.
+Expected v6 archive SHA-256
+9cb2cd9162f35199d57a591241e0d67774b94d4fd50bb490462a827c96a002fe

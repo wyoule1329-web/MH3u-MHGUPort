@@ -1,0 +1,30 @@
+Lucent Nargacuga and Glacial Agnaktor gear  |  v6 to v7
+MHGU 1.4 on Suyu  |  PreWater v4 with Jhen, Gigginox and Baleful v6
+
+1. Close Suyu. Back up your current merged v6 mod outside the mods directory.
+2. Extract Lucent-and-Glacial-v6-to-v7.zip into that same active mod folder,
+   the one that already contains romfs and exefs. Merge romfs. Allow the two
+   file replacements shown below. The ZIP also adds 20 armor archives.
+   Leave exefs as it is. Keep a single merged copy enabled.
+3. Restart Suyu. At the smithy, preview Dichotomy and Elemenders. Both
+   should show the fire and ice blades. Check the drawn and sheathed pair
+   in a hunt. Compare Lambent (Blademaster) and Silhouette (Gunner) with
+   ordinary Nargacuga armor, including the headpieces and legs.
+
+Replacements under romfs/nativeNX
+  arc/weapon/w11/032.arc
+  mhgu_de/tundra.bin
+
+New folders under romfs/nativeNX/arc/player/com
+  m/569, m/570, f/569, f/570
+
+Keep the preview and source ZIP outside the mod directory. If you edited
+tundra.bin separately, compare your file with the v6 hash in manifest.json
+before replacing it. A full file replacement discards later custom edits.
+To undo, restore the backed-up v6 folder, or remove the four new folders
+and restore both replaced files from that backup.
+
+This update keeps prices, rarity, stats, recipes and the earlier quest
+and armor fixes. The helmet ornaments follow the head without independent
+cloth motion. The preview uses the patch meshes with approximate lighting
+and omits the player's face and hair. In-game testing is still needed.

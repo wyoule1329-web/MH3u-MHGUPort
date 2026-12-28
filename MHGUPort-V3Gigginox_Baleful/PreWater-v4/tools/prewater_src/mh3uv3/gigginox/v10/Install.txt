@@ -1,0 +1,26 @@
+Gigginox G2 v10 | The Creeping Venom
+Update for the working v9 installation of MHGU 1.4 in Suyu
+
+1. Close MHGU. Open the enabled v9 mod folder that contains romfs and exefs.
+2. Back up this one file outside the mod folder.
+
+   romfs/nativeNX/arc/enemy/em003_12.arc
+
+3. Extract Gigginox-G2-v9-to-v10.zip into the v9 folder. Merge romfs and
+   replace only em003_12.arc. Leave the v9 exefs folder, including subsdk1
+   and the IPS, in place. Keep one enabled copy of the mod.
+4. Relaunch and start a fresh Hub G2 hunt in The Creeping Venom.
+
+Watch the venom sac behind Gigginox. It should settle, pulse twice, then
+burst into a purple cloud. There is a 90-tick warning after it touches
+the floor. The damaging window starts with the cloud and lasts 30 ticks.
+The back clutch and ranged spit are separate attacks.
+
+The delay is tied to the attack animation. Interrupting the move before
+the burst can cancel it. The charge is not a separate destructible object.
+The attack still applies the stronger venom status from v9.
+
+Offline checks passed. The exact timing, visuals and player contact still
+need confirmation in Suyu. No save edits are required.
+
+To roll back, close the game and restore the backed-up v9 em003_12.arc.

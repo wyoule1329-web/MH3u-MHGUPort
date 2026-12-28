@@ -1,0 +1,19 @@
+PASS 1350 ARM objective cases including slay, capture, repeat credit, end states, failure, Giggi, unrelated targets and other quests.
+PASS Quest-scoped name lookup for native ID 3, including the in-hunt quest menu.
+PASS 1,400 simulated action updates. Neutral, enraged and restored groups, unchanged control hunts, and no sac posts on spit.
+PASS The compiled code sends one ground clutch, one hatch and both bomb requests to the GU effects interface with the expected offsets.
+PASS Texture links resolve in both enemy archives.
+PASS Pigment on all three organ surfaces. Seven body draw ranges match across calm and rage. Three distinct intact and damaged group pairs.
+PASS 7 contact and 19 projectile venom entries. Nonvenom hits, hatching, hit volumes, voices, break definitions and loot preserved.
+PASS World effect links to egg, bomb and three spreading hatchling model units. Nominal lifetimes 88, 47 and 67 effect ticks.
+PASS 132 motion slots, 25032 frames and 39 loop joins for Gigginox
+PASS 67 motion slots, 10441 frames and 21 loop joins for Giggi
+4 1 median (x,y,z) [ 41.6  30.6 106.2] low -2.99
+4 2 median (x,y,z) [42.4 61.4 82.6] low -2.56
+Lowest per clip [(-62.4, 7, 20), (-62.3, 5, 7), (-49.6, 5, 5), (-28.0, 6, 5), (-27.9, 6, 30)] thinnest [(28.18, 4, 32), (28.18, 4, 33), (28.19, 4, 36)]
+4 1 median (x,y,z) [ 57.5  42.2 146.9] low 1.65
+4 2 median (x,y,z) [ 58.4  85.1 115.5] low 1.64
+Lowest per clip [(0.4, 4, 20), (0.4, 4, 35), (0.4, 4, 52), (0.4, 4, 57), (0.4, 5, 6)] thinnest [(38.89, 4, 32), (38.89, 4, 33), (38.9, 4, 36)]
+PASS All sampled Giggi vertices clear the local floor. Lowest v4 / v5 height -62.4 / 0.4 in model units after scaling.
+PASS Quest 11162 and area 5/6 groups still come from v4. No other quest, monster archive, map, UI atlas or recipe is in this overlay.
+PASS Verified three patch members by CRC and SHA-256.

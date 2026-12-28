@@ -1,0 +1,29 @@
+Gigginox G2 v7 / The Creeping Venom
+MHGU 1.4 on Suyu. Install over the working Gigginox v6 mod.
+
+1. Close the game. Open MHGU's mod data folder, then the enabled v6 folder
+   containing both romfs and exefs. Back up these two files outside the
+   mod directory.
+
+   exefs/subsdk1
+   romfs/nativeNX/arc/enemy/em003_12.arc
+
+2. Extract Gigginox-G2-v6-to-v7.zip there. Merge both folders and replace
+   both files. Keep the existing IPS and the remaining v6 files. Enable a
+   single merged mod. Avoid duplicate romfs or exefs folder levels.
+   The source ZIP is only for rebuilding.
+
+3. Start a fresh Hub G2 hunt in The Creeping Venom. Avoid a save state from
+   before the update. Look for the gray-green MH3U hide at first sight,
+   the darker charcoal-purple hide during rage, and normal skin after rage.
+   The switch happens when the rage state changes. Watch the back and wings,
+   since the glands and red underside stay recognizable in both states.
+
+This update restores the two MH3U body textures and applies the skin choice
+after the game updates visible parts. The v6 sac motions, broken textures,
+purple markings, fightable Giggi, equipment, rewards and quest data remain.
+Offline checks passed. The in-game timing and lighting still need a hunt test.
+
+Both files are full replacements. If you have customized either one,
+compare the v6 hashes in upgrade.json before overwriting. To roll back,
+close MHGU and restore both backed-up files. No save edits are required.

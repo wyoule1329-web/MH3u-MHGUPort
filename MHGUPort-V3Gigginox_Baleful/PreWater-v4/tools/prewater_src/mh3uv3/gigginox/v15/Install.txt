@@ -1,0 +1,29 @@
+Gigginox G2 v15 | The Creeping Venom | MHGU 1.4 on Suyu
+
+Requires your working v14 installation.
+
+1. Close the game. In the enabled v14 mod folder, back up both files
+   below outside Suyu's mod folder.
+
+   exefs/subsdk1
+   romfs/nativeNX/loc/arc/quest/q0011162.arc
+
+2. Extract Gigginox-G2-v14-to-v15.zip into that same folder. Merge
+   exefs and romfs and replace both files together. Keep the existing
+   IPS, both monster archives and all the other v14 files. Avoid
+   enabling another copy of this mod alongside it.
+
+3. Start a fresh G2 hunt of The Creeping Venom. Watch the first full
+   egg hatch in area 6. Up to three hatchlings should keep moving
+   through Gigginox's next attack. You should be able to hit them
+   and carve one Monster Essence from a successful body carve.
+   The two existing room 6 Giggi are separate. Poison bombs do not
+   release hatchlings.
+
+The new Giggi use three reserve slots per supported area. A later hatch
+can use fresh reserves as the game replaces dead Giggi. Living hatchlings
+keep their positions. The game still controls population limits, ordinary
+despawning and respawn timing. Offline tests passed. Live Suyu behavior
+still needs confirmation.
+
+To roll back, close MHGU and restore both backed-up files together.

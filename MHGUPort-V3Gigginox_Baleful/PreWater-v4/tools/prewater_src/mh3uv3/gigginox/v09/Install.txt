@@ -1,0 +1,26 @@
+Gigginox G2 v9 | The Creeping Venom
+For MHGU 1.4 on Suyu with the working Gigginox v8 mod
+
+1. Close MHGU. Open the active v8 mod folder containing exefs and romfs.
+2. Back up exefs/subsdk1 outside the mod directory. If you customized it,
+   compare your copy with the v8 hash in upgrade.json before replacing it.
+3. Extract Gigginox-G2-v8-to-v9.zip into that folder. Merge exefs and
+   overwrite only exefs/subsdk1. Keep the existing IPS and romfs files.
+   Use one enabled copy of the mod. The source ZIP is for rebuilding only.
+4. Relaunch the game and enter a fresh G2 hunt in The Creeping Venom.
+   No save edits are needed.
+
+What to check during a hunt
+
+Use the same ordinary melee swing at the same sharpness before, during
+and after rage. Avoid Mind's Eye or attacks that cannot bounce for this test.
+
+Normal hide     The head and neck take normal damage. The tail is tough.
+Dark hide       The head and neck harden. Aim at the softer tail.
+Normal again    All three zones return to their original values.
+
+The MH3U hitzones also change shot damage. MHGU handles deflection using
+the weapon, attack, skills and sharpness. There is no fixed blade color
+requirement. A standard roar by itself does not trigger the change.
+
+To roll back, close the game and restore your saved v8 exefs/subsdk1.

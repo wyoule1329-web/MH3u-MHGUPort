@@ -1,0 +1,29 @@
+GIGGINOX G2 v3    /    THE CREEPING VENOM
+MHGU 1.4 on Suyu    /    Test build
+
+Update an existing Gigginox v2 installation
+
+1. Close MHGU. Back up your current mod and save outside Suyu's mod directory.
+2. Extract Gigginox-G2-v2-to-v3.zip into the active v2 mod folder, where romfs and exefs are already present. Merge romfs and allow one file to be replaced.
+
+   romfs/nativeNX/arc/enemy/em003_12.arc
+
+3. Check for an accidental second romfs folder inside the first. Keep a single active copy of the mod. Leave exefs alone.
+4. Launch Hub G2 → The Creeping Venom. The quest, icon sheets, armor, weapons, loot and Monster List slot are unchanged from v2. No new save is needed.
+5. To roll back, close the game and restore em003_12.arc from your v2 backup.
+
+Both v2 installation paths are supported. If you edited this archive independently, compare your copy against upgrade.json before overwriting it. For a clean Jhen v6 installation without Gigginox, use only Gigginox-G2-v3-for-Jhen-v6.zip instead. Merge its romfs and exefs into the existing Jhen v6 mod. The source builder can also produce a cumulative ZIP for the original PreWater v4.
+
+What to check during a hunt
+
+• Watch for a pale gray body when calm, deep violet during rage and a return to gray after rage ends. The first skin uses a cooler tint to compensate for the green cast in the earlier build.
+• Follow a room change. Look for repeated wingbeats while traveling and a separate landing. Check indoor ceiling movement as well.
+• Watch for two different sacs. The clutch should show three Giggi spreading apart. The purple bomb should burst into poison. Check for any stray lightning during these actions and aimed spits.
+• Check close bites, tail swipes, body presses, landings, gas and projectile edges. Watch for hits after recovery or contact well outside the visible attack.
+• If you find a mismatch, a short clip showing the wind-up and impact, plus the area number, helps identify the action.
+
+Limitations
+
+This is a data and animation adaptation on the GU Khezu controller. The game still handles targeting, action choice, projectile travel and event dispatch. The hatch uses moving MH3U Giggi models as effects. They have no independent AI, health or attacks. Neither sac is a separately breakable entity. The bomb uses the monster's timed poison contact. Temporary tail clipping in laying poses and folded-wing clipping during sleep are possible.
+
+The included checks are offline. The preview renders converted motions and textures at 60 motion ticks per second with selected sound cues, approximate effect placement and illustrative smoke. It does not show Suyu gameplay, collision tests or live material switching. Back up and test in a solo hunt first.

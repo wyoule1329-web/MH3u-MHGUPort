@@ -1,0 +1,43 @@
+Tundra terrain update  |  v13 to v14
+
+Install
+
+1. Close Suyu. Back up your merged v13 mod outside the active mods folder.
+2. Open the mod folder containing romfs and exefs. Extract
+   Tundra-Terrain-v13-to-v14.zip there. Merge romfs and replace five files.
+3. Start a new Tundra hunt so Suyu loads the new stage.
+
+Only these files change under romfs/nativeNX/
+
+   loc/arc/stage/map_com/m38.arc
+   arc/stage/m38d/a00.arc
+   arc/stage/m38d/a02.arc
+   arc/stage/m38d/a03.arc
+   arc/stage/m38d/a08.arc
+
+Keep the source archive, guide and verification notes outside the mod.
+To undo, close Suyu and copy the five original files from your backup.
+The earlier v13 exits ZIP by itself restores only the shared map.
+
+Area 7
+
+The upper ledge is part of the original MH3U terrain. Approach the wall
+at the gold marker in Area-7.png. From Area 5, follow the outer right
+edge on the diagram. From Area 4, wind around the left of the ledge.
+The climb is at the narrow end of the upper floor. Face the wall, climb,
+then walk past the lip to reach the wider fighting area.
+
+The wall now uses the Tundra camp climb settings. The original floor,
+monster navigation, camera, projectile collision and v13 exits are intact.
+This patch gives hunters access. Monster AI routes were left unchanged.
+
+Ground surfaces
+
+The ice and snow use adjusted blending and surface spacing in Areas 2
+and 8. Camp and Area 3 had the same opacity mismatch at some joins.
+Area 8 bone markings now follow the bone outlines.
+
+Offline checks passed on the five files in the ZIP. In-game checks still
+needed include ascending and descending the wall, fighting on the shelf,
+and looking across the snow and ice from a low camera angle in Areas 2
+and 8. No emulator was run here.

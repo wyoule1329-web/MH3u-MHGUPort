@@ -1,0 +1,25 @@
+MHGU 1.4  |  Hunts v18  |  Update for the merged Tundra v17 mod
+
+1. Close Suyu. Back up your current mod outside the active mods directory.
+2. Open the existing mod folder containing exefs and romfs. Extract
+   Hunts-v17-to-v18.zip there. Merge folders and replace these three files.
+
+   exefs/subsdk1
+   romfs/nativeNX/loc/arc/quest/q0011299.arc
+   romfs/nativeNX/loc/quest/questData/questData_0011299.ext
+
+3. Keep the other v17 files, including the scenery update. Use only one
+   enabled copy of subsdk1. Restart Suyu and start a fresh quest.
+
+Quick checks
+  • Look for White Squall next to Lagiacrus in G3. Its quest ID, monster
+    tuning and rewards are the same as before.
+  • Visit Area 4 on a Tundra hunt that used to have Zamite. You should see
+    Giggi. Quest 11158 also has two placement entries in Area 8.
+  • Face Green Nargacuga from a safe distance. Watch the short overhead
+    flick and the longer windup. Each should release one forward fan of
+    three quills, or five during rage. Watch for stray quills during
+    a sweep or tail slam.
+
+To undo this update, close Suyu and restore all three files from the same
+v17 backup. Keep the source and verification files outside the mod.

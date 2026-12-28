@@ -1,0 +1,58 @@
+Baleful Gigginox v1 | Offline verification against Gigginox v20 | MHGU 1.4
+ARM tests use simulated engine calls and memory. No live hunt or save data used.
+Module extension ends at 0x172dbc
+20 armor archives
+arc/weapon/w06/038.arc
+arc/weapon/w07/052.arc
+arc/weapon/w11/062.arc
+arc/weapon/w12/031.arc
+18711197 bytes; 428 shell keys, all dependencies resolved
+PASS sd atlas only cell 36 changed, alpha preserved
+PASS hd atlas only cell 36 changed, alpha preserved
+Specter of Grief 6 155 38
+Law of the Guilty 7 187 52
+Double Deathbolts 11 172 62
+Bloodfreezer 12 149 31
+Data pool headroom 98740
+PASS all 1782 previous quest-group records preserve IDs, flags and save order. One append.
+PASS original 707 simulated regular Hub entries keep their relative order over two passes.
+PASS G2 70 to 71 entries. One placement requested by the actual patched V2 board routine.
+G2 order: [11162, 11163, 11213, 11232]
+PASS all prior quest slots preserved, one new quest.
+PASS G2 unlock with any of 43 standard G2 quests.
+PASS rank award handling and preceding quests.
+PASS 512 px atlas, results fallback binding for Gigginox and both Jhens with live, latched and temporary quest IDs. Control menus and day quests pass.
+PASS 1024 px atlas, results fallback binding for Gigginox and both Jhens with live, latched and temporary quest IDs. Control menus and day quests pass.
+PASS armor, weapon listings and all five new item history bits.
+PASS hunting and capture tallies persist separately from Khezu.
+PASS Monster List ID 168, name, visibility, Notes portrait.
+PASS solo and posted quest actor, reward override, target camera, results, Tundra owner and ordinary Khezu.
+PASS hunting and capture tallies persist separately from Khezu.
+PASS Monster List ID 169, name, visibility, Notes portrait.
+PASS solo and posted quest actor, reward override, target camera, results, Tundra owner and ordinary Khezu.
+PASS reload of distinct Gigginox and Baleful totals, 2 and 3.
+PASS All seven pairs of Gigginox body meshes, both base texture bindings and the separate fracture material.
+PASS 11162 calm, rage, recovery through both paths, materials and hitzones
+PASS 11162 manual requests, hold suppression, sweep controls and no duplicated hits
+PASS All seven pairs of Gigginox body meshes, both base texture bindings and the separate fracture material.
+PASS 11163 calm, rage, recovery through both paths, materials and hitzones
+PASS 11163 manual requests, hold suppression, sweep controls and no duplicated hits
+PASS 2880 ARM objective cases including slay, capture, repeat credit, end states, failure, Giggi, unrelated targets and other quests.
+PASS Quest-scoped name lookup for native ID 3, including the in-hunt quest menu.
+PASS 20 armor models in neutral, stride and crouch test poses, 19046 surface vertices and 6048 edge vertices. Max error 0.0091 model units.
+PASS hips use GU joint 0. No stray cloth dependencies. Four helms have face visibility on for all 32 hairstyles and retain hair masks.
+PASS 35 additions and 5 shared files. No existing quest, monster archive or equipment archive replaced.
+PASS 25 archives including weapons, both armor models and the monster. 142 textures and 147 local texture references resolved.
+PASS MH3U em052 normal and enraged color blocks match on all 11 levels outside the independent charged sac patch. Both skins are opaque.
+PASS 4 charged sac actions, ticks 144 or 160, 30-tick effects and electric hit windows. No animated hatchling tracks or unresolved new effect links.
+PASS G2 Tundra, area 6, quest links and 7 languages. Main and subquest rolls, 5 carve and shiny pairs, capture and 3 part reward pools total 100% each.
+PASS preserved every v20 row and localized string. Verified 10 Gigginox Z pieces, 6 upgrades per piece, 4 direct forge weapons, all 7 recipe materials obtainable, 2 scraps per craft.
+PASS item and Monster List upper bounds. Every unrelated IPS entry unchanged.
+PASS ZIP round trip for all 40 files. SHA-256 2d2bdde5cba9aab7072fd63f07159853d5c53a34fa0e7f2400ba157600a81727
+PASS Two builds produced identical uncompressed files for all 40 paths.
+PASS ZIP manifest, five v20 baseline hashes, merged pack estimate 1736256 bytes of 1835008
+PASS 36 expanded tables checked against prior mod packs for gaps and overlapping IDs.
+PASS Blademaster Gigginox Z matches Khezu X rarity and defense growth. 108 to 150 per piece.
+PASS Gunner Gigginox Z matches Khezu X rarity and defense growth. 64 to 91 per piece.
+PASS Smithy history bits align with the new forge rows for all five armor slots and four weapon classes.
+PASS Equipment calculator quantities and costs for all 16,384 selections against Recipes.csv using an offline JS test.
