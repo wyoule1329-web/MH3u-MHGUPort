@@ -1,0 +1,12 @@
+name = "deserted_island"
+title = "Deserted Island"
+kind = "map"
+game = "3u"
+version = "1.0.0"
+requires_core = "6.0.1"
+profile = "prewater"
+overlay = "r22"
+requires = []
+quest_map = 6
+native = true
+route_sources = ["tools/crimson_routes.py"]

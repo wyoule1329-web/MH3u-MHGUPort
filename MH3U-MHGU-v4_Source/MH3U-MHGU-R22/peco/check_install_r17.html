@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Qurupeco R17 • Installation check</title>
+<style>
+* {box-sizing:border-box}
+body {margin:0;background:#f7f4eb;color:#13373a;font:16px/1.55 system-ui,sans-serif}
+header {background:#143136;color:#fffaf0;border-bottom:4px solid #e9b856}
+main,header div {max-width:760px;margin:auto;padding:30px 22px}
+b {display:block;color:#ffcc6b;letter-spacing:.12em;font-size:13px}
+h1,h2,p {margin:0 0 .6em}
+h1 {font:700 clamp(27px,5vw,39px)/1.2 Georgia,serif;margin:9px 0 0}
+h2 {font-size:21px;margin-top:1em}
+strong {color:#1c544c}
+button {background:#16614f;color:white;border:none;border-radius:6px;padding:12px 22px;font:inherit;font-weight:650;cursor:pointer;margin:7px 0 10px}
+button:focus-visible {outline:3px solid #d89828;outline-offset:4px}
+button:disabled {opacity:.6;cursor:wait}
+small {display:block;color:#426061;font-size:14px}
+section {margin-top:24px;border-top:1px solid #b2bfb6}
+.row {display:flex;gap:18px;justify-content:space-between;padding:10px 0;border-top:1px solid #ccd1c9}
+.row span:last-child {white-space:nowrap;font-weight:bold}
+.warning {color:#902d1e}
+li {margin:.6em 0;overflow-wrap:anywhere}
+code {font-size:.92em}
+ul {padding-left:22px}
+</style></head>
+<body>
+<header><div><b>MHGU 1.4 &nbsp; / &nbsp; MH3uV3 &nbsp; / &nbsp; R17</b><h1>Qurupeco installation check</h1></div></header>
+<main>
+<p>Select the active mod folder containing <strong>romfs</strong> and <strong>exefs</strong>. This checks the 97 patch files for both hunts and Sandy Plains. It cannot see which mods are enabled or verify the entire V3 base.</p>
+<input id="folder" type="file" webkitdirectory multiple hidden>
+<button id="pick" type="button">Choose mod folder</button>
+<small>Runs offline. Your browser may say “Upload” when you choose a folder. This page reads patch files locally, sends nothing and makes no changes.</small>
+<noscript>Enable JavaScript in a local browser to check your files.</noscript>
+<section aria-live="polite"><h2 id="result">Waiting for a folder</h2><p id="advice"></p></section>
+<div id="groups"></div><ul id="issues"></ul>
+</main>
+<script>
+"use strict";
+const spec = /*MANIFEST*/null;
+const el = id => document.getElementById(id);
+const pick = el('pick'), input = el('folder');
+function describe(title, message, warning=false) {
+  el('result').textContent = title;
+  el('result').className = warning ? 'warning' : '';
+  el('advice').textContent = message;
+}
+function add(parent, tag, text, className='') {
+  const item = document.createElement(tag);
+  item.textContent = text;
+  item.className = className;
+  parent.append(item);
+  return item;
+}
+async function digest(file) {
+  const bytes = await crypto.subtle.digest('SHA-256', await file.arrayBuffer());
+  return Array.from(new Uint8Array(bytes), n=>n.toString(16).padStart(2,'0')).join('');
+}
+function issue(path, problem) {
+  const line = add(el('issues'),'li',problem+' · ', 'warning');
+  add(line,'code',path);
+}
+async function check(files) {
+  el('groups').replaceChildren();
+  el('issues').replaceChildren();
+  const local = new Map();
+  const keys = Object.keys(spec.expected);
+  let nested = false;
+  for (const file of files) {
+    const path = file.webkitRelativePath.split('/').slice(1).join('/');
+    if (/\/(romfs|exefs)\//.test(path) && path.endsWith('/em008_12.arc')) nested=true;
+    local.set(path, file);
+  }
+  if (!keys.some(k=>local.has(k))) {
+    describe("Choose the folder containing romfs and exefs", nested ?
+      "The patch is inside a subfolder. Select the mod folder one level above romfs." :
+      "No patch paths matched. Check the folder level and extract any ZIPs first.",true);
+    return;
+  }
+  let total=0, alt=0, checked=0;
+  for (const [name, paths] of Object.entries(spec.groups)) {
+    let ok=0;
+    for (const path of paths) {
+      const file=local.get(path);
+      el('result').textContent='Checking file '+(++checked)+' of '+keys.length;
+      if (!file) {issue(path, 'Missing'); continue;}
+      let hash;
+      try {hash=await digest(file);} catch {issue(path, 'Could not read');continue;}
+      if (hash===spec.mild[path]) alt++;
+      else if (hash!==spec.expected[path]) {
+        issue(path,hash===spec.earlier[path] ? 'Earlier version matching R16' : 'Different file');
+        continue;
+      }
+      ok++;
+    }
+    total+=ok;
+    const row=add(el('groups'),'div','','row');
+    add(row,'span',name);
+    add(row,'span',ok+' / '+paths.length,ok===paths.length ? '' : 'warning');
+  }
+  const notes=[];
+  if (total!==keys.length) notes.push("Back up your mod, merge both folders from the complete R17 patch and replace matching files. Review any custom edits listed below first.");
+  if (nested) notes.push("Another copy of regular Qurupeco is inside a subfolder. Check for nested mod folders.");
+  if (!local.has('romfs/nativeNX/arc/enemy/em001_01.arc')) notes.push("A V3 base file is missing. Check that you merged the patch into the project’s existing V3 mod.");
+  if (alt && alt!==3) notes.push("The three optional no-shimmer rooms are mixed. Reapply the full set you want.");
+  const ok = notes.length===0;
+  if (ok) notes.push("Start MHGU normally and accept a new G1 hunt for A Voice in the Sand. Check that only the updated copy is enabled.");
+  if (alt===3) notes.push("All three optional no-shimmer rooms match.");
+  describe(total+' / '+keys.length+' patch files match',notes.join(" "),!ok);
+}
+pick.onclick=()=>{input.value="";input.click();};
+input.onchange=async()=>{
+  if(!input.files.length) return;
+  pick.disabled=true;
+  describe("Checking files…","");
+  try {await check(input.files);}
+  catch {describe("Could not complete the check","Reopen the saved page in Chrome or Edge and choose the unpacked mod folder.",true);}
+  finally {pick.disabled=false;}
+};
+if (!window.crypto?.subtle || !('webkitdirectory' in input)) {
+  pick.disabled=true;
+  describe('Local file access unavailable','Save this page and open it locally in Chrome or Edge.',true);
+}
+</script></body></html>

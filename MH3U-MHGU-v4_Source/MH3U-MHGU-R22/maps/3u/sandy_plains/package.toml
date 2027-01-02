@@ -1,0 +1,15 @@
+# Version of the local PreWater import package.
+name = "sandy_plains"
+kind = "map"
+title = "Sandy Plains"
+game = "3u"
+version = "1.0.0"
+requires_core = "6.0.1"
+requires = []
+profile = "prewater"
+folder = 40
+
+[r22]
+quest_map = 5
+rooms = 12
+route_sources = ["tools/monster_routes.py", "tools/climb_and_exits.py", "tools/scenery.py"]

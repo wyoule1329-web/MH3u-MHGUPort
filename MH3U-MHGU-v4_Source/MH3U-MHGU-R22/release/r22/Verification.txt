@@ -1,0 +1,309 @@
+R22 offline verification
+Python 3.12 on Linux with MHGU 1.4 main and a clean MH3uV3 base
+Run python tools/release.py r22 test /path/to/exefs/main after the full build.
+These checks use offline simulations. Live hunts and multiplayer were not tested here.
+
+Qurupeco · em008_12 · icon 248 · G1 11165 A Voice in the Sand · Sandy Plains · Rathian
+Crimson Qurupeco · em008_13 · icon 249 · G1 11166 Thunder Without Rain · Deserted Island · Nargacuga
+R22 catalog verified · 12 Sandy Plains rooms · 24 High Rank quests · 24 armor series
+Verified 577 files · SHA-256 d206749b3555f9b9fb68edd6c90a5cc57f081c05b3b56b11f519c6f6b74cd0e4
+Running export_icons
+Qurupeco 8e0609d1290b1130ec0087f098713a6ff6c3afef0f84bcdfc39607ad40a45cd7
+Crimson_Qurupeco 1cb67d0c3285d6dc03736e93129ce5faeba0c104239d28948d4a16e653428c6d
+Running test_r16
+PASS four ZIPs, 12 map-only replacements, 85 unchanged R15 files, 97 cumulative files and exact V3 room rollback.
+PASS Area 1 bird pair, 31 original vertices, 42 double-sided triangles, isolated alpha cell and 2,401 flight samples.
+PASS 442 decoded room textures, 13 mist draws, unchanged terrain and source opacity on 301 Area 8 sand vertices.
+PASS 59 looping material tracks sampled at 121 times each, 7 existing loops unchanged, 13 downward Area 11 sand draws.
+PASS source heat settings only in 8, 9 and 10. The optional overlay changes only those three filter schedules.
+PASS 581 stage resources, only exit geometry changed. All 39 MH3U destinations and arrival XZ and facing retained. No overlapping triggers. All 12 rooms connected.
+PASS Area 7 ten climb sections and opposing pull-up strips, 60 floor and landing pairs, rebuilt collision grid and bounds
+PASS supplied MHGU main, build ID and three segment hashes
+PASS verified the V3 exit hook and loaded its two return paths for quest 11165.
+PASS 40 arrivals including camp land above the floor and outside all exits, with over 250 units of horizontal margin.
+PASS both ARM travel routines on 6240 floor samples across 195/195 approach lines at 39 exits, including 5 lines in each direction through all five Area 4 passages.
+PASS 156 vertical boundary samples, and over 100 units inside each passage with over 95 units to the nearer vertical limit.
+PASS 20 directed through-routes across Area 4 between 1, 3, 5, 6 and 8 using sampled ground paths. No unintended area changes.
+PASS Area 7 lower approach stays in 7. Upper passage selects 11. Same XZ at ground level stays in 7.
+Running test_r19
+PASS Three-file update over R18 equals the complete patch. Rollback restores R18. The other 94 files, including quests, icons, maps, 135% regular size and equipment, are unchanged.
+PASS supplied MHGU main, build ID and three segment hashes
+Shared keys and conflicting payloads, R18 and R19 (545, 12) (525, 0)
+PASS No conflicting resource keys remain between monster archives.
+PASS enemy\em008\em008_12\mod\em008_12 binds its own material and original MH3U body colors. All 509 shell references resolve, including the variant's own wing effect.
+PASS R18 geometry, joint mapping, motion banks, texture pixels, combat, roaming and drops retained.
+PASS enemy\em008\em008_13\mod\em008_13 binds its own material and original MH3U body colors. All 510 shell references resolve, including the variant's own wing effect.
+PASS R18 geometry, joint mapping, motion banks, texture pixels, combat, roaming and drops retained.
+PASS R18 control reproduced a green model on the second hunt with the first resources retained. A stale regular posting also selected the regular archive.
+PASS Starting with G1 11165, six visits without eviction. Native and both private actor IDs, 15 game file IDs, matched, posted-only, live-only and stale postings. Result carves take priority when present.
+PASS Starting with G1 11166, six visits without eviction. Native and both private actor IDs, 15 game file IDs, matched, posted-only, live-only and stale postings. Result carves take priority when present.
+PASS Wrong hash, wrong type, absent manager, missing Crimson file, unrelated monster and unrelated quest all defer to the previous handlers.
+PASS All 11 runtime selectors follow the live hunt on conflicting Qurupeco IDs. Missing live quest uses the posting. Both existing Gigginox archive routes work in either order.
+enemy\em008\em008_12\mod\em008_12 R19 uses the R18 joint data
+PASS MHGU 1.4 ear callback, 61 timer settings. Writes to IDs 132–134 land on three unused helpers. The throat and inflation controller are independent.
+PASS Unchanged world transforms for all 42 protected joints across 99,819 frame and ear combinations.
+PASS grounded death, largest throat displacement caused by host rotations at timers 0/30/60, model units R17 18.63 → R18 0.00.
+PASS aerial death, largest throat displacement caused by host rotations at timers 0/30/60, model units R17 18.35 → R18 0.00.
+PASS pitfall death, largest throat displacement caused by host rotations at timers 0/30/60, model units R17 21.73 → R18 0.00.
+PASS rest, largest throat displacement caused by host rotations at timers 0/30/60, model units R17 25.08 → R18 0.00.
+PASS head turn, largest throat displacement caused by host rotations at timers 0/30/60, model units R17 21.44 → R18 0.00.
+PASS inflation, largest throat displacement caused by host rotations at timers 0/30/60, model units R17 20.03 → R18 0.00.
+enemy\em008\em008_13\mod\em008_13 R19 uses the R18 joint data
+PASS MHGU 1.4 ear callback, 61 timer settings. Writes to IDs 132–134 land on three unused helpers. The throat and inflation controller are independent.
+PASS Unchanged world transforms for all 42 protected joints across 99,819 frame and ear combinations.
+PASS grounded death, largest throat displacement caused by host rotations at timers 0/30/60, model units R17 18.63 → R18 0.00.
+PASS aerial death, largest throat displacement caused by host rotations at timers 0/30/60, model units R17 18.35 → R18 0.00.
+PASS pitfall death, largest throat displacement caused by host rotations at timers 0/30/60, model units R17 21.73 → R18 0.00.
+PASS rest, largest throat displacement caused by host rotations at timers 0/30/60, model units R17 25.08 → R18 0.00.
+PASS head turn, largest throat displacement caused by host rotations at timers 0/30/60, model units R17 21.44 → R18 0.00.
+PASS inflation, largest throat displacement caused by host rotations at timers 0/30/60, model units R17 20.03 → R18 0.00.
+PASS G1 quest board order [11106, 11165, 11166] with all R10 quest positions retained
+PASS unlock, rank, actor routing, old hosts, name, icon, Notes, map alias
+PASS 512 px sheet, board and list, one cache load
+PASS 1024 px sheet, board and list, one cache load
+PASS unlock, rank, actor routing, old hosts, name, icon, Notes, map alias
+PASS 512 px alternating regular and Crimson portraits with separate caches
+PASS 512 px sheet, board and list, one cache load
+PASS 1024 px alternating regular and Crimson portraits with separate caches
+PASS 1024 px sheet, board and list, one cache load
+PASS both roster records, names, portrait IDs and Notes references are distinct.
+PASS Sandy Plains descriptor and location label
+PASS results lookup, broken part dispatch, original Kut-Ku and V3 routes
+PASS 17 smithy entries and 18 item history flags
+PASS separate Qurupeco hunt counter and simulated save boundary checks
+Crimson equipment and rewards
+PASS results lookup, broken part dispatch, original Kut-Ku and V3 routes
+PASS 34 smithy entries and 22 item history flags
+PASS distinct hunt counts for Crimson and regular Qurupeco on the same simulated character
+PASS separate Qurupeco hunt counter and simulated save boundary checks
+PASS synthetic character previews and load/restore, expanded box, invalid ID controls and untouched prior save image
+PASS synthetic character previews and load/restore, expanded box, invalid ID controls and untouched prior save image
+Quest 11166 Thunder
+PASS supplied MHGU main, build ID and three segment hashes
+PASS native GU spawn setup, target in 5, Nargacuga in 6, three empty slots
+PASS both songs through the packaged combat dispatcher, held frames, Qurupeco removed first, remaining buff expires, state clears
+PASS all sixteen rank combinations, native GU part checks and reward flags, separate beak and two flints, original Kut-Ku bypass
+PASS island summons, arrival and ally buffs in all five flying zones
+PASS all five rooms with both sky point types and both common patrols, Crimson routes agree with native island flyer
+PASS stock Nargacuga has six island rooms including the Area 6 spawn and all five call destinations
+PASS 800 native next-hop decisions over Deserted Island
+PASS 30 native area choices including fresh Area 5 departure toward 2
+PASS supplied MHGU main, build ID and three segment hashes
+PASS IPS entry matches the supplied GU dispatcher and V3 module trampoline
+PASS original MHGU action 7/26 and port use the same 48-byte shell request fields
+PASS seven V3 passthrough cases including ordinary Kut-Ku, Blue Kut-Ku and zero HP
+PASS native bites stay with the host in other quests and variants
+PASS tail motion, two turns and two separate damage requests at 1.0 ticks/update [(0, 46.0, 56), (1, 46.0, 56)]
+PASS tail motion, two turns and two separate damage requests at 2.5 ticks/update [(0, 47.5, 56), (1, 47.5, 56)]
+PASS GU turns to face both synthetic targets, double and triple lunges, and retreat. Held frames do not repeat hits.
+PASS native 7/0, 7/3 and scripted bites, rush snap, both flint states and 12 world-space wing discharges at two headings, element flag 65
+PASS 20 sequences at two speeds, 17786 callbacks including held frames, 56 GU contact requests and 18 projectile commands
+PASS interrupted tail sweep clears contact and returns control
+PASS interrupted native bites and both flint attacks clear on motion change
+PASS no spark from interrupted or missed claps, active damage still registers after a skipped visual
+PASS interrupting intake, sustained call or release gives control back without a new attack
+Quest 11165 Fire
+PASS supplied MHGU main, build ID and three segment hashes
+PASS native GU spawn setup, target in 6, Rathian in 3, three empty slots
+PASS both songs through the packaged combat dispatcher, held frames, Qurupeco removed first, remaining buff expires, state clears
+PASS interrupted calls, release once across skipped tick, controller and travel guards, native GU destination request 3 to 6, arrival clears request
+PASS separate attack and defense boosts, cooldown and pause, no stacking, same-room healing, expiry and exact rate restoration
+PASS Area 9 falls back to buff, room rechecked for delivery, HP cap, dead guest, destructor and unrelated quest
+PASS all sixteen rank combinations, native GU part checks and reward flags, separate beak and two flints, original Kut-Ku bypass
+PASS loaded all three V3 Sandy Plains movement resources for regular Rathian
+PASS 1568 native next-hop decisions over both habitats with paired stage markers
+PASS 280 native room and previous-area selections, including the fresh Area 6 choice
+PASS supplied MHGU main, build ID and three segment hashes
+PASS IPS entry matches the supplied GU dispatcher and V3 module trampoline
+PASS original MHGU action 7/26 and port use the same 48-byte shell request fields
+PASS seven V3 passthrough cases including ordinary Kut-Ku, Blue Kut-Ku and zero HP
+PASS native bites stay with the host in other quests and variants
+PASS tail motion, two turns and two separate damage requests at 1.0 ticks/update [(0, 46.0, 56), (1, 46.0, 56)]
+PASS tail motion, two turns and two separate damage requests at 2.5 ticks/update [(0, 47.5, 56), (1, 47.5, 56)]
+PASS GU turns to face both synthetic targets, double and triple lunges, and retreat. Held frames do not repeat hits.
+PASS native 7/0, 7/3 and scripted bites, rush snap, both flint states and 12 world-space wing discharges at two headings, element flag 5
+PASS 20 sequences at two speeds, 17786 callbacks including held frames, 56 GU contact requests and 18 projectile commands
+PASS interrupted tail sweep clears contact and returns control
+PASS interrupted native bites and both flint attacks clear on motion change
+PASS interrupting intake, sustained call or release gives control back without a new attack
+PASS thunder with active voltstones, physical fallback after breaking both, regular fire intact. R10 projectile and flight banks unchanged.
+PASS Deserted Island, Crimson-only board, actual and loose quest records in seven languages and MH3U icon at both sizes
+PASS target rewards, result and field carves, break drops, four item names, ten armor pieces and upgrades, seven weapon levels and forge ingredients
+PASS supplied MHGU main, build ID and three segment hashes
+PASS Same R14 throat geometry. Group 4 samples the neutral island and group 5 samples the red MH3U island.
+PASS ARM part callback over 223 clips and 33,273 frames against joint transforms. Red on 2,491 frames across 17 clips. Always exactly one sac visible.
+PASS Call, display, second inflation, fractional and skipped ticks, interruptions, death, invalid clocks and every break combination for native and extended actor IDs.
+PASS No red override on regular Qurupeco, Kut-Ku, Nargacuga or Rathian.
+Running test_armor_r22
+PASS Update and rollback reproduce all 577 files. Only 46 helmet archives and tundra.bin change. Quest and executable bytes match R21.
+PASS 48 helmets and 1,536 hairstyle visibility records. Helmet meshes, textures, materials and unrelated control bytes are unchanged.
+PASS All 30 hair resources per character model checked against the masks. Open crowns retain hair. No enabled hair group extends above a covered helmet’s bounding box in the rest pose.
+PASS All 240 armor files resolve their texture and material bindings.
+PASS Seven language slots, 840 names checked, 210 prefix removals, 840 descriptions preserved. Items, unlock materials and forge recipes match R21.
+PASS Qurupeco Helm S matches Kut-Ku Helm S through level 12   44, 48, 52, 62, 68, 74, 86, 94, 102, 106, 110, 120
+PASS Qurupeco Cap S matches Kut-Ku Cap S through level 12   22, 24, 26, 31, 34, 37, 43, 47, 51, 53, 55, 60
+PASS Qurupeco Helm U matches Kut-Ku Helm S through level 12   44, 48, 52, 62, 68, 74, 86, 94, 102, 106, 110, 120
+PASS Qurupeco Cap U matches Kut-Ku Cap S through level 12   22, 24, 26, 31, 34, 37, 43, 47, 51, 53, 55, 60
+PASS Baggi Helm S matches Jaggi Helm S through level 12   28, 32, 36, 46, 52, 58, 70, 78, 86, 90, 94, 104
+PASS Baggi Cap S matches Jaggi Cap S through level 12   14, 16, 18, 23, 26, 29, 35, 39, 43, 45, 47, 52
+PASS Wroggi Hat S matches Jaggi Helm S through level 12   28, 32, 36, 46, 52, 58, 70, 78, 86, 90, 94, 104
+PASS Wroggi Cap S matches Jaggi Cap S through level 12   14, 16, 18, 23, 26, 29, 35, 39, 43, 45, 47, 52
+PASS Ludroth Helm U matches Ludroth Helm S through level 12   46, 50, 54, 64, 70, 76, 88, 96, 104, 108, 112, 122
+PASS Ludroth Cap U matches Ludroth Cap S through level 12   23, 25, 27, 32, 35, 38, 44, 48, 52, 54, 56, 61
+PASS Barroth Helm U matches Barroth Helm through level 12   34, 38, 42, 52, 58, 64, 76, 84, 92, 96, 100, 110
+PASS Barroth Cap U matches Barroth Cap through level 12   17, 19, 21, 26, 29, 32, 38, 42, 46, 48, 50, 55
+PASS Gigginox Helm S matches Khezu Helm S through level 12   50, 54, 58, 68, 74, 80, 92, 100, 108, 112, 116, 126
+PASS Gigginox Cap S matches Khezu Cap S through level 12   25, 27, 29, 34, 37, 40, 46, 50, 54, 56, 58, 63
+PASS Gigginox Helm U matches Khezu Helm S through level 12   50, 54, 58, 68, 74, 80, 92, 100, 108, 112, 116, 126
+PASS Gigginox Cap U matches Khezu Cap S through level 12   25, 27, 29, 34, 37, 40, 46, 50, 54, 56, 58, 63
+PASS Barioth Helm U matches Barioth Helm through level 10   52, 60, 68, 76, 88, 92, 96, 106, 112, 124
+PASS Barioth Cap U matches Barioth Cap through level 10   26, 30, 34, 38, 44, 46, 48, 53, 56, 62
+PASS Uragaan Helm U matches Uragaan Helm S through level 12   64, 68, 72, 82, 88, 94, 106, 114, 122, 126, 130, 140
+PASS Uragaan Cap U matches Uragaan Cap S through level 12   32, 34, 36, 41, 44, 47, 53, 57, 61, 63, 65, 70
+PASS Lagiacrus Helm U matches Lagiacrus Helm S through level 10   58, 66, 74, 82, 94, 98, 102, 112, 118, 130
+PASS Lagiacrus Cap U matches Lagiacrus Cap S through level 10   29, 33, 37, 41, 47, 49, 51, 56, 59, 65
+PASS Yamato Kabuto matches Yamato Kabuto through level 10   73, 81, 89, 97, 109, 113, 117, 127, 133, 145
+PASS Mutsu Eboshi matches Mutsu Eboshi through level 10   37, 41, 45, 49, 55, 57, 59, 64, 67, 73
+PASS 120 pieces, 1380 defense values including upgrades, 126 paired upgrade recipes in two contiguous blocks. 16,684 bytes of shared pool remain.
+PASS 24 new armor series in synthetic save previews and writes. First invalid series rejected.
+PASS Village 7★  728 → 851 → 753
+PASS Village 7★  706 → 737 → 751 → 752
+PASS Village 7★  717 → 852
+PASS Village 7★  716 → 754
+PASS Village 8★  832 → 1087
+PASS Village 8★  805 → 853 → 854
+PASS Village 9★  904 → 1088
+PASS Village 9★  901 → 1086
+PASS Village 9★  648 → 649 → 855
+PASS Village rebuilt twice. All 1,809 quest group entries identical to R20. Each of 12 hunts inserted exactly once and all unrelated quests retain their order.
+PASS Village handles unavailable regular bird and Gigginox resources without losing either subspecies.
+PASS Hub 4★  10409 → 10450 → 10461 → 10462
+PASS Hub 4★  10421 → 10452 → 10561 → 10463
+PASS Hub 4★  10430 → 10464
+PASS Hub 5★  10515 → 10549 → 10563 → 10564 → 10550
+PASS Hub 5★  10520 → 10687
+PASS Hub 5★  10544 → 10562
+PASS Hub 6★  10670 → 10686
+PASS Hub 6★  10626 → 10786
+PASS Hub 7★  10676 → 10677 → 10688
+PASS Hub rebuilt twice. All 1,809 quest group entries identical to R20. Each of 12 hunts inserted exactly once and all unrelated quests retain their order.
+PASS Hub handles unavailable regular bird and Gigginox resources without losing either subspecies.
+PASS The award hook counted all 24 hunts under their new stars. All 1096 other regular quest IDs kept their prior results.
+PASS supplied MHGU main, build ID and three segment hashes
+PASS MHGU 1.4 ARM parsers consumed 24 series, 60 forge recipes and both upgrade blocks in full. Decoded defenses and recipe fields agree with the ZIP.
+PASS 24 archives, 216 matching loose files and all 360 quest link references. Every target material drops. Every tested reward, carve and break pool sums to 100.
+PASS 751 Qurupeco map, actor, progression flags, commands, carves and breaks
+PASS 10461 Qurupeco map, actor, progression flags, commands, carves and breaks
+PASS 752 Crimson Qurupeco map, actor, progression flags, commands, carves and breaks
+PASS 10462 Crimson Qurupeco map, actor, progression flags, commands, carves and breaks
+PASS 851 Great Baggi map, actor, progression flags, commands, carves and breaks
+PASS 10561 Great Baggi map, actor, progression flags, commands, carves and breaks
+PASS 753 Great Wroggi map, actor, progression flags, commands, carves and breaks
+PASS 10463 Great Wroggi map, actor, progression flags, commands, carves and breaks
+PASS 754 Purple Ludroth map, actor, progression flags, commands, carves and breaks
+PASS 10464 Purple Ludroth map, actor, progression flags, commands, carves and breaks
+PASS 852 Jade Barroth map, actor, progression flags, commands, carves and breaks
+PASS 10562 Jade Barroth map, actor, progression flags, commands, carves and breaks
+PASS 853 Gigginox map, actor, progression flags, commands, carves and breaks
+PASS 10563 Gigginox map, actor, progression flags, commands, carves and breaks
+PASS 854 Baleful Gigginox map, actor, progression flags, commands, carves and breaks
+PASS 10564 Baleful Gigginox map, actor, progression flags, commands, carves and breaks
+PASS 1086 Sand Barioth map, actor, progression flags, commands, carves and breaks
+PASS 10686 Sand Barioth map, actor, progression flags, commands, carves and breaks
+PASS 1087 Steel Uragaan map, actor, progression flags, commands, carves and breaks
+PASS 10687 Steel Uragaan map, actor, progression flags, commands, carves and breaks
+PASS 1088 Ivory Lagiacrus map, actor, progression flags, commands, carves and breaks
+PASS 10786 Ivory Lagiacrus map, actor, progression flags, commands, carves and breaks
+PASS 855 Jhen Mohran map, actor, progression flags, commands, carves and breaks
+PASS 10688 Jhen Mohran map, actor, progression flags, commands, carves and breaks
+PASS R18 control reproduced a green model on the second hunt with the first resources retained. A stale regular posting also selected the regular archive.
+PASS Starting with G1 11165, six visits without eviction. Native and both private actor IDs, 15 game file IDs, matched, posted-only, live-only and stale postings. Result carves take priority when present.
+PASS Starting with G1 11166, six visits without eviction. Native and both private actor IDs, 15 game file IDs, matched, posted-only, live-only and stale postings. Result carves take priority when present.
+PASS Wrong hash, wrong type, absent manager, missing Crimson file, unrelated monster and unrelated quest all defer to the previous handlers.
+PASS All 11 runtime selectors follow the live hunt on conflicting Qurupeco IDs. Missing live quest uses the posting. Both existing Gigginox archive routes work in either order.
+High Rank combat fixture 751 Qurupeco
+PASS native GU spawn setup, target in 6, Rathian in 3, three empty slots
+PASS both songs through the packaged combat dispatcher, held frames, Qurupeco removed first, remaining buff expires, state clears
+PASS interrupted calls, release once across skipped tick, controller and travel guards, native GU destination request 3 to 6, arrival clears request
+PASS separate attack and defense boosts, cooldown and pause, no stacking, same-room healing, expiry and exact rate restoration
+PASS Area 9 falls back to buff, room rechecked for delivery, HP cap, dead guest, destructor and unrelated quest
+PASS all sixteen rank combinations, native GU part checks and reward flags, separate beak and two flints, original Kut-Ku bypass
+PASS supplied MHGU main, build ID and three segment hashes
+PASS IPS entry matches the supplied GU dispatcher and V3 module trampoline
+PASS original MHGU action 7/26 and port use the same 48-byte shell request fields
+PASS seven V3 passthrough cases including ordinary Kut-Ku, Blue Kut-Ku and zero HP
+PASS native bites stay with the host in other quests and variants
+PASS tail motion, two turns and two separate damage requests at 1.0 ticks/update [(0, 46.0, 56), (1, 46.0, 56)]
+PASS tail motion, two turns and two separate damage requests at 2.5 ticks/update [(0, 47.5, 56), (1, 47.5, 56)]
+PASS GU turns to face both synthetic targets, double and triple lunges, and retreat. Held frames do not repeat hits.
+PASS native 7/0, 7/3 and scripted bites, rush snap, both flint states and 12 world-space wing discharges at two headings, element flag 5
+PASS 20 sequences at two speeds, 17786 callbacks including held frames, 56 GU contact requests and 18 projectile commands
+PASS interrupted tail sweep clears contact and returns control
+PASS interrupted native bites and both flint attacks clear on motion change
+PASS interrupting intake, sustained call or release gives control back without a new attack
+High Rank combat fixture 10461 Qurupeco
+PASS native GU spawn setup, target in 6, Rathian in 3, three empty slots
+PASS both songs through the packaged combat dispatcher, held frames, Qurupeco removed first, remaining buff expires, state clears
+PASS interrupted calls, release once across skipped tick, controller and travel guards, native GU destination request 3 to 6, arrival clears request
+PASS separate attack and defense boosts, cooldown and pause, no stacking, same-room healing, expiry and exact rate restoration
+PASS Area 9 falls back to buff, room rechecked for delivery, HP cap, dead guest, destructor and unrelated quest
+PASS all sixteen rank combinations, native GU part checks and reward flags, separate beak and two flints, original Kut-Ku bypass
+PASS supplied MHGU main, build ID and three segment hashes
+PASS IPS entry matches the supplied GU dispatcher and V3 module trampoline
+PASS original MHGU action 7/26 and port use the same 48-byte shell request fields
+PASS seven V3 passthrough cases including ordinary Kut-Ku, Blue Kut-Ku and zero HP
+PASS native bites stay with the host in other quests and variants
+PASS tail motion, two turns and two separate damage requests at 1.0 ticks/update [(0, 46.0, 56), (1, 46.0, 56)]
+PASS tail motion, two turns and two separate damage requests at 2.5 ticks/update [(0, 47.5, 56), (1, 47.5, 56)]
+PASS GU turns to face both synthetic targets, double and triple lunges, and retreat. Held frames do not repeat hits.
+PASS native 7/0, 7/3 and scripted bites, rush snap, both flint states and 12 world-space wing discharges at two headings, element flag 5
+PASS 20 sequences at two speeds, 17786 callbacks including held frames, 56 GU contact requests and 18 projectile commands
+PASS interrupted tail sweep clears contact and returns control
+PASS interrupted native bites and both flint attacks clear on motion change
+PASS interrupting intake, sustained call or release gives control back without a new attack
+High Rank combat fixture 752 Crimson Qurupeco
+PASS native GU spawn setup, target in 5, Nargacuga in 6, three empty slots
+PASS both songs through the packaged combat dispatcher, held frames, Qurupeco removed first, remaining buff expires, state clears
+PASS island summons, arrival and ally buffs in all five flying zones
+PASS all five rooms with both sky point types and both common patrols, Crimson routes agree with native island flyer
+PASS stock Nargacuga has six island rooms including the Area 6 spawn and all five call destinations
+PASS 800 native next-hop decisions over Deserted Island
+PASS 30 native area choices including fresh Area 5 departure toward 2
+PASS all sixteen rank combinations, native GU part checks and reward flags, separate beak and two flints, original Kut-Ku bypass
+PASS supplied MHGU main, build ID and three segment hashes
+PASS IPS entry matches the supplied GU dispatcher and V3 module trampoline
+PASS original MHGU action 7/26 and port use the same 48-byte shell request fields
+PASS seven V3 passthrough cases including ordinary Kut-Ku, Blue Kut-Ku and zero HP
+PASS native bites stay with the host in other quests and variants
+PASS tail motion, two turns and two separate damage requests at 1.0 ticks/update [(0, 46.0, 56), (1, 46.0, 56)]
+PASS tail motion, two turns and two separate damage requests at 2.5 ticks/update [(0, 47.5, 56), (1, 47.5, 56)]
+PASS GU turns to face both synthetic targets, double and triple lunges, and retreat. Held frames do not repeat hits.
+PASS native 7/0, 7/3 and scripted bites, rush snap, both flint states and 12 world-space wing discharges at two headings, element flag 65
+PASS 20 sequences at two speeds, 17786 callbacks including held frames, 56 GU contact requests and 18 projectile commands
+PASS interrupted tail sweep clears contact and returns control
+PASS interrupted native bites and both flint attacks clear on motion change
+PASS no spark from interrupted or missed claps, active damage still registers after a skipped visual
+PASS interrupting intake, sustained call or release gives control back without a new attack
+High Rank combat fixture 10462 Crimson Qurupeco
+PASS native GU spawn setup, target in 5, Nargacuga in 6, three empty slots
+PASS both songs through the packaged combat dispatcher, held frames, Qurupeco removed first, remaining buff expires, state clears
+PASS island summons, arrival and ally buffs in all five flying zones
+PASS all five rooms with both sky point types and both common patrols, Crimson routes agree with native island flyer
+PASS stock Nargacuga has six island rooms including the Area 6 spawn and all five call destinations
+PASS 800 native next-hop decisions over Deserted Island
+PASS 30 native area choices including fresh Area 5 departure toward 2
+PASS all sixteen rank combinations, native GU part checks and reward flags, separate beak and two flints, original Kut-Ku bypass
+PASS supplied MHGU main, build ID and three segment hashes
+PASS IPS entry matches the supplied GU dispatcher and V3 module trampoline
+PASS original MHGU action 7/26 and port use the same 48-byte shell request fields
+PASS seven V3 passthrough cases including ordinary Kut-Ku, Blue Kut-Ku and zero HP
+PASS native bites stay with the host in other quests and variants
+PASS tail motion, two turns and two separate damage requests at 1.0 ticks/update [(0, 46.0, 56), (1, 46.0, 56)]
+PASS tail motion, two turns and two separate damage requests at 2.5 ticks/update [(0, 47.5, 56), (1, 47.5, 56)]
+PASS GU turns to face both synthetic targets, double and triple lunges, and retreat. Held frames do not repeat hits.
+PASS native 7/0, 7/3 and scripted bites, rush snap, both flint states and 12 world-space wing discharges at two headings, element flag 65
+PASS 20 sequences at two speeds, 17786 callbacks including held frames, 56 GU contact requests and 18 projectile commands
+PASS interrupted tail sweep clears contact and returns control
+PASS interrupted native bites and both flint attacks clear on motion change
+PASS no spark from interrupted or missed claps, active damage still registers after a skipped visual
+PASS interrupting intake, sustained call or release gives control back without a new attack

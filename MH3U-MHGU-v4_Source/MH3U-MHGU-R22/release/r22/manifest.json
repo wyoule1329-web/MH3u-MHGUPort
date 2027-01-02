@@ -1,0 +1,5173 @@
+{
+  "revision": 22,
+  "r16": {
+    "changed": [
+      "romfs/nativeNX/arc/stage/m40d/a00.arc",
+      "romfs/nativeNX/arc/stage/m40d/a01.arc",
+      "romfs/nativeNX/arc/stage/m40d/a02.arc",
+      "romfs/nativeNX/arc/stage/m40d/a03.arc",
+      "romfs/nativeNX/arc/stage/m40d/a04.arc",
+      "romfs/nativeNX/arc/stage/m40d/a05.arc",
+      "romfs/nativeNX/arc/stage/m40d/a06.arc",
+      "romfs/nativeNX/arc/stage/m40d/a07.arc",
+      "romfs/nativeNX/arc/stage/m40d/a08.arc",
+      "romfs/nativeNX/arc/stage/m40d/a09.arc",
+      "romfs/nativeNX/arc/stage/m40d/a10.arc",
+      "romfs/nativeNX/arc/stage/m40d/a11.arc"
+    ],
+    "areas": [
+      {
+        "area": 0,
+        "path": "romfs/nativeNX/arc/stage/m40d/a00.arc",
+        "original": "a76ee1342ce1079e7c7212bd21f3e7cb1796dc61cbbc7a9e02254da896af33a9",
+        "tracks": [
+          {
+            "name": "XfBAW_0__m00_22",
+            "texture": "m02a00d-t-kumoalfa_BM",
+            "period": 12000,
+            "keys": 2,
+            "index": 53
+          },
+          {
+            "name": "XfBAW_0__m00_24",
+            "texture": "m02a00d-t-kumo_BM",
+            "period": 12000,
+            "keys": 2,
+            "index": 61
+          },
+          {
+            "name": "XfBAW_0__m00_4",
+            "texture": "m02a00d-t-eda_BM",
+            "period": 600,
+            "keys": 3,
+            "index": 69
+          },
+          {
+            "name": "XfBAW_0__m00_3",
+            "texture": "m02a00d-t-kusa2_BM",
+            "period": 600,
+            "keys": 3,
+            "index": 71
+          },
+          {
+            "name": "XfBAW_0__m00_2",
+            "texture": "m02a00d-t-eda2_BM",
+            "period": 600,
+            "keys": 3,
+            "index": 72
+          },
+          {
+            "name": "XfBAW_0__m00_33",
+            "texture": "m02a00d-t-kiri_GSM_HQ",
+            "period": 12000,
+            "keys": 3,
+            "index": 84
+          },
+          {
+            "name": "XfBAW_0__m00_34",
+            "texture": "m02a00d-t-kiri_GSM_HQ",
+            "period": 12000,
+            "keys": 3,
+            "index": 85
+          }
+        ],
+        "extra_meshes": 3,
+        "flight": {},
+        "haze": {}
+      },
+      {
+        "area": 1,
+        "path": "romfs/nativeNX/arc/stage/m40d/a01.arc",
+        "original": "4056fd400bfbaa1d44fbceea795be7f88f465df8298b45eae351bfb5c8d5651a",
+        "tracks": [
+          {
+            "name": "XfBAW_0__m00_42_U450",
+            "texture": "m02a01d-t-ha_BM",
+            "period": 512,
+            "keys": 3,
+            "index": 26
+          },
+          {
+            "name": "XfBAW_0__m00_41_U450",
+            "texture": "m02a01d-t-kageki_BM",
+            "period": 512,
+            "keys": 3,
+            "index": 27
+          },
+          {
+            "name": "XfBAW_0__m00_31_U240",
+            "texture": "m02a01d-t-ha_BM",
+            "period": 256,
+            "keys": 3,
+            "index": 37
+          },
+          {
+            "name": "XfBAW_0__m00_17_U240",
+            "texture": "m02a01d-t-kageki_BM",
+            "period": 256,
+            "keys": 3,
+            "index": 40
+          }
+        ],
+        "extra_meshes": 0,
+        "flight": {
+          "birds": 2,
+          "source": "stage\\m02d\\m02a01d\\m02a01d-a03",
+          "model": "stage\\m18d\\m18a01d\\m18a01d-sky00",
+          "frames": 2400,
+          "position_keys": [
+            0,
+            1066,
+            2400
+          ]
+        },
+        "haze": {}
+      },
+      {
+        "area": 2,
+        "path": "romfs/nativeNX/arc/stage/m40d/a02.arc",
+        "original": "67e8b623691c9b367634ca9fe1f449387e13884c5b82206f26374b4d1286cabf",
+        "tracks": [
+          {
+            "name": "XfBAW_0__m00_7",
+            "texture": "m02a02d-t-moya_BM",
+            "period": 12000,
+            "keys": 2,
+            "index": 22
+          },
+          {
+            "name": "XfBAW_0__m00_6",
+            "texture": "m02a02d-t-kumo_BM",
+            "period": 12000,
+            "keys": 2,
+            "index": 25
+          },
+          {
+            "name": "XfBAW_0__m00_33",
+            "texture": "m02a02d-t-kumo_BM",
+            "period": 12000,
+            "keys": 2,
+            "index": 33
+          }
+        ],
+        "extra_meshes": 0,
+        "flight": {},
+        "haze": {}
+      },
+      {
+        "area": 3,
+        "path": "romfs/nativeNX/arc/stage/m40d/a03.arc",
+        "original": "875d95f5452ca655286701bf0132753f083bc731994b303c4193f477f7081cb8",
+        "tracks": [
+          {
+            "name": "XfBAW_0__m00_9",
+            "texture": "m02a03d-sora_kumo1_BM",
+            "period": 3000,
+            "keys": 2,
+            "index": 32
+          },
+          {
+            "name": "XfBAW_0__m00_13",
+            "texture": "m02a03d-sunakemuri1_BM",
+            "period": 3000,
+            "keys": 2,
+            "index": 39
+          }
+        ],
+        "extra_meshes": 0,
+        "flight": {},
+        "haze": {}
+      },
+      {
+        "area": 4,
+        "path": "romfs/nativeNX/arc/stage/m40d/a04.arc",
+        "original": "44175a774c3c0f968b21d8f4ef0182443c58b3abe6a5e7e95b098a9f73dc52d4",
+        "tracks": [
+          {
+            "name": "XfBAW_0__m00_12",
+            "texture": "m02a04d-t-moya1_BM",
+            "period": 2048,
+            "keys": 2,
+            "index": 46
+          },
+          {
+            "name": "XfBAW_0__m00_19",
+            "texture": "m02a04d-t-kusa4_BM",
+            "period": 300,
+            "keys": 3,
+            "index": 48
+          },
+          {
+            "name": "XfBAW_0__m00_11",
+            "texture": "m02a04d-t-moya_BM",
+            "period": 512,
+            "keys": 5,
+            "index": 49
+          },
+          {
+            "name": "XfBAW_0__m00_31",
+            "texture": "m02a04d-t-moya_BM",
+            "period": 512,
+            "keys": 5,
+            "index": 54
+          },
+          {
+            "name": "XfBAW_0__m00_20",
+            "texture": "m02a04d-t-kusa5_BM",
+            "period": 300,
+            "keys": 3,
+            "index": 56
+          },
+          {
+            "name": "XfBAW_0__m00_24",
+            "texture": "m02a04d-t-kusa2_BM",
+            "period": 300,
+            "keys": 3,
+            "index": 60
+          },
+          {
+            "name": "XfBAW_0__m00_18",
+            "texture": "m02a04d-t-kusa3_BM",
+            "period": 300,
+            "keys": 3,
+            "index": 65
+          },
+          {
+            "name": "XfBAW_0__m00_22",
+            "texture": "m02a04d-t-kusa7_BM",
+            "period": 300,
+            "keys": 3,
+            "index": 68
+          },
+          {
+            "name": "XfBAW_0__m00_21",
+            "texture": "m02a04d-t-kusa6_BM",
+            "period": 300,
+            "keys": 3,
+            "index": 69
+          },
+          {
+            "name": "XfBAW_0__m00_10",
+            "texture": "m02a04d-t-kage1_BM",
+            "period": 128,
+            "keys": 3,
+            "index": 71
+          },
+          {
+            "name": "XfBAW_0__m00_20_SP102_000",
+            "texture": "m02a04d-t-kusa5_BM",
+            "period": 128,
+            "keys": 3,
+            "index": 76
+          }
+        ],
+        "extra_meshes": 0,
+        "flight": {},
+        "haze": {}
+      },
+      {
+        "area": 5,
+        "path": "romfs/nativeNX/arc/stage/m40d/a05.arc",
+        "original": "567bdeeba1081ccd87a3629a88033974b680bee5f8a5be75396598fa27982edf",
+        "tracks": [
+          {
+            "name": "XfBAW_0__m00_18",
+            "texture": "m02a05d-23_BM",
+            "period": 130,
+            "keys": 4,
+            "index": 35
+          },
+          {
+            "name": "XfBAW_0__m00_20",
+            "texture": "m02a05d-33_BM",
+            "period": 130,
+            "keys": 4,
+            "index": 40
+          }
+        ],
+        "extra_meshes": 0,
+        "flight": {},
+        "haze": {}
+      },
+      {
+        "area": 8,
+        "path": "romfs/nativeNX/arc/stage/m40d/a06.arc",
+        "original": "7199894f14f2c51c0e3000be14154cbee8aa2467f8a922e7d4540d2279768ce4",
+        "tracks": [
+          {
+            "name": "XfBAW_0__m00_16",
+            "texture": "m02a06d-t-moya_BM",
+            "period": 6000,
+            "keys": 3,
+            "index": 33
+          },
+          {
+            "name": "XfBAW_0__m00_12",
+            "texture": "m02a06d-t-kumo_BM",
+            "period": 6000,
+            "keys": 3,
+            "index": 34
+          },
+          {
+            "name": "XfBAW_0__m00_19",
+            "texture": "m02a06d-t-zimenmoya_BM",
+            "period": 6000,
+            "keys": 3,
+            "index": 49
+          }
+        ],
+        "extra_meshes": 0,
+        "flight": {},
+        "haze": {
+          "Draw": 1,
+          "Move": 1,
+          "mHazeMapScale": [
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "mHazeSpeed": [
+            0.009999999776482582,
+            0.009999999776482582,
+            0.0,
+            0.0
+          ],
+          "mHazeScale": [
+            0.0020000000949949026,
+            0.0020000000949949026,
+            0.0,
+            0.0
+          ],
+          "mHazeBias": 0.019999999552965164
+        }
+      },
+      {
+        "area": 9,
+        "path": "romfs/nativeNX/arc/stage/m40d/a07.arc",
+        "original": "648595b339d531d73a8e393c553361db5a9c76191d859b767134b1d54f6a96ca",
+        "tracks": [
+          {
+            "name": "XfBAW_0__m00_2",
+            "texture": "m02a07d-t-kumo_BM",
+            "period": 12000,
+            "keys": 2,
+            "index": 55
+          },
+          {
+            "name": "XfBAW_0__m00_3",
+            "texture": "m02a07d-t-taki00_BM",
+            "period": 4800,
+            "keys": 2,
+            "index": 68
+          },
+          {
+            "name": "XfBAW_0__m00_6",
+            "texture": "m02a07d-t-hikari_BM",
+            "period": 4800,
+            "keys": 2,
+            "index": 72
+          },
+          {
+            "name": "XfBAW_0__m01_16",
+            "texture": "m02a07d-t-jimen1_taki_BM",
+            "period": 4800,
+            "keys": 2,
+            "index": 73
+          },
+          {
+            "name": "XfBAW_0__m00_4",
+            "texture": "m02a07d-t-moya_GSM_HQ",
+            "period": 4800,
+            "keys": 2,
+            "index": 93
+          },
+          {
+            "name": "XfBAW_0__m00_5",
+            "texture": "m02a07d-t-moya_GSM_HQ",
+            "period": 4800,
+            "keys": 2,
+            "index": 94
+          },
+          {
+            "name": "XfBAW_0__m01_6",
+            "texture": "m02a07d-t-zimenmoya_GSM_HQ",
+            "period": 4800,
+            "keys": 2,
+            "index": 95
+          }
+        ],
+        "extra_meshes": 9,
+        "flight": {},
+        "haze": {
+          "Draw": 1,
+          "Move": 1,
+          "mHazeMapScale": [
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "mHazeSpeed": [
+            0.009999999776482582,
+            0.009999999776482582,
+            0.0,
+            0.0
+          ],
+          "mHazeScale": [
+            0.0020000000949949026,
+            0.0020000000949949026,
+            0.0,
+            0.0
+          ],
+          "mHazeBias": 0.019999999552965164
+        }
+      },
+      {
+        "area": 10,
+        "path": "romfs/nativeNX/arc/stage/m40d/a08.arc",
+        "original": "a51309774f1a22c0050753cf0af1477db376e6c5f42a5222b0b7efe46ddbfec6",
+        "tracks": [
+          {
+            "name": "XfBAW_0__m00_3",
+            "texture": "m02a08d-t-kumo_BM",
+            "period": 12000,
+            "keys": 2,
+            "index": 45
+          },
+          {
+            "name": "XfBAW_0__m00_9",
+            "texture": "m02a08d-t-moya_GSM_HQ",
+            "period": 4800,
+            "keys": 2,
+            "index": 77
+          }
+        ],
+        "extra_meshes": 1,
+        "flight": {},
+        "haze": {
+          "Draw": 1,
+          "Move": 1,
+          "mHazeMapScale": [
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "mHazeSpeed": [
+            0.009999999776482582,
+            0.009999999776482582,
+            0.0,
+            0.0
+          ],
+          "mHazeScale": [
+            0.0020000000949949026,
+            0.0020000000949949026,
+            0.0,
+            0.0
+          ],
+          "mHazeBias": 0.019999999552965164
+        }
+      },
+      {
+        "area": 7,
+        "path": "romfs/nativeNX/arc/stage/m40d/a09.arc",
+        "original": "5e4312e40ba62c9b271e4a1360dfcfc49c75898c2cf90ca4af0d7dfb39b725e5",
+        "tracks": [
+          {
+            "name": "XfBAW_0__m00_3",
+            "texture": "m02a09d-t-taki_BM",
+            "period": 3000,
+            "keys": 2,
+            "index": 85
+          },
+          {
+            "name": "XfBAW_0__m00_6",
+            "texture": "m02a09d-t-kiraA_BM",
+            "period": 3000,
+            "keys": 2,
+            "index": 110
+          }
+        ],
+        "extra_meshes": 0,
+        "flight": {},
+        "haze": {}
+      },
+      {
+        "area": 11,
+        "path": "romfs/nativeNX/arc/stage/m40d/a10.arc",
+        "original": "fc7bccdb3e44257057bb5050bb11036d3384f6651c5b720f44e3f286bbbcda6c",
+        "tracks": [
+          {
+            "name": "XfBAW_0__m00_22_U64",
+            "texture": "m02a10d-t-taki00_BM",
+            "period": 960,
+            "keys": 2,
+            "index": 39
+          },
+          {
+            "name": "XfBAW_0__m00_23_U75",
+            "texture": "m02a10d-t-taki00_BM",
+            "period": 300,
+            "keys": 2,
+            "index": 42
+          },
+          {
+            "name": "XfBAW_0__m00_24_U60",
+            "texture": "m02a10d-t-taki00_BM",
+            "period": 240,
+            "keys": 2,
+            "index": 45
+          },
+          {
+            "name": "XfBAW_0__m00_25_U128",
+            "texture": "m02a10d-t-taki00_BM",
+            "period": 7680,
+            "keys": 2,
+            "index": 46
+          },
+          {
+            "name": "XfBAW_0__m00_6_U128_SP039_000",
+            "texture": "m02a10d-t-sunaoti_BM",
+            "period": 1756,
+            "keys": 3,
+            "index": 47
+          },
+          {
+            "name": "XfBAW_0__m00_26_U256_SP037_000",
+            "texture": "m02a10d-t-sunaoti_BM",
+            "period": 1112,
+            "keys": 3,
+            "index": 50
+          },
+          {
+            "name": "XfBAW_0__m00_26_U256_SP035_000",
+            "texture": "m02a10d-t-sunaoti_BM",
+            "period": 2012,
+            "keys": 3,
+            "index": 51
+          },
+          {
+            "name": "XfBAW_0__m00_6_U128_SP033_000",
+            "texture": "m02a10d-t-sunaoti_BM",
+            "period": 2656,
+            "keys": 3,
+            "index": 54
+          }
+        ],
+        "extra_meshes": 0,
+        "flight": {},
+        "haze": {}
+      },
+      {
+        "area": 6,
+        "path": "romfs/nativeNX/arc/stage/m40d/a11.arc",
+        "original": "f913db25d84fe3afcb834258e075095e3e7992740c0db1f1dc7f995a9cd72726",
+        "tracks": [
+          {
+            "name": "XfBAW_0__m01_12",
+            "texture": "m02a11d-t-taki2_BM",
+            "period": 300,
+            "keys": 3,
+            "index": 42
+          },
+          {
+            "name": "XfBAW_0__m01_10",
+            "texture": "m02a11d-t-taki2_BM",
+            "period": 240,
+            "keys": 3,
+            "index": 43
+          },
+          {
+            "name": "XfBAW_0__m01_11",
+            "texture": "m02a11d-t-taki2_BM",
+            "period": 300,
+            "keys": 3,
+            "index": 45
+          },
+          {
+            "name": "XfBAW_0__m01_15_SP060_000",
+            "texture": "m02a11d-t-taki2_BM",
+            "period": 120,
+            "keys": 3,
+            "index": 49
+          },
+          {
+            "name": "XfBAW_0__m01_17",
+            "texture": "m02a11d-t-suimenA_BM",
+            "period": 600,
+            "keys": 3,
+            "index": 52
+          },
+          {
+            "name": "XfBAW_0__m01_",
+            "texture": "m02a11d-t-suna_BM",
+            "period": 1200,
+            "keys": 2,
+            "index": 55
+          },
+          {
+            "name": "XfBAW_0__m01_22",
+            "texture": "m02a11d-t-suimenA_BM",
+            "period": 600,
+            "keys": 3,
+            "index": 61
+          },
+          {
+            "name": "XfBAW_0__m01_14",
+            "texture": "m02a11d-t-taki_BM",
+            "period": 120,
+            "keys": 3,
+            "index": 68
+          }
+        ],
+        "extra_meshes": 0,
+        "flight": {},
+        "haze": {}
+      }
+    ],
+    "no_heat": "e638b1444e376a3489159d8315f63d5de241fa02736e17c5d6b00aea9f8a7036"
+  },
+  "quest": 11166,
+  "sha256": "d206749b3555f9b9fb68edd6c90a5cc57f081c05b3b56b11f519c6f6b74cd0e4",
+  "delta": "cdcb877375cfe67e8bc01caf19856720e3a532cdd44c7217881423938e21261b",
+  "previous": "837ca800890e28a6fef5ea34f7f362ec8589a20583e21be654e6b32b88f7aed4",
+  "quests": [
+    {
+      "id": 751,
+      "title": "Noisy Neighbor",
+      "monster": "Qurupeco",
+      "reference": 11305,
+      "base": 11165,
+      "materials": [
+        3326,
+        3327,
+        3328,
+        3329,
+        3330
+      ],
+      "command_changes": 46,
+      "star": 7,
+      "previous_star": 7,
+      "gate": 703,
+      "after": 737
+    },
+    {
+      "id": 10461,
+      "title": "Noisy Neighbor",
+      "monster": "Qurupeco",
+      "reference": 11305,
+      "base": 11165,
+      "materials": [
+        3326,
+        3327,
+        3328,
+        3329,
+        3330
+      ],
+      "command_changes": 46,
+      "star": 4,
+      "previous_star": 4,
+      "gate": 10409,
+      "after": 10450
+    },
+    {
+      "id": 752,
+      "title": "Bye-Bye, Bloom",
+      "monster": "Crimson Qurupeco",
+      "reference": 1605,
+      "base": 11166,
+      "materials": [
+        3331,
+        3332,
+        3328,
+        3329,
+        3333
+      ],
+      "command_changes": 46,
+      "star": 7,
+      "previous_star": 7,
+      "gate": 703,
+      "after": 751
+    },
+    {
+      "id": 10462,
+      "title": "Bye-Bye, Bloom",
+      "monster": "Crimson Qurupeco",
+      "reference": 11306,
+      "base": 11166,
+      "materials": [
+        3331,
+        3332,
+        3328,
+        3329,
+        3333
+      ],
+      "command_changes": 46,
+      "star": 4,
+      "previous_star": 4,
+      "gate": 10409,
+      "after": 10461
+    },
+    {
+      "id": 851,
+      "title": "Leader of the Icepack",
+      "monster": "Great Baggi",
+      "reference": 1706,
+      "base": 11156,
+      "materials": [
+        3334,
+        3225,
+        3227,
+        3335
+      ],
+      "command_changes": 278,
+      "star": 7,
+      "previous_star": 8,
+      "gate": 703,
+      "after": 728
+    },
+    {
+      "id": 10561,
+      "title": "Leader of the Icepack",
+      "monster": "Great Baggi",
+      "reference": 1706,
+      "base": 11156,
+      "materials": [
+        3334,
+        3225,
+        3227,
+        3335
+      ],
+      "command_changes": 278,
+      "star": 4,
+      "previous_star": 5,
+      "gate": 10409,
+      "after": 10452
+    },
+    {
+      "id": 753,
+      "title": "Toxic Troublemaker",
+      "monster": "Great Wroggi",
+      "reference": 1616,
+      "base": 11276,
+      "materials": [
+        3336,
+        3267,
+        3264,
+        3337
+      ],
+      "command_changes": 278,
+      "star": 7,
+      "previous_star": 7,
+      "gate": 703,
+      "after": 851
+    },
+    {
+      "id": 10463,
+      "title": "Toxic Troublemaker",
+      "monster": "Great Wroggi",
+      "reference": 1616,
+      "base": 11276,
+      "materials": [
+        3336,
+        3267,
+        3264,
+        3337
+      ],
+      "command_changes": 278,
+      "star": 4,
+      "previous_star": 4,
+      "gate": 10409,
+      "after": 10561
+    },
+    {
+      "id": 754,
+      "title": "Poison Control",
+      "monster": "Purple Ludroth",
+      "reference": 2601,
+      "base": 11277,
+      "materials": [
+        3273,
+        3274,
+        3275,
+        3338
+      ],
+      "command_changes": 46,
+      "star": 7,
+      "previous_star": 7,
+      "gate": 703,
+      "after": 716
+    },
+    {
+      "id": 10464,
+      "title": "Purple Reign",
+      "monster": "Purple Ludroth",
+      "reference": 11308,
+      "base": 11277,
+      "materials": [
+        3273,
+        3274,
+        3275,
+        3338
+      ],
+      "command_changes": 46,
+      "star": 4,
+      "previous_star": 4,
+      "gate": 10409,
+      "after": 10430
+    },
+    {
+      "id": 852,
+      "title": "Snowball Fight",
+      "monster": "Jade Barroth",
+      "reference": 1702,
+      "base": 11158,
+      "materials": [
+        3228,
+        3230,
+        3232,
+        3234,
+        3236
+      ],
+      "command_changes": 55,
+      "star": 7,
+      "previous_star": 8,
+      "gate": 703,
+      "after": 717
+    },
+    {
+      "id": 10562,
+      "title": "Snowball Fight",
+      "monster": "Jade Barroth",
+      "reference": 11403,
+      "base": 11158,
+      "materials": [
+        3228,
+        3230,
+        3232,
+        3234,
+        3236
+      ],
+      "command_changes": 55,
+      "star": 5,
+      "previous_star": 5,
+      "gate": 10508,
+      "after": 10544
+    },
+    {
+      "id": 853,
+      "title": "Research Assistance",
+      "monster": "Gigginox",
+      "reference": 1705,
+      "base": 11162,
+      "materials": [
+        3339,
+        3340,
+        3305,
+        3307,
+        3341
+      ],
+      "command_changes": 2,
+      "star": 8,
+      "previous_star": 8,
+      "gate": 802,
+      "after": 805
+    },
+    {
+      "id": 10563,
+      "title": "Toxic Tundra",
+      "monster": "Gigginox",
+      "reference": 11404,
+      "base": 11162,
+      "materials": [
+        3339,
+        3340,
+        3305,
+        3307,
+        3341
+      ],
+      "command_changes": 2,
+      "star": 5,
+      "previous_star": 5,
+      "gate": 10508,
+      "after": 10549
+    },
+    {
+      "id": 854,
+      "title": "Shocking Development",
+      "monster": "Baleful Gigginox",
+      "reference": 1704,
+      "base": 11163,
+      "materials": [
+        3311,
+        3313,
+        3305,
+        3307
+      ],
+      "command_changes": 2,
+      "star": 8,
+      "previous_star": 8,
+      "gate": 802,
+      "after": 853
+    },
+    {
+      "id": 10564,
+      "title": "Shocking Development",
+      "monster": "Baleful Gigginox",
+      "reference": 11405,
+      "base": 11163,
+      "materials": [
+        3311,
+        3313,
+        3305,
+        3307
+      ],
+      "command_changes": 2,
+      "star": 5,
+      "previous_star": 5,
+      "gate": 10508,
+      "after": 10563
+    },
+    {
+      "id": 1086,
+      "title": "Desert Storm",
+      "monster": "Sand Barioth",
+      "reference": 1902,
+      "base": 11252,
+      "materials": [
+        3342,
+        3343,
+        3344,
+        3345,
+        3346
+      ],
+      "command_changes": 2,
+      "star": 9,
+      "previous_star": 10,
+      "gate": 901,
+      "after": 901
+    },
+    {
+      "id": 10686,
+      "title": "Desert Storm",
+      "monster": "Sand Barioth",
+      "reference": 11503,
+      "base": 11252,
+      "materials": [
+        3342,
+        3343,
+        3344,
+        3345,
+        3346
+      ],
+      "command_changes": 2,
+      "star": 6,
+      "previous_star": 6,
+      "gate": 10601,
+      "after": 10670
+    },
+    {
+      "id": 1087,
+      "title": "Ace in the Hole",
+      "monster": "Steel Uragaan",
+      "reference": 1907,
+      "base": 11293,
+      "materials": [
+        3347,
+        3348,
+        3349,
+        3350
+      ],
+      "command_changes": 8,
+      "star": 8,
+      "previous_star": 10,
+      "gate": 802,
+      "after": 832
+    },
+    {
+      "id": 10687,
+      "title": "End of the Roads",
+      "monster": "Steel Uragaan",
+      "reference": 11506,
+      "base": 11293,
+      "materials": [
+        3347,
+        3348,
+        3349,
+        3350
+      ],
+      "command_changes": 8,
+      "star": 5,
+      "previous_star": 6,
+      "gate": 10508,
+      "after": 10520
+    },
+    {
+      "id": 1088,
+      "title": "Conqueror of Land and Sea",
+      "monster": "Ivory Lagiacrus",
+      "reference": 2902,
+      "base": 11299,
+      "materials": [
+        3256,
+        3254,
+        3255,
+        3257
+      ],
+      "command_changes": 22,
+      "star": 9,
+      "previous_star": 10,
+      "gate": 901,
+      "after": 904
+    },
+    {
+      "id": 10786,
+      "title": "Ruler of Two Realms",
+      "monster": "Ivory Lagiacrus",
+      "reference": 12501,
+      "base": 11299,
+      "materials": [
+        3256,
+        3254,
+        3255,
+        3257
+      ],
+      "command_changes": 22,
+      "star": 6,
+      "previous_star": 7,
+      "gate": 10601,
+      "after": 10626
+    },
+    {
+      "id": 855,
+      "title": "Rumble in the Great Desert",
+      "monster": "Jhen Mohran",
+      "reference": 1712,
+      "base": 11160,
+      "materials": [
+        3351,
+        3352,
+        3353,
+        3297,
+        3298
+      ],
+      "command_changes": 0,
+      "star": 9,
+      "previous_star": 8,
+      "gate": 901,
+      "after": 649
+    },
+    {
+      "id": 10688,
+      "title": "Desert Rumble!",
+      "monster": "Jhen Mohran",
+      "reference": 11510,
+      "base": 11160,
+      "materials": [
+        3351,
+        3352,
+        3353,
+        3297,
+        3298
+      ],
+      "command_changes": 0,
+      "star": 7,
+      "previous_star": 6,
+      "gate": 10701,
+      "after": 10677
+    }
+  ],
+  "gear": {
+    "free": 16684,
+    "armor": [
+      {
+        "id": 1424,
+        "class_name": "Blademaster",
+        "model": 497,
+        "source": 25,
+        "armor": [
+          "Qurupeco Helm S",
+          "Qurupeco Mail S",
+          "Qurupeco Vambraces S",
+          "Qurupeco Coil S",
+          "Qurupeco Greaves S"
+        ],
+        "defense": 44,
+        "slots": [
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "resists": [
+          3,
+          -1,
+          0,
+          -4,
+          0
+        ],
+        "rare": 5,
+        "counterpart": "Kut-Ku S",
+        "reference": 307,
+        "curve": 2,
+        "cap": 8,
+        "levels": [
+          44,
+          48,
+          52,
+          62,
+          68,
+          74,
+          86,
+          94,
+          102,
+          106,
+          110,
+          120
+        ]
+      },
+      {
+        "id": 1425,
+        "class_name": "Gunner",
+        "model": 498,
+        "source": 26,
+        "armor": [
+          "Qurupeco Cap S",
+          "Qurupeco Vest S",
+          "Qurupeco Guards S",
+          "Qurupeco Coat S",
+          "Qurupeco Leggings S"
+        ],
+        "defense": 22,
+        "slots": [
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "resists": [
+          4,
+          0,
+          1,
+          -3,
+          1
+        ],
+        "rare": 5,
+        "counterpart": "Kut-Ku S",
+        "reference": 308,
+        "curve": 8,
+        "cap": 8,
+        "levels": [
+          22,
+          24,
+          26,
+          31,
+          34,
+          37,
+          43,
+          47,
+          51,
+          53,
+          55,
+          60
+        ]
+      },
+      {
+        "id": 1426,
+        "class_name": "Blademaster",
+        "model": 499,
+        "source": 177,
+        "armor": [
+          "Qurupeco Helm U",
+          "Qurupeco Mail U",
+          "Qurupeco Vambraces U",
+          "Qurupeco Coil U",
+          "Qurupeco Greaves U"
+        ],
+        "defense": 44,
+        "slots": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "resists": [
+          -1,
+          0,
+          3,
+          -4,
+          0
+        ],
+        "rare": 6,
+        "counterpart": "Kut-Ku S",
+        "reference": 307,
+        "curve": 2,
+        "cap": 8,
+        "levels": [
+          44,
+          48,
+          52,
+          62,
+          68,
+          74,
+          86,
+          94,
+          102,
+          106,
+          110,
+          120
+        ]
+      },
+      {
+        "id": 1427,
+        "class_name": "Gunner",
+        "model": 500,
+        "source": 178,
+        "armor": [
+          "Qurupeco Cap U",
+          "Qurupeco Vest U",
+          "Qurupeco Guards U",
+          "Qurupeco Coat U",
+          "Qurupeco Leggings U"
+        ],
+        "defense": 22,
+        "slots": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "resists": [
+          0,
+          1,
+          4,
+          -3,
+          1
+        ],
+        "rare": 6,
+        "counterpart": "Kut-Ku S",
+        "reference": 308,
+        "curve": 8,
+        "cap": 8,
+        "levels": [
+          22,
+          24,
+          26,
+          31,
+          34,
+          37,
+          43,
+          47,
+          51,
+          53,
+          55,
+          60
+        ]
+      },
+      {
+        "id": 1428,
+        "class_name": "Blademaster",
+        "model": 513,
+        "source": 5,
+        "armor": [
+          "Baggi Helm S",
+          "Baggi Mail S",
+          "Baggi Vambraces S",
+          "Baggi Coil S",
+          "Baggi Greaves S"
+        ],
+        "defense": 28,
+        "slots": [
+          3,
+          0,
+          1,
+          2,
+          0
+        ],
+        "resists": [
+          -4,
+          0,
+          0,
+          2,
+          1
+        ],
+        "rare": 4,
+        "counterpart": "Jaggi S",
+        "reference": 264,
+        "curve": 2,
+        "cap": 8,
+        "levels": [
+          28,
+          32,
+          36,
+          46,
+          52,
+          58,
+          70,
+          78,
+          86,
+          90,
+          94,
+          104
+        ]
+      },
+      {
+        "id": 1429,
+        "class_name": "Gunner",
+        "model": 514,
+        "source": 6,
+        "armor": [
+          "Baggi Cap S",
+          "Baggi Vest S",
+          "Baggi Guards S",
+          "Baggi Coat S",
+          "Baggi Leggings S"
+        ],
+        "defense": 14,
+        "slots": [
+          3,
+          0,
+          1,
+          2,
+          0
+        ],
+        "resists": [
+          -3,
+          1,
+          1,
+          3,
+          2
+        ],
+        "rare": 4,
+        "counterpart": "Jaggi S",
+        "reference": 265,
+        "curve": 8,
+        "cap": 8,
+        "levels": [
+          14,
+          16,
+          18,
+          23,
+          26,
+          29,
+          35,
+          39,
+          43,
+          45,
+          47,
+          52
+        ]
+      },
+      {
+        "id": 1430,
+        "class_name": "Blademaster",
+        "model": 515,
+        "source": 171,
+        "armor": [
+          "Wroggi Hat S",
+          "Wroggi Mail S",
+          "Wroggi Vambraces S",
+          "Wroggi Faulds S",
+          "Wroggi Greaves S"
+        ],
+        "defense": 28,
+        "slots": [
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        "resists": [
+          2,
+          -2,
+          0,
+          -3,
+          2
+        ],
+        "rare": 4,
+        "counterpart": "Jaggi S",
+        "reference": 264,
+        "curve": 2,
+        "cap": 8,
+        "levels": [
+          28,
+          32,
+          36,
+          46,
+          52,
+          58,
+          70,
+          78,
+          86,
+          90,
+          94,
+          104
+        ]
+      },
+      {
+        "id": 1431,
+        "class_name": "Gunner",
+        "model": 516,
+        "source": 172,
+        "armor": [
+          "Wroggi Cap S",
+          "Wroggi Vest S",
+          "Wroggi Guards S",
+          "Wroggi Coat S",
+          "Wroggi Leggings S"
+        ],
+        "defense": 14,
+        "slots": [
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        "resists": [
+          3,
+          -1,
+          1,
+          -2,
+          3
+        ],
+        "rare": 4,
+        "counterpart": "Jaggi S",
+        "reference": 265,
+        "curve": 8,
+        "cap": 8,
+        "levels": [
+          14,
+          16,
+          18,
+          23,
+          26,
+          29,
+          35,
+          39,
+          43,
+          45,
+          47,
+          52
+        ]
+      },
+      {
+        "id": 1432,
+        "class_name": "Blademaster",
+        "model": 517,
+        "source": 189,
+        "armor": [
+          "Ludroth Helm U",
+          "Ludroth Mail U",
+          "Ludroth Vambraces U",
+          "Ludroth Faulds U",
+          "Ludroth Greaves U"
+        ],
+        "defense": 46,
+        "slots": [
+          1,
+          2,
+          0,
+          2,
+          1
+        ],
+        "resists": [
+          -4,
+          3,
+          -2,
+          0,
+          1
+        ],
+        "rare": 6,
+        "counterpart": "Ludroth S",
+        "reference": 327,
+        "curve": 2,
+        "cap": 8,
+        "levels": [
+          46,
+          50,
+          54,
+          64,
+          70,
+          76,
+          88,
+          96,
+          104,
+          108,
+          112,
+          122
+        ]
+      },
+      {
+        "id": 1433,
+        "class_name": "Gunner",
+        "model": 518,
+        "source": 190,
+        "armor": [
+          "Ludroth Cap U",
+          "Ludroth Vest U",
+          "Ludroth Guards U",
+          "Ludroth Coat U",
+          "Ludroth Leggings U"
+        ],
+        "defense": 23,
+        "slots": [
+          1,
+          2,
+          0,
+          2,
+          1
+        ],
+        "resists": [
+          -3,
+          4,
+          -1,
+          1,
+          2
+        ],
+        "rare": 6,
+        "counterpart": "Ludroth S",
+        "reference": 328,
+        "curve": 8,
+        "cap": 8,
+        "levels": [
+          23,
+          25,
+          27,
+          32,
+          35,
+          38,
+          44,
+          48,
+          52,
+          54,
+          56,
+          61
+        ]
+      },
+      {
+        "id": 1434,
+        "class_name": "Blademaster",
+        "model": 519,
+        "source": 185,
+        "armor": [
+          "Barroth Helm U",
+          "Barroth Mail U",
+          "Barroth Vambraces U",
+          "Barroth Faulds U",
+          "Barroth Greaves U"
+        ],
+        "defense": 34,
+        "slots": [
+          1,
+          2,
+          3,
+          0,
+          1
+        ],
+        "resists": [
+          -4,
+          1,
+          -2,
+          3,
+          0
+        ],
+        "rare": 6,
+        "counterpart": "Barroth",
+        "reference": 722,
+        "curve": 2,
+        "cap": 8,
+        "levels": [
+          34,
+          38,
+          42,
+          52,
+          58,
+          64,
+          76,
+          84,
+          92,
+          96,
+          100,
+          110
+        ]
+      },
+      {
+        "id": 1435,
+        "class_name": "Gunner",
+        "model": 520,
+        "source": 186,
+        "armor": [
+          "Barroth Cap U",
+          "Barroth Vest U",
+          "Barroth Guards U",
+          "Barroth Coat U",
+          "Barroth Leggings U"
+        ],
+        "defense": 17,
+        "slots": [
+          2,
+          0,
+          3,
+          1,
+          1
+        ],
+        "resists": [
+          -3,
+          2,
+          -1,
+          4,
+          1
+        ],
+        "rare": 6,
+        "counterpart": "Barroth",
+        "reference": 723,
+        "curve": 8,
+        "cap": 8,
+        "levels": [
+          17,
+          19,
+          21,
+          26,
+          29,
+          32,
+          38,
+          42,
+          46,
+          48,
+          50,
+          55
+        ]
+      },
+      {
+        "id": 1436,
+        "class_name": "Blademaster",
+        "model": 284,
+        "source": 33,
+        "armor": [
+          "Gigginox Helm S",
+          "Gigginox Mail S",
+          "Gigginox Vambraces S",
+          "Gigginox Faulds S",
+          "Gigginox Greaves S"
+        ],
+        "defense": 50,
+        "slots": [
+          1,
+          1,
+          0,
+          1,
+          2
+        ],
+        "resists": [
+          -5,
+          0,
+          2,
+          2,
+          -1
+        ],
+        "rare": 5,
+        "counterpart": "Khezu S",
+        "reference": 375,
+        "curve": 2,
+        "cap": 8,
+        "levels": [
+          50,
+          54,
+          58,
+          68,
+          74,
+          80,
+          92,
+          100,
+          108,
+          112,
+          116,
+          126
+        ]
+      },
+      {
+        "id": 1437,
+        "class_name": "Gunner",
+        "model": 285,
+        "source": 34,
+        "armor": [
+          "Gigginox Cap S",
+          "Gigginox Vest S",
+          "Gigginox Guards S",
+          "Gigginox Coat S",
+          "Gigginox Leggings S"
+        ],
+        "defense": 25,
+        "slots": [
+          1,
+          1,
+          0,
+          1,
+          2
+        ],
+        "resists": [
+          -4,
+          1,
+          3,
+          3,
+          0
+        ],
+        "rare": 5,
+        "counterpart": "Khezu S",
+        "reference": 376,
+        "curve": 8,
+        "cap": 8,
+        "levels": [
+          25,
+          27,
+          29,
+          34,
+          37,
+          40,
+          46,
+          50,
+          54,
+          56,
+          58,
+          63
+        ]
+      },
+      {
+        "id": 1438,
+        "class_name": "Blademaster",
+        "model": 288,
+        "source": 179,
+        "armor": [
+          "Gigginox Helm U",
+          "Gigginox Mail U",
+          "Gigginox Vambraces U",
+          "Gigginox Faulds U",
+          "Gigginox Greaves U"
+        ],
+        "defense": 50,
+        "slots": [
+          1,
+          2,
+          1,
+          1,
+          1
+        ],
+        "resists": [
+          0,
+          -5,
+          3,
+          1,
+          -1
+        ],
+        "rare": 6,
+        "counterpart": "Khezu S",
+        "reference": 375,
+        "curve": 2,
+        "cap": 8,
+        "levels": [
+          50,
+          54,
+          58,
+          68,
+          74,
+          80,
+          92,
+          100,
+          108,
+          112,
+          116,
+          126
+        ]
+      },
+      {
+        "id": 1439,
+        "class_name": "Gunner",
+        "model": 289,
+        "source": 180,
+        "armor": [
+          "Gigginox Cap U",
+          "Gigginox Vest U",
+          "Gigginox Guards U",
+          "Gigginox Coat U",
+          "Gigginox Leggings U"
+        ],
+        "defense": 25,
+        "slots": [
+          1,
+          2,
+          1,
+          1,
+          1
+        ],
+        "resists": [
+          1,
+          -4,
+          4,
+          2,
+          0
+        ],
+        "rare": 6,
+        "counterpart": "Khezu S",
+        "reference": 376,
+        "curve": 8,
+        "cap": 8,
+        "levels": [
+          25,
+          27,
+          29,
+          34,
+          37,
+          40,
+          46,
+          50,
+          54,
+          56,
+          58,
+          63
+        ]
+      },
+      {
+        "id": 1440,
+        "class_name": "Blademaster",
+        "model": 290,
+        "source": 181,
+        "armor": [
+          "Barioth Helm U",
+          "Barioth Mail U",
+          "Barioth Vambraces U",
+          "Barioth Faulds U",
+          "Barioth Greaves U"
+        ],
+        "defense": 52,
+        "slots": [
+          1,
+          0,
+          1,
+          2,
+          2
+        ],
+        "resists": [
+          3,
+          0,
+          -1,
+          -5,
+          0
+        ],
+        "rare": 6,
+        "counterpart": "Barioth",
+        "reference": 728,
+        "curve": 3,
+        "cap": 7,
+        "levels": [
+          52,
+          60,
+          68,
+          76,
+          88,
+          92,
+          96,
+          106,
+          112,
+          124
+        ]
+      },
+      {
+        "id": 1441,
+        "class_name": "Gunner",
+        "model": 291,
+        "source": 182,
+        "armor": [
+          "Barioth Cap U",
+          "Barioth Vest U",
+          "Barioth Guards U",
+          "Barioth Coat U",
+          "Barioth Leggings U"
+        ],
+        "defense": 26,
+        "slots": [
+          1,
+          0,
+          1,
+          2,
+          2
+        ],
+        "resists": [
+          4,
+          1,
+          0,
+          -4,
+          1
+        ],
+        "rare": 6,
+        "counterpart": "Barioth",
+        "reference": 729,
+        "curve": 9,
+        "cap": 7,
+        "levels": [
+          26,
+          30,
+          34,
+          38,
+          44,
+          46,
+          48,
+          53,
+          56,
+          62
+        ]
+      },
+      {
+        "id": 1442,
+        "class_name": "Blademaster",
+        "model": 294,
+        "source": 187,
+        "armor": [
+          "Uragaan Helm U",
+          "Uragaan Mail U",
+          "Uragaan Vambraces U",
+          "Uragaan Faulds U",
+          "Uragaan Greaves U"
+        ],
+        "defense": 64,
+        "slots": [
+          1,
+          1,
+          2,
+          0,
+          2
+        ],
+        "resists": [
+          3,
+          -5,
+          1,
+          -1,
+          -2
+        ],
+        "rare": 6,
+        "counterpart": "Uragaan S",
+        "reference": 410,
+        "curve": 2,
+        "cap": 8,
+        "levels": [
+          64,
+          68,
+          72,
+          82,
+          88,
+          94,
+          106,
+          114,
+          122,
+          126,
+          130,
+          140
+        ]
+      },
+      {
+        "id": 1443,
+        "class_name": "Gunner",
+        "model": 295,
+        "source": 188,
+        "armor": [
+          "Uragaan Cap U",
+          "Uragaan Vest U",
+          "Uragaan Guards U",
+          "Uragaan Coat U",
+          "Uragaan Leggings U"
+        ],
+        "defense": 32,
+        "slots": [
+          1,
+          1,
+          2,
+          0,
+          2
+        ],
+        "resists": [
+          4,
+          -4,
+          2,
+          0,
+          -1
+        ],
+        "rare": 6,
+        "counterpart": "Uragaan S",
+        "reference": 411,
+        "curve": 8,
+        "cap": 8,
+        "levels": [
+          32,
+          34,
+          36,
+          41,
+          44,
+          47,
+          53,
+          57,
+          61,
+          63,
+          65,
+          70
+        ]
+      },
+      {
+        "id": 1444,
+        "class_name": "Blademaster",
+        "model": 296,
+        "source": 195,
+        "armor": [
+          "Lagiacrus Helm U",
+          "Lagiacrus Mail U",
+          "Lagiacrus Braces U",
+          "Lagiacrus Faulds U",
+          "Lagiacrus Greaves U"
+        ],
+        "defense": 58,
+        "slots": [
+          1,
+          2,
+          1,
+          1,
+          2
+        ],
+        "resists": [
+          -4,
+          2,
+          3,
+          0,
+          -4
+        ],
+        "rare": 6,
+        "counterpart": "Lagiacrus S",
+        "reference": 452,
+        "curve": 3,
+        "cap": 7,
+        "levels": [
+          58,
+          66,
+          74,
+          82,
+          94,
+          98,
+          102,
+          112,
+          118,
+          130
+        ]
+      },
+      {
+        "id": 1445,
+        "class_name": "Gunner",
+        "model": 297,
+        "source": 196,
+        "armor": [
+          "Lagiacrus Cap U",
+          "Lagiacrus Vest U",
+          "Lagiacrus Guards U",
+          "Lagiacrus Coat U",
+          "Lagiacrus Leggings U"
+        ],
+        "defense": 29,
+        "slots": [
+          1,
+          2,
+          1,
+          1,
+          2
+        ],
+        "resists": [
+          -3,
+          3,
+          4,
+          1,
+          -3
+        ],
+        "rare": 6,
+        "counterpart": "Lagiacrus S",
+        "reference": 453,
+        "curve": 9,
+        "cap": 7,
+        "levels": [
+          29,
+          33,
+          37,
+          41,
+          47,
+          49,
+          51,
+          56,
+          59,
+          65
+        ]
+      },
+      {
+        "id": 1446,
+        "class_name": "Blademaster",
+        "model": 269,
+        "source": 55,
+        "armor": [
+          "Yamato Kabuto",
+          "Yamato Doate",
+          "Yamato Kote",
+          "Yamato Koshiate",
+          "Yamato Gusoku"
+        ],
+        "defense": 73,
+        "slots": [
+          2,
+          1,
+          2,
+          1,
+          0
+        ],
+        "resists": [
+          3,
+          1,
+          0,
+          -4,
+          -4
+        ],
+        "rare": 7,
+        "counterpart": "Dah'ren Mohran (V3)",
+        "reference": 1357,
+        "curve": 3,
+        "cap": 7,
+        "levels": [
+          73,
+          81,
+          89,
+          97,
+          109,
+          113,
+          117,
+          127,
+          133,
+          145
+        ]
+      },
+      {
+        "id": 1447,
+        "class_name": "Gunner",
+        "model": 270,
+        "source": 56,
+        "armor": [
+          "Mutsu Eboshi",
+          "Mutsu Doate",
+          "Mutsu Kote",
+          "Mutsu Koshiate",
+          "Mutsu Gusoku"
+        ],
+        "defense": 37,
+        "slots": [
+          2,
+          1,
+          2,
+          1,
+          0
+        ],
+        "resists": [
+          4,
+          2,
+          1,
+          -3,
+          -3
+        ],
+        "rare": 7,
+        "counterpart": "Dah'ren Mohran (V3)",
+        "reference": 1358,
+        "curve": 9,
+        "cap": 7,
+        "levels": [
+          37,
+          41,
+          45,
+          49,
+          55,
+          57,
+          59,
+          64,
+          67,
+          73
+        ]
+      }
+    ],
+    "items": {
+      "3326": "Qurupeco Scale+",
+      "3327": "Qurupeco Wing",
+      "3328": "Vivid Feather",
+      "3329": "Wonderful Beak",
+      "3330": "Flintstone",
+      "3331": "C.Peco Scale+",
+      "3332": "C.Peco Wing",
+      "3333": "Voltstone",
+      "3334": "G.Baggi Hide+",
+      "3225": "G.Baggi Claw+",
+      "3227": "Baggi Scale+",
+      "3335": "King's Crest",
+      "3336": "G.Wroggi Hide+",
+      "3267": "G.Wroggi Brace+",
+      "3264": "Wroggi Scale+",
+      "3337": "King's Beak",
+      "3273": "P.Ludroth Scale+",
+      "3274": "P.Ludroth Claw+",
+      "3275": "Plum Spongy Hide",
+      "3338": "Quality Sponge",
+      "3228": "J.Barr Carapace",
+      "3230": "J.Barroth Ridge+",
+      "3232": "J.Barroth Claw+",
+      "3234": "J.Barroth Scalp",
+      "3236": "J.Barroth Tail",
+      "3339": "Gigginox Hide+",
+      "3340": "Gigginox Claw+",
+      "3305": "Uncanny Hide+",
+      "3307": "Fearsome Maw",
+      "3341": "Grim Venom Gland",
+      "3311": "B.Giggi Hide+",
+      "3313": "B.Giggi Claw+",
+      "3342": "S.Bari Carapace",
+      "3343": "S.Barioth Pelt+",
+      "3344": "S.Barioth Claw+",
+      "3345": "S.Barioth Tail",
+      "3346": "Indigo Tusks+",
+      "3347": "S.Uragaan Scale+",
+      "3348": "S.Urag Carapace",
+      "3349": "S.Uragaan Maw",
+      "3350": "S.Uragaan Scute",
+      "3256": "I.Lagi Scale+",
+      "3254": "I.Lagi Shocker+",
+      "3255": "I.Lagi Hide+",
+      "3257": "I.Lagi Horn+",
+      "3351": "Mohran Scale+",
+      "3352": "Mohran Carapace",
+      "3353": "Mohran Brace+",
+      "3297": "Sturdy Fang+",
+      "3298": "Earth Dragongem"
+    },
+    "added": [
+      483,
+      487,
+      489,
+      491,
+      493,
+      495,
+      497,
+      499,
+      462,
+      467,
+      476,
+      480,
+      505,
+      616,
+      621,
+      627,
+      689,
+      691,
+      693,
+      695,
+      697,
+      736,
+      738,
+      740,
+      742,
+      795,
+      797,
+      799
+    ],
+    "upgrade_pairs": 126
+  },
+  "files": {
+    "exefs/FB08F1D20FD1204FE7070672777F869B.ips": {
+      "sha256": "d1e161a4624ac66c6790d2d2eeda99c3ac8a842e858b1ba6137dbf4c3c611f88",
+      "replace": true,
+      "size": 11833
+    },
+    "exefs/subsdk1": {
+      "sha256": "121e29202dd921c7bc0e3c861654e36a8dd99fab013ea23abe084cc333e814ab",
+      "replace": true,
+      "size": 2334664
+    },
+    "romfs/nativeNX/arc/enemy/em008_12.arc": {
+      "sha256": "5181dedc4ba6693f2d40dd75f540fd96b3a091314b7b04a6925169da142970ea",
+      "replace": false,
+      "size": 17361477
+    },
+    "romfs/nativeNX/arc/enemy/em008_13.arc": {
+      "sha256": "bad69c427ffe978c39ce207161609827cad12c0354c2ca3c9df1313fbeae4375",
+      "replace": false,
+      "size": 17583727
+    },
+    "romfs/nativeNX/arc/player/com/f/269/arm.arc": {
+      "sha256": "78098709cf0f48b73e066c4137a25f6968cd3b00bba91fe020da5606fcc284d4",
+      "replace": false,
+      "size": 74669
+    },
+    "romfs/nativeNX/arc/player/com/f/269/body.arc": {
+      "sha256": "3a5ad3d938c5444f9a266d82aabf817874bfd65dc54c0c2ad7fe3c163963b982",
+      "replace": false,
+      "size": 89513
+    },
+    "romfs/nativeNX/arc/player/com/f/269/helm.arc": {
+      "sha256": "e1bc9389b01db35a981cbe2746b1ae40b563ca96d6eea8c5892cc54d8c3e5b4e",
+      "replace": false,
+      "size": 64088
+    },
+    "romfs/nativeNX/arc/player/com/f/269/leg.arc": {
+      "sha256": "9e4c988c72aea9e7026287c459ae61041f9c87a66a8cc6628b5991f40ffd45a0",
+      "replace": false,
+      "size": 82861
+    },
+    "romfs/nativeNX/arc/player/com/f/269/wst.arc": {
+      "sha256": "5228e8c9b59e18f4591cdf652c6051358e24b805ac037b123c6a9a650acba3cb",
+      "replace": false,
+      "size": 77884
+    },
+    "romfs/nativeNX/arc/player/com/f/270/arm.arc": {
+      "sha256": "9ce8c4a3e01f759da112049a62b9394c713a762e51c5157b46fe19c779f4cf01",
+      "replace": false,
+      "size": 76942
+    },
+    "romfs/nativeNX/arc/player/com/f/270/body.arc": {
+      "sha256": "abea3e605cf232ad23edbcc994457423f4592566bbdb7be21b1b6f069d1d7e59",
+      "replace": false,
+      "size": 92412
+    },
+    "romfs/nativeNX/arc/player/com/f/270/helm.arc": {
+      "sha256": "01b820ae8d8a76178946c4f3b469eb4a084ccf0c0e044f1b1bd89479e13b9ea8",
+      "replace": false,
+      "size": 68452
+    },
+    "romfs/nativeNX/arc/player/com/f/270/leg.arc": {
+      "sha256": "9c3c3626d2859f18fe1f23fe69b8dd0d4ea208423cfd3316b209ed63e2fee6d2",
+      "replace": false,
+      "size": 81396
+    },
+    "romfs/nativeNX/arc/player/com/f/270/wst.arc": {
+      "sha256": "9c7b7645777a467d4d44927617ac79305178578c9e6e0679c973e7e0d98b80b0",
+      "replace": false,
+      "size": 76826
+    },
+    "romfs/nativeNX/arc/player/com/f/284/arm.arc": {
+      "sha256": "2774b3013b2114ad4720394e9b94127a7aa41601a54471a920286701783de8f3",
+      "replace": false,
+      "size": 75528
+    },
+    "romfs/nativeNX/arc/player/com/f/284/body.arc": {
+      "sha256": "342a6ffc2602ed7124679af65944070ba4d8c7216dd2e7ec06244507227d96fe",
+      "replace": false,
+      "size": 98992
+    },
+    "romfs/nativeNX/arc/player/com/f/284/helm.arc": {
+      "sha256": "2dddeb30a6040d384d1f8d0bc30617419d60d21c009ab7be29cf3d04cd4da9f2",
+      "replace": false,
+      "size": 70802
+    },
+    "romfs/nativeNX/arc/player/com/f/284/leg.arc": {
+      "sha256": "5314045aa2bb37945fa356189d98a7d3df165cd76589e1a9215cc20c9c323233",
+      "replace": false,
+      "size": 84251
+    },
+    "romfs/nativeNX/arc/player/com/f/284/wst.arc": {
+      "sha256": "38bcfa299afad6dee8c343e770a717ea0f4f359346533be77086f624b31f680b",
+      "replace": false,
+      "size": 73185
+    },
+    "romfs/nativeNX/arc/player/com/f/285/arm.arc": {
+      "sha256": "8f82ca3b772d6131961ef99d6e36afca34a4c206dd816d6bd5cc3568ee3da3ea",
+      "replace": false,
+      "size": 72848
+    },
+    "romfs/nativeNX/arc/player/com/f/285/body.arc": {
+      "sha256": "70f6c6158a30b160cf51087996760bacc83f5d921fbb87c28d42c2a1f8876e42",
+      "replace": false,
+      "size": 87987
+    },
+    "romfs/nativeNX/arc/player/com/f/285/helm.arc": {
+      "sha256": "b0b4fda1896310dff438d6fd814b66de977dfd9bbebdcd958d4954fc4a3e9a73",
+      "replace": false,
+      "size": 68254
+    },
+    "romfs/nativeNX/arc/player/com/f/285/leg.arc": {
+      "sha256": "12cb0d3503aca00839b24598c29fa83ef63e00a9c6f6853727a2a169f75eb2c4",
+      "replace": false,
+      "size": 82209
+    },
+    "romfs/nativeNX/arc/player/com/f/285/wst.arc": {
+      "sha256": "79f064407958b8d3b90a07865f025889aef72930e0e3c3c75d74fbc7cb27731b",
+      "replace": false,
+      "size": 63752
+    },
+    "romfs/nativeNX/arc/player/com/f/288/arm.arc": {
+      "sha256": "0116a8e60a58c4f487f0983ee2863ca0c26fe16a77f7668b058f4288a8e22260",
+      "replace": false,
+      "size": 75616
+    },
+    "romfs/nativeNX/arc/player/com/f/288/body.arc": {
+      "sha256": "1a1976e0a0ce740626d6a02f1886b56b58a25543eb9d58c1814056374424d6eb",
+      "replace": false,
+      "size": 99155
+    },
+    "romfs/nativeNX/arc/player/com/f/288/helm.arc": {
+      "sha256": "985a9d5431991d556cab6e19e43e6c400df7f6b94b909e53d546c32953aaf9b0",
+      "replace": false,
+      "size": 70132
+    },
+    "romfs/nativeNX/arc/player/com/f/288/leg.arc": {
+      "sha256": "c42b9529fb3bd397fe3ef8349a8b3fd31a8d44dfab7ebcfd25876280bb32a7fb",
+      "replace": false,
+      "size": 83749
+    },
+    "romfs/nativeNX/arc/player/com/f/288/wst.arc": {
+      "sha256": "246c5473943ea7803bc3933c85ca8c36cac7afe9dabeea85df08b69bcad48c55",
+      "replace": false,
+      "size": 70912
+    },
+    "romfs/nativeNX/arc/player/com/f/289/arm.arc": {
+      "sha256": "be9738f6333dd7a2ad949a1c41c5b821e38e3cfe43cc7e910ef41e2d8d244797",
+      "replace": false,
+      "size": 72757
+    },
+    "romfs/nativeNX/arc/player/com/f/289/body.arc": {
+      "sha256": "a1342ce59efa593fcf3e20250e612c1126202055403e675d0f39e756228f5e54",
+      "replace": false,
+      "size": 88194
+    },
+    "romfs/nativeNX/arc/player/com/f/289/helm.arc": {
+      "sha256": "7f71581646b53c09cc47896c9f65a72e7e3c2319c59f746b538a2f86609e21a1",
+      "replace": false,
+      "size": 68040
+    },
+    "romfs/nativeNX/arc/player/com/f/289/leg.arc": {
+      "sha256": "a966a5cad24ae2c70d0d8e62bedfec35531f30ae37cdd0f7fc9734bfbfd43054",
+      "replace": false,
+      "size": 81925
+    },
+    "romfs/nativeNX/arc/player/com/f/289/wst.arc": {
+      "sha256": "7c073c47abfc0d9673e3a704912c29101c47b489a1dd028588710ae4a2f1b4bf",
+      "replace": false,
+      "size": 61624
+    },
+    "romfs/nativeNX/arc/player/com/f/290/arm.arc": {
+      "sha256": "b1cd326710a9452b7fabe4f18c922e850562134b963b40702ca8f10f2cc918a1",
+      "replace": false,
+      "size": 62919
+    },
+    "romfs/nativeNX/arc/player/com/f/290/body.arc": {
+      "sha256": "dcbb89bc670a72e9d58205b38f0710f3cf3424dd7b27be6bfd14c3745ab05286",
+      "replace": false,
+      "size": 77021
+    },
+    "romfs/nativeNX/arc/player/com/f/290/helm.arc": {
+      "sha256": "e5621c18256e9ff840ebafade64eccb18f8d697731f463905adfd64418a33c9f",
+      "replace": false,
+      "size": 60758
+    },
+    "romfs/nativeNX/arc/player/com/f/290/leg.arc": {
+      "sha256": "43e67c8b469d776dc505f8c0fd5562cb870e4f3e74198ca0c1e45264fca2a623",
+      "replace": false,
+      "size": 78133
+    },
+    "romfs/nativeNX/arc/player/com/f/290/wst.arc": {
+      "sha256": "cbae79816943949b9e9e46a943d06ec0a6016843b04497ac2613b152a24fbe5d",
+      "replace": false,
+      "size": 71306
+    },
+    "romfs/nativeNX/arc/player/com/f/291/arm.arc": {
+      "sha256": "d4c9fff2822e1ef7ef7cfaf031bdcf57be91e752744495fcace816b982e401f4",
+      "replace": false,
+      "size": 65658
+    },
+    "romfs/nativeNX/arc/player/com/f/291/body.arc": {
+      "sha256": "9f38b9aefd9b747ee63875a45ff81d37ed20977d9959c8318128faa84f19a908",
+      "replace": false,
+      "size": 80456
+    },
+    "romfs/nativeNX/arc/player/com/f/291/helm.arc": {
+      "sha256": "7f133bff3c88869a07c73a486005de447e5a59605d352bc2eab57b80ce2ecacd",
+      "replace": false,
+      "size": 57039
+    },
+    "romfs/nativeNX/arc/player/com/f/291/leg.arc": {
+      "sha256": "f739e89d634c07e43fd8f99bb3f914e764c12f5fd073f31f4365d2c18f3b5884",
+      "replace": false,
+      "size": 70204
+    },
+    "romfs/nativeNX/arc/player/com/f/291/wst.arc": {
+      "sha256": "8fb90fc6faa811a849adb88ed64368f8cc71dbe1ed1e11162fa1b9e84befc19c",
+      "replace": false,
+      "size": 67274
+    },
+    "romfs/nativeNX/arc/player/com/f/294/arm.arc": {
+      "sha256": "dda6b62139264f76b5172622184da09e8f6f7c8d4fafea845e8635c10ce40487",
+      "replace": false,
+      "size": 78171
+    },
+    "romfs/nativeNX/arc/player/com/f/294/body.arc": {
+      "sha256": "06e57d83ce8fd5a80e87e4f9d679401f0b068724cd603c04186c92a4219240ba",
+      "replace": false,
+      "size": 89716
+    },
+    "romfs/nativeNX/arc/player/com/f/294/helm.arc": {
+      "sha256": "8c9f3c3e100b64bc656642853c6b3d39e1a5c28643d33dc46a39b1252a64b613",
+      "replace": false,
+      "size": 68613
+    },
+    "romfs/nativeNX/arc/player/com/f/294/leg.arc": {
+      "sha256": "3ebdbb60832e95bac035003fcec6092644f54cb860addaf359d5bc14dd93f8d7",
+      "replace": false,
+      "size": 86115
+    },
+    "romfs/nativeNX/arc/player/com/f/294/wst.arc": {
+      "sha256": "a0197515e4bba2c4ce5199e6f203135da36b55828ddffd6ecc15657b4fe239ee",
+      "replace": false,
+      "size": 70029
+    },
+    "romfs/nativeNX/arc/player/com/f/295/arm.arc": {
+      "sha256": "48acb46a073888a5218e90cee6fe6a2defa582c7141f6aa21de6f94e0122917e",
+      "replace": false,
+      "size": 81069
+    },
+    "romfs/nativeNX/arc/player/com/f/295/body.arc": {
+      "sha256": "ce3fac1347188f98328874ec424a64ce868687e53912beb871b75011e9908254",
+      "replace": false,
+      "size": 88887
+    },
+    "romfs/nativeNX/arc/player/com/f/295/helm.arc": {
+      "sha256": "b3c833358b10a859b743f32ffcc587596a362cd526c6540b3ea323870f57a11a",
+      "replace": false,
+      "size": 72028
+    },
+    "romfs/nativeNX/arc/player/com/f/295/leg.arc": {
+      "sha256": "95a2d2b35fec07a0ff1cfb535d45c61e0e0a56a7799c5f13dc31ca3d13456603",
+      "replace": false,
+      "size": 88210
+    },
+    "romfs/nativeNX/arc/player/com/f/295/wst.arc": {
+      "sha256": "3553ac302db7addf64c64d677a982bd013586d4fb0c38a576ca31faaabd0e13f",
+      "replace": false,
+      "size": 75545
+    },
+    "romfs/nativeNX/arc/player/com/f/296/arm.arc": {
+      "sha256": "34659a9df368c38bc8b6b048d3de3d2e9f15e06f833b144d484a3fdd10c75202",
+      "replace": false,
+      "size": 83571
+    },
+    "romfs/nativeNX/arc/player/com/f/296/body.arc": {
+      "sha256": "e209f919a46fbd2468b0dd2a951b27436f02211147752e7aafa8e7fe6f2ac966",
+      "replace": false,
+      "size": 93224
+    },
+    "romfs/nativeNX/arc/player/com/f/296/helm.arc": {
+      "sha256": "48f93f30723740964ad8650707f60642dbd9f2ba494520b818a46b4c62a8bd62",
+      "replace": false,
+      "size": 75626
+    },
+    "romfs/nativeNX/arc/player/com/f/296/leg.arc": {
+      "sha256": "477ec88b124b993bab5b307c482a8095eaab68a64e1a2325e09114af6e1f1cfe",
+      "replace": false,
+      "size": 87767
+    },
+    "romfs/nativeNX/arc/player/com/f/296/wst.arc": {
+      "sha256": "b093a8425175282cbc720b8f479dabfcaeabe6c081889e3b19539c96b0fd220d",
+      "replace": false,
+      "size": 66975
+    },
+    "romfs/nativeNX/arc/player/com/f/297/arm.arc": {
+      "sha256": "531d7d9d67ea1c2ced2adcf6db5dc13e835e51092724117f6fdb101fdb0dedba",
+      "replace": false,
+      "size": 81537
+    },
+    "romfs/nativeNX/arc/player/com/f/297/body.arc": {
+      "sha256": "2068d90913bbec1b07683b25f30f3dbecaaebb8a5296c1b7e3d32ca3b5165f22",
+      "replace": false,
+      "size": 92192
+    },
+    "romfs/nativeNX/arc/player/com/f/297/helm.arc": {
+      "sha256": "d2256f6824f71510649063205e707da57f610294c468a9fe3fc667a2fe56b306",
+      "replace": false,
+      "size": 74936
+    },
+    "romfs/nativeNX/arc/player/com/f/297/leg.arc": {
+      "sha256": "fbfeed9bb5b4c59e24df94e88eaad3621a607fc9c8ffac6ecb45de39fd8a3549",
+      "replace": false,
+      "size": 90523
+    },
+    "romfs/nativeNX/arc/player/com/f/297/wst.arc": {
+      "sha256": "4d5001d205c9941b5ab4cce966d3e86947c1483570ac5897fddf2189d7fe0497",
+      "replace": false,
+      "size": 68364
+    },
+    "romfs/nativeNX/arc/player/com/f/497/arm.arc": {
+      "sha256": "cd5cbff46ca510cc6de12e455a454781d326d4d7f949c433efde0dff493e92ba",
+      "replace": false,
+      "size": 60758
+    },
+    "romfs/nativeNX/arc/player/com/f/497/body.arc": {
+      "sha256": "1b609d318353a18a2591f0dc6e5acb69ca2a47dcb7abd33a5761bff82e510202",
+      "replace": false,
+      "size": 85650
+    },
+    "romfs/nativeNX/arc/player/com/f/497/helm.arc": {
+      "sha256": "ccba37994e11dce070e64eded9b4e1419fc26e62ed752a24b11c759fecfd9a51",
+      "replace": false,
+      "size": 61662
+    },
+    "romfs/nativeNX/arc/player/com/f/497/leg.arc": {
+      "sha256": "f787a3cf51586ad50bedce74fcd90a0b67d2d2b0cac07f1a80854de932203ec6",
+      "replace": false,
+      "size": 74891
+    },
+    "romfs/nativeNX/arc/player/com/f/497/wst.arc": {
+      "sha256": "171337ab70b84c2711eddde9a2cafecfb3b22f44b27c1f2937dc760ee15f4d50",
+      "replace": false,
+      "size": 71002
+    },
+    "romfs/nativeNX/arc/player/com/f/498/arm.arc": {
+      "sha256": "69568d8b7d4ec24655fb0720d2474734d5173d5749b710760d54e4513ddb2552",
+      "replace": false,
+      "size": 65071
+    },
+    "romfs/nativeNX/arc/player/com/f/498/body.arc": {
+      "sha256": "58c04277122cffd8f1f2550afcbc4c70a38edd25ac64c46bce10d0d9d369e513",
+      "replace": false,
+      "size": 80784
+    },
+    "romfs/nativeNX/arc/player/com/f/498/helm.arc": {
+      "sha256": "586f4b672e4781c01bfc58ba66d25ad6f2050ede87e2d4771df0595e43d24931",
+      "replace": false,
+      "size": 60709
+    },
+    "romfs/nativeNX/arc/player/com/f/498/leg.arc": {
+      "sha256": "ec9f50ccb51c0cded6735c0942ce94a89b722cf51b42794917b2eff4d8932654",
+      "replace": false,
+      "size": 77422
+    },
+    "romfs/nativeNX/arc/player/com/f/498/wst.arc": {
+      "sha256": "b8467bd5f14044acc426443523573b8c5e076b598e205b66804b9c1e32000a59",
+      "replace": false,
+      "size": 76692
+    },
+    "romfs/nativeNX/arc/player/com/f/499/arm.arc": {
+      "sha256": "156b59f73c9317da34a3f0a798c747bdbe2714d3d21d04f609b8e33cff88a6b9",
+      "replace": false,
+      "size": 60757
+    },
+    "romfs/nativeNX/arc/player/com/f/499/body.arc": {
+      "sha256": "d452a491ab1b374b12207cfbe50141723dc3342850d613daf916e6d1d9a021fb",
+      "replace": false,
+      "size": 85897
+    },
+    "romfs/nativeNX/arc/player/com/f/499/helm.arc": {
+      "sha256": "b7d1345ba067d0a1208dfdd30b0e52e7d8414f3f4f6c21fc8d2558fe95c740d3",
+      "replace": false,
+      "size": 66996
+    },
+    "romfs/nativeNX/arc/player/com/f/499/leg.arc": {
+      "sha256": "589c04700a9294581a3aea4f71625d1bcad1740578e76b4666ea39680d9f76fb",
+      "replace": false,
+      "size": 74279
+    },
+    "romfs/nativeNX/arc/player/com/f/499/wst.arc": {
+      "sha256": "886dca3683973689fda374148c27b2188cd587c257fb7140a7822c76a5cc6aec",
+      "replace": false,
+      "size": 70243
+    },
+    "romfs/nativeNX/arc/player/com/f/500/arm.arc": {
+      "sha256": "8046e9c79075cd0d02bdcc9dd5ab4f11a363896d0d3eabaf1d3c879750f123ca",
+      "replace": false,
+      "size": 64186
+    },
+    "romfs/nativeNX/arc/player/com/f/500/body.arc": {
+      "sha256": "f13416be2cb0217ed04cc01736b9e82a63bdc4b0bfbd056d60b297adb5cf666d",
+      "replace": false,
+      "size": 81198
+    },
+    "romfs/nativeNX/arc/player/com/f/500/helm.arc": {
+      "sha256": "496819251b72947e123764db72fb7c039e6a02a6896d5057a804dd49b0f6bab2",
+      "replace": false,
+      "size": 59984
+    },
+    "romfs/nativeNX/arc/player/com/f/500/leg.arc": {
+      "sha256": "e86ed8bba31a226e65d11759352cd3dd8d9a336e4abf5e78c4dcbd213535e492",
+      "replace": false,
+      "size": 77208
+    },
+    "romfs/nativeNX/arc/player/com/f/500/wst.arc": {
+      "sha256": "daff9d0370438ab6b792aceaed630cb1480e8a3d7e5f42291c880deb934a9b70",
+      "replace": false,
+      "size": 76597
+    },
+    "romfs/nativeNX/arc/player/com/f/513/arm.arc": {
+      "sha256": "792b2c6d636e02e814b149a2cffa7fe6ed0509aba85bf374460cca42310a5629",
+      "replace": false,
+      "size": 77866
+    },
+    "romfs/nativeNX/arc/player/com/f/513/body.arc": {
+      "sha256": "3fc00c357c4c121d8b5b603b1fdb888f578ceb24549635fca524d2ad22ccd34b",
+      "replace": false,
+      "size": 96271
+    },
+    "romfs/nativeNX/arc/player/com/f/513/helm.arc": {
+      "sha256": "5c97b2a742557ddfa27884e837f1112258871386aa87272f1ebbcda47d35fcc8",
+      "replace": false,
+      "size": 60380
+    },
+    "romfs/nativeNX/arc/player/com/f/513/leg.arc": {
+      "sha256": "4c156d32d8e6b86cea44d8eb603fa26cf6cbecf89c69d7c3228f3a92e4143487",
+      "replace": false,
+      "size": 86909
+    },
+    "romfs/nativeNX/arc/player/com/f/513/wst.arc": {
+      "sha256": "85106d3f3450c49da97022d53b16b793e17ebfeca8cbeb774c7145469a8ce71e",
+      "replace": false,
+      "size": 76261
+    },
+    "romfs/nativeNX/arc/player/com/f/514/arm.arc": {
+      "sha256": "0babc3e2b45fefe12c7a9c7915d1c942f55c41f2e865201f15a4a0c00febbc85",
+      "replace": false,
+      "size": 78347
+    },
+    "romfs/nativeNX/arc/player/com/f/514/body.arc": {
+      "sha256": "375abeeab505614c63b65dc28e3fa08681ef33db54ad0b02069fcb413d901764",
+      "replace": false,
+      "size": 97539
+    },
+    "romfs/nativeNX/arc/player/com/f/514/helm.arc": {
+      "sha256": "b7bd60774510e5ea52659f7acd029e0554eff2ccf674d9dbb7d393e7f6b26c94",
+      "replace": false,
+      "size": 67823
+    },
+    "romfs/nativeNX/arc/player/com/f/514/leg.arc": {
+      "sha256": "81561a2aed3771b15da53d9c9930f12572c8d1e047400b288b66927fecc60b71",
+      "replace": false,
+      "size": 78866
+    },
+    "romfs/nativeNX/arc/player/com/f/514/wst.arc": {
+      "sha256": "a1af7598f394af0a86958ac984b1c96951fdd7fff391eeff875ca7ee1916c2d9",
+      "replace": false,
+      "size": 76537
+    },
+    "romfs/nativeNX/arc/player/com/f/515/arm.arc": {
+      "sha256": "8597fdbe6f515d39e2a845229b4064fcc3f7922d8c14405399673e6a469c9505",
+      "replace": false,
+      "size": 76711
+    },
+    "romfs/nativeNX/arc/player/com/f/515/body.arc": {
+      "sha256": "eda677f6e8c6dd53d254cf527b260a553f2e529a80dcf9ff77878c76ee4fa7e8",
+      "replace": false,
+      "size": 87181
+    },
+    "romfs/nativeNX/arc/player/com/f/515/helm.arc": {
+      "sha256": "e99046a4ef5556962322aacdb329dea3a4e686390b4c90cf005c52ce9bc87f09",
+      "replace": false,
+      "size": 69046
+    },
+    "romfs/nativeNX/arc/player/com/f/515/leg.arc": {
+      "sha256": "b4e27042e22ea0e2a4dc92f2ac6074ea50d4bf0ee0534e95032d2b6a47f83443",
+      "replace": false,
+      "size": 83740
+    },
+    "romfs/nativeNX/arc/player/com/f/515/wst.arc": {
+      "sha256": "20639d2d81e86a6d99ad016eb01866a9455959ed05b29429faa525fc673c3fca",
+      "replace": false,
+      "size": 68515
+    },
+    "romfs/nativeNX/arc/player/com/f/516/arm.arc": {
+      "sha256": "93fbb2954583a3ddc2645c33f69871a97e536aa231a56f08295f0d2bbd3170c7",
+      "replace": false,
+      "size": 77548
+    },
+    "romfs/nativeNX/arc/player/com/f/516/body.arc": {
+      "sha256": "924d8b167b3329d64a9aeb3d72a2ac5d0fc0911b1f54d5dbad7a7069cba876a8",
+      "replace": false,
+      "size": 88735
+    },
+    "romfs/nativeNX/arc/player/com/f/516/helm.arc": {
+      "sha256": "d6d1276f4c069d9626f7c9a0670e4c4cc01f1fed4103a894a205c7c3b2efd766",
+      "replace": false,
+      "size": 69936
+    },
+    "romfs/nativeNX/arc/player/com/f/516/leg.arc": {
+      "sha256": "5c9d0c3fe66713b3babef13b6e78c4b6ccba73886d23ca88191e2faf83e7be6e",
+      "replace": false,
+      "size": 81555
+    },
+    "romfs/nativeNX/arc/player/com/f/516/wst.arc": {
+      "sha256": "29e0211d8e4b5681976136d2a0ef922eee348251773141c432a36c1045e581f4",
+      "replace": false,
+      "size": 70603
+    },
+    "romfs/nativeNX/arc/player/com/f/517/arm.arc": {
+      "sha256": "c60a13cee86b83700d913a2f363b0744c5fb718ff673d7457c26a3d63a010f9a",
+      "replace": false,
+      "size": 70667
+    },
+    "romfs/nativeNX/arc/player/com/f/517/body.arc": {
+      "sha256": "8ffc67786cdd11d3ecca6f062292fb4b88adcef803356185035b3356c195bafa",
+      "replace": false,
+      "size": 84774
+    },
+    "romfs/nativeNX/arc/player/com/f/517/helm.arc": {
+      "sha256": "ca9201fc4e63cccacc0bcbb47264ccc36e095a16c0797f7e942878459d9cb0c3",
+      "replace": false,
+      "size": 68064
+    },
+    "romfs/nativeNX/arc/player/com/f/517/leg.arc": {
+      "sha256": "08fc82f7d14b3d4529b13c5983277d5e408b9d92a350ef4bac618c3e32dccb86",
+      "replace": false,
+      "size": 81514
+    },
+    "romfs/nativeNX/arc/player/com/f/517/wst.arc": {
+      "sha256": "17632b3f3a84a1098cdfa11ee7bf34520cd2792a120b61072ad0e8fda38af9b4",
+      "replace": false,
+      "size": 73160
+    },
+    "romfs/nativeNX/arc/player/com/f/518/arm.arc": {
+      "sha256": "cbe3a1409a3bd53fe4bec1cebe404b9a084087abf3c8e69ecefa832d1182a640",
+      "replace": false,
+      "size": 70503
+    },
+    "romfs/nativeNX/arc/player/com/f/518/body.arc": {
+      "sha256": "50939733af791b36f4e27e833c333dc198ddd2da852ea675578c26f265b93b75",
+      "replace": false,
+      "size": 88690
+    },
+    "romfs/nativeNX/arc/player/com/f/518/helm.arc": {
+      "sha256": "6d74137e653f73a358d752cb1053bab388967931a885781b3ea6f181766e2ded",
+      "replace": false,
+      "size": 70650
+    },
+    "romfs/nativeNX/arc/player/com/f/518/leg.arc": {
+      "sha256": "4e6faac5b77413f9bb63446b1dc48300320808c9e29c0aab0ad42687aeb68e9c",
+      "replace": false,
+      "size": 74885
+    },
+    "romfs/nativeNX/arc/player/com/f/518/wst.arc": {
+      "sha256": "bec2a5b182b24dc1eb75a0964b0b060b9cbb26288adc18ff8a84ca829789212b",
+      "replace": false,
+      "size": 73115
+    },
+    "romfs/nativeNX/arc/player/com/f/519/arm.arc": {
+      "sha256": "77fb7e0e7789b1fd00f0899be29e7e32ca6aaa141823a43f3f4cacf6ca01a1c5",
+      "replace": false,
+      "size": 74077
+    },
+    "romfs/nativeNX/arc/player/com/f/519/body.arc": {
+      "sha256": "318ac9daf64f5ab9eebce21747094afe731d0130d89ecfa89882bd0d060048cf",
+      "replace": false,
+      "size": 88940
+    },
+    "romfs/nativeNX/arc/player/com/f/519/helm.arc": {
+      "sha256": "a7ad2bb51baac24c29a3473f849fe5a921337654cf8e842f7fb67b5ae090423b",
+      "replace": false,
+      "size": 71151
+    },
+    "romfs/nativeNX/arc/player/com/f/519/leg.arc": {
+      "sha256": "e5488645defefd3c6e771ebf5093511242deccffb80f240393d52f63c5e162c4",
+      "replace": false,
+      "size": 80780
+    },
+    "romfs/nativeNX/arc/player/com/f/519/wst.arc": {
+      "sha256": "64463d75dda33fc7c5f3a04c176b1d618bc4eaa3d89b79005fc6cd8d34794cfc",
+      "replace": false,
+      "size": 67415
+    },
+    "romfs/nativeNX/arc/player/com/f/520/arm.arc": {
+      "sha256": "e0bb4cf613171039419a5eec6a11555a6638966f70d65f5ecfb119fa1c94b75a",
+      "replace": false,
+      "size": 83155
+    },
+    "romfs/nativeNX/arc/player/com/f/520/body.arc": {
+      "sha256": "8e1239d6df472f26d420622861d1765ce483003387a746bac0dcda993056ceab",
+      "replace": false,
+      "size": 97263
+    },
+    "romfs/nativeNX/arc/player/com/f/520/helm.arc": {
+      "sha256": "72eeb49a1079f38331ba14e6b54aaaa4224d87ace465ef97a0aa579da45451b5",
+      "replace": false,
+      "size": 74942
+    },
+    "romfs/nativeNX/arc/player/com/f/520/leg.arc": {
+      "sha256": "625ee586f64bbaa0de7c550cd6bab5be442402f44a4770be6cc745cc19c37a26",
+      "replace": false,
+      "size": 89105
+    },
+    "romfs/nativeNX/arc/player/com/f/520/wst.arc": {
+      "sha256": "627d2e58d6d41d050247fda188c7350286887615434665842f55eb7706cb813b",
+      "replace": false,
+      "size": 76602
+    },
+    "romfs/nativeNX/arc/player/com/f/567/arm.arc": {
+      "sha256": "073320c0b75f29db6a54ed84e1a9f0a6bae3d5b5711a277f7cc282f9d6985117",
+      "replace": false,
+      "size": 90692
+    },
+    "romfs/nativeNX/arc/player/com/f/567/body.arc": {
+      "sha256": "aa3e5b1c0b3738459d40c8e6b6adb1a9fb9f2d5738645232f450aec08bb1688c",
+      "replace": false,
+      "size": 94876
+    },
+    "romfs/nativeNX/arc/player/com/f/567/helm.arc": {
+      "sha256": "f958786ddcb2d6693fa06c16a8dd8c32177d88350ab68a2e2489562589bd92cc",
+      "replace": false,
+      "size": 80413
+    },
+    "romfs/nativeNX/arc/player/com/f/567/leg.arc": {
+      "sha256": "f36dbd9efbcd3e160bba5d413f11b73bb6b587e3078ef254f7fb321fbcb8fbe6",
+      "replace": false,
+      "size": 96871
+    },
+    "romfs/nativeNX/arc/player/com/f/567/wst.arc": {
+      "sha256": "0913754a245a31df7da203c1d67e10519a823cb5ddf66b5906c929511c1827e3",
+      "replace": false,
+      "size": 84389
+    },
+    "romfs/nativeNX/arc/player/com/f/571/arm.arc": {
+      "sha256": "617ea33d1f73a331479fa27f11af74c188db2912b364d8adbc6b579f869c5cc0",
+      "replace": false,
+      "size": 74073
+    },
+    "romfs/nativeNX/arc/player/com/f/571/body.arc": {
+      "sha256": "f64afbe423eb2063b6586c943d1fbff544460786b8931f7f8c1a5b85fdd3077c",
+      "replace": false,
+      "size": 101341
+    },
+    "romfs/nativeNX/arc/player/com/f/571/helm.arc": {
+      "sha256": "bb9d55c878be142fc8567e13fdbe20244bb905c8498907a7ff2f064949868d26",
+      "replace": false,
+      "size": 62825
+    },
+    "romfs/nativeNX/arc/player/com/f/571/leg.arc": {
+      "sha256": "cf6d781816b56f71c3efb4dc70268a27414d139f011ff15aa5dc49cc0329e650",
+      "replace": false,
+      "size": 95360
+    },
+    "romfs/nativeNX/arc/player/com/f/571/wst.arc": {
+      "sha256": "ddc5eb2ac7cfba9da9d5d364146821d08c1ce089746b6a832eeef6c080bf0df0",
+      "replace": false,
+      "size": 75761
+    },
+    "romfs/nativeNX/arc/player/com/f/572/arm.arc": {
+      "sha256": "bf966e0c3e1c2a97e7e6cbe1fb115f58315948e1d91222936ee5febb2eb840f3",
+      "replace": false,
+      "size": 90606
+    },
+    "romfs/nativeNX/arc/player/com/f/572/body.arc": {
+      "sha256": "788f1a8281dc18b84bbede998841b584e026ff085fc433a501aa0dc18d2ec325",
+      "replace": false,
+      "size": 94895
+    },
+    "romfs/nativeNX/arc/player/com/f/572/helm.arc": {
+      "sha256": "394c3bbabe1203ef3fad8c86d06d0c6fb4d83ff2a323f34693a904571ba25cd3",
+      "replace": false,
+      "size": 80465
+    },
+    "romfs/nativeNX/arc/player/com/f/572/leg.arc": {
+      "sha256": "c6c3c306b6886d0c362a15448d4384fdd1d414bf6784fffd4604f54c0e4282a4",
+      "replace": false,
+      "size": 96571
+    },
+    "romfs/nativeNX/arc/player/com/f/572/wst.arc": {
+      "sha256": "11cf5a528a6566cf4a8ba54c6536c84803a1af1660a9ec9db9a15c45c06eedff",
+      "replace": false,
+      "size": 84204
+    },
+    "romfs/nativeNX/arc/player/com/f/573/arm.arc": {
+      "sha256": "c9d8e6537bec75a0b114b8ca332d1d759b1058c8c8e4227dd702d8f4a72a4b7c",
+      "replace": false,
+      "size": 73998
+    },
+    "romfs/nativeNX/arc/player/com/f/573/body.arc": {
+      "sha256": "a88a077b926a41badcf2cf66bc4c310705a374cebca28d9fd684d0191bb24807",
+      "replace": false,
+      "size": 101293
+    },
+    "romfs/nativeNX/arc/player/com/f/573/helm.arc": {
+      "sha256": "5dfa2db4f721403654f52d88936127001c24e2f39499c95fe2f56d4b27c6cc4d",
+      "replace": false,
+      "size": 62834
+    },
+    "romfs/nativeNX/arc/player/com/f/573/leg.arc": {
+      "sha256": "e4882ea5c2697443cd263cafece17fde3ef2e8bfa2277e5b27a50f0ada65360a",
+      "replace": false,
+      "size": 95226
+    },
+    "romfs/nativeNX/arc/player/com/f/573/wst.arc": {
+      "sha256": "d230c6bcb632e2d8f9c648003eac8e6e0999409a0522eaffe0b7030c61b1456b",
+      "replace": false,
+      "size": 75658
+    },
+    "romfs/nativeNX/arc/player/com/m/269/arm.arc": {
+      "sha256": "1fd4b81d8e0a1b651ee35a956ae385093679734db745f8119589ac15a412e1d6",
+      "replace": false,
+      "size": 73295
+    },
+    "romfs/nativeNX/arc/player/com/m/269/body.arc": {
+      "sha256": "7ca3d5c462ed6ca9336b1a989d3af0a68534d2ca83d920abe2943965b9afa9f9",
+      "replace": false,
+      "size": 95093
+    },
+    "romfs/nativeNX/arc/player/com/m/269/helm.arc": {
+      "sha256": "7c0b8e1016b95190b1e8dc1f93179cc8ed5980479a9524dd34cdc63c28aff5c4",
+      "replace": false,
+      "size": 72749
+    },
+    "romfs/nativeNX/arc/player/com/m/269/leg.arc": {
+      "sha256": "da559c7c6df4b7b10108ae1cdf7514896d1bc3b192c327f198d4c1b1ba268e02",
+      "replace": false,
+      "size": 80963
+    },
+    "romfs/nativeNX/arc/player/com/m/269/wst.arc": {
+      "sha256": "9ca037f8464a02b0f384f9a660d25c8379c57335927e59758ba0f53f46c2b5aa",
+      "replace": false,
+      "size": 80711
+    },
+    "romfs/nativeNX/arc/player/com/m/270/arm.arc": {
+      "sha256": "2eb0c71610a6dd4d4465360d7684364a238c810c5e8fde3f2baa536f806c9b3d",
+      "replace": false,
+      "size": 74006
+    },
+    "romfs/nativeNX/arc/player/com/m/270/body.arc": {
+      "sha256": "cf2c05aa2ad96d7e582dc7f391ff123b213d40fb29df012e599332c10b9f74d5",
+      "replace": false,
+      "size": 92535
+    },
+    "romfs/nativeNX/arc/player/com/m/270/helm.arc": {
+      "sha256": "50282415fe8296eed446469d98075cc640eba9203c8501ed77b41a920e3294be",
+      "replace": false,
+      "size": 71619
+    },
+    "romfs/nativeNX/arc/player/com/m/270/leg.arc": {
+      "sha256": "455cb0a8e2880741bbe1419d505a0460a62ee97a5d1feb53752af32ddb288008",
+      "replace": false,
+      "size": 79957
+    },
+    "romfs/nativeNX/arc/player/com/m/270/wst.arc": {
+      "sha256": "b1b6f5b49fc23eececa1626f43dfcf3fc3077398ff23109f05809a637042cd12",
+      "replace": false,
+      "size": 78070
+    },
+    "romfs/nativeNX/arc/player/com/m/284/arm.arc": {
+      "sha256": "7d0a6588eda73a443399fcb6a5e98150e943cb72f8224b62c9b81bfc8f75096b",
+      "replace": false,
+      "size": 74173
+    },
+    "romfs/nativeNX/arc/player/com/m/284/body.arc": {
+      "sha256": "d88bfc687d7fa541203677fdee9d8c87e776124af5aae26cbd6467295a8f1f18",
+      "replace": false,
+      "size": 88659
+    },
+    "romfs/nativeNX/arc/player/com/m/284/helm.arc": {
+      "sha256": "fb46615a28a325ae728505c664b230aa36fd0d6c05db8c953e89a16f2b494956",
+      "replace": false,
+      "size": 68804
+    },
+    "romfs/nativeNX/arc/player/com/m/284/leg.arc": {
+      "sha256": "44289b4d569bb2d46ac38e05c0101ba93f94786cc6b6b7e770db1b4d402063fc",
+      "replace": false,
+      "size": 78815
+    },
+    "romfs/nativeNX/arc/player/com/m/284/wst.arc": {
+      "sha256": "4186398338e037fbef6ff7f71668c90e85f97485217606691daad564fedc2343",
+      "replace": false,
+      "size": 71662
+    },
+    "romfs/nativeNX/arc/player/com/m/285/arm.arc": {
+      "sha256": "dfb3c718fb08f6f268ffe0ca20ad08d2c57c61a4cfefc1e5609327022ee5db9a",
+      "replace": false,
+      "size": 79149
+    },
+    "romfs/nativeNX/arc/player/com/m/285/body.arc": {
+      "sha256": "266e6f61b2ece2f72aef10b1110ca663cf54c6f2fc67c01e553a2c6ff4eb0f46",
+      "replace": false,
+      "size": 93879
+    },
+    "romfs/nativeNX/arc/player/com/m/285/helm.arc": {
+      "sha256": "f11c989ead5d81dbe009955832a5ae56bf1984977a07bf49b11204e398b154aa",
+      "replace": false,
+      "size": 69379
+    },
+    "romfs/nativeNX/arc/player/com/m/285/leg.arc": {
+      "sha256": "841ae007c736cb3fcc822fa6cf7e9200f9de4909ddd59aa6b95cb3a11345e0d2",
+      "replace": false,
+      "size": 80718
+    },
+    "romfs/nativeNX/arc/player/com/m/285/wst.arc": {
+      "sha256": "8d265023b765c1868191a40a2ffe0a30f4ec67ede9c2dfca9351947531e8bad0",
+      "replace": false,
+      "size": 69124
+    },
+    "romfs/nativeNX/arc/player/com/m/288/arm.arc": {
+      "sha256": "2d69551928f30c123bcc646678f6eaa4dde15d973d377a20913b7db742a08f66",
+      "replace": false,
+      "size": 73993
+    },
+    "romfs/nativeNX/arc/player/com/m/288/body.arc": {
+      "sha256": "f24e58e0bce5c893cfe9abe00b541fff68128af0c267a3473bb55d0378082a37",
+      "replace": false,
+      "size": 88549
+    },
+    "romfs/nativeNX/arc/player/com/m/288/helm.arc": {
+      "sha256": "1023598205c0722afe0dfcfb2242185665955c8723e20fdbdd3a439b5020d78e",
+      "replace": false,
+      "size": 67334
+    },
+    "romfs/nativeNX/arc/player/com/m/288/leg.arc": {
+      "sha256": "4e67ebdc74faf94d682075db9240e67b7c7581ca3378c2e43cdca16af92a273a",
+      "replace": false,
+      "size": 78611
+    },
+    "romfs/nativeNX/arc/player/com/m/288/wst.arc": {
+      "sha256": "54cf7e006c10846c9f1d628e1db277304e83a38e142c79add7f1604970230d42",
+      "replace": false,
+      "size": 71301
+    },
+    "romfs/nativeNX/arc/player/com/m/289/arm.arc": {
+      "sha256": "c4e083e2f0846d4c3430bc5f0b2892f9b4240ba20c901f072f772da84cc15f44",
+      "replace": false,
+      "size": 78086
+    },
+    "romfs/nativeNX/arc/player/com/m/289/body.arc": {
+      "sha256": "ce8eb4c75c8ff88a588a553d2b15d178fdda70a6fa0af2585e8ed1d82dae4698",
+      "replace": false,
+      "size": 93654
+    },
+    "romfs/nativeNX/arc/player/com/m/289/helm.arc": {
+      "sha256": "56f0f487e42f039a8b27f202a4a58d697ed17fa7077f56dcded2447a5f0a460b",
+      "replace": false,
+      "size": 69344
+    },
+    "romfs/nativeNX/arc/player/com/m/289/leg.arc": {
+      "sha256": "b8352c57c3baf9d591775fbdbf30b4847537269e50513257e597eac88c7166e5",
+      "replace": false,
+      "size": 80442
+    },
+    "romfs/nativeNX/arc/player/com/m/289/wst.arc": {
+      "sha256": "a9e644f31ec73c1fe0363d217b87168254aaa1d5b574e20c6d6e8bb61d14453c",
+      "replace": false,
+      "size": 69009
+    },
+    "romfs/nativeNX/arc/player/com/m/290/arm.arc": {
+      "sha256": "150625420e4d3fbd713d993c64305b3baec46fec0193063c58d79a34d7cf931a",
+      "replace": false,
+      "size": 60625
+    },
+    "romfs/nativeNX/arc/player/com/m/290/body.arc": {
+      "sha256": "11ca3920ad213d69e4da7b9c967411ae7c3efc152a78db564d3ae13b53aa02a0",
+      "replace": false,
+      "size": 81147
+    },
+    "romfs/nativeNX/arc/player/com/m/290/helm.arc": {
+      "sha256": "988f6a1c9785986c6e1a256ce67d00b08a0da141c8d2f3d71a46a009373b65a4",
+      "replace": false,
+      "size": 59702
+    },
+    "romfs/nativeNX/arc/player/com/m/290/leg.arc": {
+      "sha256": "976c4f15cf0b232407cb4b675182a74c8ca9495e21e9ae0bd9e038d1b6aab341",
+      "replace": false,
+      "size": 72886
+    },
+    "romfs/nativeNX/arc/player/com/m/290/wst.arc": {
+      "sha256": "9f7d1ec83876fe2688eeb3bf6ca65bc5d815bb8ce0ab501c9106c1f0dba1b246",
+      "replace": false,
+      "size": 67227
+    },
+    "romfs/nativeNX/arc/player/com/m/291/arm.arc": {
+      "sha256": "2ce6d80413a17dee2d623593df6f09757ce56afa267a1b467daf8ebfbaae5dc8",
+      "replace": false,
+      "size": 67947
+    },
+    "romfs/nativeNX/arc/player/com/m/291/body.arc": {
+      "sha256": "a56ff983c4931c7ca9400d60e8a60576b5ef9dd079fb7433fba5ca303f607f55",
+      "replace": false,
+      "size": 83660
+    },
+    "romfs/nativeNX/arc/player/com/m/291/helm.arc": {
+      "sha256": "3578a3b428ae8c7d5d0a22f63a3cf4479f0c12a55bd17f80608f43006087558b",
+      "replace": false,
+      "size": 62218
+    },
+    "romfs/nativeNX/arc/player/com/m/291/leg.arc": {
+      "sha256": "b372ef4f0665c3932bb73dc3eb3ee093195e5ad0b975586ae68b252585026219",
+      "replace": false,
+      "size": 73432
+    },
+    "romfs/nativeNX/arc/player/com/m/291/wst.arc": {
+      "sha256": "7cdcf86f799674da920a9514645962de0018a136a98939f50dd8aa4fd7fe074e",
+      "replace": false,
+      "size": 68496
+    },
+    "romfs/nativeNX/arc/player/com/m/294/arm.arc": {
+      "sha256": "b093846da95505bfb50a56cae910403014f1ed77b261aac7f9baaf58801ae4b4",
+      "replace": false,
+      "size": 78575
+    },
+    "romfs/nativeNX/arc/player/com/m/294/body.arc": {
+      "sha256": "f25039b901d972684f3d1d0693d1e1d977af76876b0dc18fbd437342eb404597",
+      "replace": false,
+      "size": 87322
+    },
+    "romfs/nativeNX/arc/player/com/m/294/helm.arc": {
+      "sha256": "9b6c0606fbd9db7fd7d8c54397d3ce3e0e65585a8c2d5ecf20065ded409e2c37",
+      "replace": false,
+      "size": 71108
+    },
+    "romfs/nativeNX/arc/player/com/m/294/leg.arc": {
+      "sha256": "b7360195d2159a03a67f937624c37d53f1086d800592a8a67aedee34c52f5347",
+      "replace": false,
+      "size": 83598
+    },
+    "romfs/nativeNX/arc/player/com/m/294/wst.arc": {
+      "sha256": "73764367df08484fcb682da9538dabbd37a7e77e5642812fd355e6927e5b477e",
+      "replace": false,
+      "size": 76214
+    },
+    "romfs/nativeNX/arc/player/com/m/295/arm.arc": {
+      "sha256": "4829015d20415ea2f51caae08692fc07e4dd2206ee955f6e56ad6e0a5de01746",
+      "replace": false,
+      "size": 80574
+    },
+    "romfs/nativeNX/arc/player/com/m/295/body.arc": {
+      "sha256": "7238617f37f63d4d261eba1948c23216b67df380fcc4cf048e8a0ab5b6b7ce18",
+      "replace": false,
+      "size": 92084
+    },
+    "romfs/nativeNX/arc/player/com/m/295/helm.arc": {
+      "sha256": "709f523dc1adb42a996e0e08f63a4f0e4fc8c6feb2320f8fc9d8c77acbab22a3",
+      "replace": false,
+      "size": 73758
+    },
+    "romfs/nativeNX/arc/player/com/m/295/leg.arc": {
+      "sha256": "45871dfc3b253ec8da6a4c85e6fa59660103ccd17435ab9a78f34a65b6d50276",
+      "replace": false,
+      "size": 86114
+    },
+    "romfs/nativeNX/arc/player/com/m/295/wst.arc": {
+      "sha256": "8ff8cf13bd5ccfd323b83c99c915db9d1bb034c29b0f9af4d99c0e2481d3fcf9",
+      "replace": false,
+      "size": 80343
+    },
+    "romfs/nativeNX/arc/player/com/m/296/arm.arc": {
+      "sha256": "ef1a8562e317f3e10c2283eac654c6332934aee46992cd2851f643c6b690f58e",
+      "replace": false,
+      "size": 77956
+    },
+    "romfs/nativeNX/arc/player/com/m/296/body.arc": {
+      "sha256": "f1e74ae92b9eef8f9a358be90682ffcf80f97990513e31edfcfc921f921133b7",
+      "replace": false,
+      "size": 94963
+    },
+    "romfs/nativeNX/arc/player/com/m/296/helm.arc": {
+      "sha256": "e62c9cb8a36d5ae9ef1635224a95e74d8eb5bb89cf94689c8a0fb04aa8ae1aab",
+      "replace": false,
+      "size": 74916
+    },
+    "romfs/nativeNX/arc/player/com/m/296/leg.arc": {
+      "sha256": "20a8e8abf8744bd898b56a9b966da82c33c08f542beb0a5b8c6ea9cc7f927534",
+      "replace": false,
+      "size": 85800
+    },
+    "romfs/nativeNX/arc/player/com/m/296/wst.arc": {
+      "sha256": "dc2d51fb64cd1b01189392e4bec91df3f5a3dfe373cbb0a5c7a7e56fb8401754",
+      "replace": false,
+      "size": 68991
+    },
+    "romfs/nativeNX/arc/player/com/m/297/arm.arc": {
+      "sha256": "4f3252bf15416f6d618f7430df7a9974c8671a9d05c26e389620659dfaef7d94",
+      "replace": false,
+      "size": 78964
+    },
+    "romfs/nativeNX/arc/player/com/m/297/body.arc": {
+      "sha256": "3a52e4e785ac61c1fce82a3c778545104efc25fe329d7abfa2735b41587d3c20",
+      "replace": false,
+      "size": 92310
+    },
+    "romfs/nativeNX/arc/player/com/m/297/helm.arc": {
+      "sha256": "8fa7d349d888582ed311f7fc55b71aa46f21ffeb235cd3b22504ff02514b8df0",
+      "replace": false,
+      "size": 71885
+    },
+    "romfs/nativeNX/arc/player/com/m/297/leg.arc": {
+      "sha256": "7523e17f7572f74e81761bcfb45bf4ddb4608db11ba808a83ae08a335351bfef",
+      "replace": false,
+      "size": 86562
+    },
+    "romfs/nativeNX/arc/player/com/m/297/wst.arc": {
+      "sha256": "1f59db8ead81b83795cfbad7966aabdb9cf548e85ab9e39c8c5d35bcb9c49867",
+      "replace": false,
+      "size": 80562
+    },
+    "romfs/nativeNX/arc/player/com/m/497/arm.arc": {
+      "sha256": "b5b3cfc0d00d0ecb35520503282408ff9e72c8fcc4a29448835ad054d5bf760d",
+      "replace": false,
+      "size": 77757
+    },
+    "romfs/nativeNX/arc/player/com/m/497/body.arc": {
+      "sha256": "d009146e00ab5efe70df0e2fd46c28828e78c0e38c86743fb1956f6e6d7b3827",
+      "replace": false,
+      "size": 94370
+    },
+    "romfs/nativeNX/arc/player/com/m/497/helm.arc": {
+      "sha256": "e7ba0009a9b7e4ebff191c40e6e85d4069ca478c4f2cb41d3b3eb887e3abe58b",
+      "replace": false,
+      "size": 72635
+    },
+    "romfs/nativeNX/arc/player/com/m/497/leg.arc": {
+      "sha256": "a86ea8884336e51f2446f4e8d0ecf3210699e06f676ab13a059a77440870d1d3",
+      "replace": false,
+      "size": 89974
+    },
+    "romfs/nativeNX/arc/player/com/m/497/wst.arc": {
+      "sha256": "33da1e08297a127d2b7440659a08cd4fea0a4507554a78eca690fea15e6d5901",
+      "replace": false,
+      "size": 73311
+    },
+    "romfs/nativeNX/arc/player/com/m/498/arm.arc": {
+      "sha256": "4b0a92423f3b53af0166331ea631a8c25b60b2fdc4778898faa40d6ae05ed45b",
+      "replace": false,
+      "size": 75282
+    },
+    "romfs/nativeNX/arc/player/com/m/498/body.arc": {
+      "sha256": "300f32e9a3eaad31901e2506c29e2ac0114076dc2156e6d774c04cbb50e61060",
+      "replace": false,
+      "size": 94355
+    },
+    "romfs/nativeNX/arc/player/com/m/498/helm.arc": {
+      "sha256": "2af7ebce3bbeb3cbddf194f31f36ce0d32a9d2fb3e82a76a1253e14126f6d72d",
+      "replace": false,
+      "size": 74035
+    },
+    "romfs/nativeNX/arc/player/com/m/498/leg.arc": {
+      "sha256": "eea8cce825ea0723e55bcdb9b6ae266052ad444c77716721c3678ec679ba38f3",
+      "replace": false,
+      "size": 75338
+    },
+    "romfs/nativeNX/arc/player/com/m/498/wst.arc": {
+      "sha256": "ac91a2587c5ef74977366add9c143af36ab3f9ae00ed3ab47eb35bc267db0eca",
+      "replace": false,
+      "size": 75465
+    },
+    "romfs/nativeNX/arc/player/com/m/499/arm.arc": {
+      "sha256": "50f8a21473086956230df9a38a44677241b31a584900c23bd21da17a50cbac71",
+      "replace": false,
+      "size": 77632
+    },
+    "romfs/nativeNX/arc/player/com/m/499/body.arc": {
+      "sha256": "c7a0bf08d74128af58db5fc3dc5faffc2c2afb905a9e45d2a0155295404a8039",
+      "replace": false,
+      "size": 94703
+    },
+    "romfs/nativeNX/arc/player/com/m/499/helm.arc": {
+      "sha256": "e39576122b8cf1fe5396fb8dd0584f675cae1929208427ee5420e85264c743cb",
+      "replace": false,
+      "size": 73102
+    },
+    "romfs/nativeNX/arc/player/com/m/499/leg.arc": {
+      "sha256": "c4adab5c08ada364c2616a10d2f7e9d137c8d722d1131968d1818be395d02f12",
+      "replace": false,
+      "size": 90461
+    },
+    "romfs/nativeNX/arc/player/com/m/499/wst.arc": {
+      "sha256": "34153e07d02ad06fd969396ffeede84e6b23786b63608f62e65f60243497087c",
+      "replace": false,
+      "size": 72941
+    },
+    "romfs/nativeNX/arc/player/com/m/500/arm.arc": {
+      "sha256": "161377c196d45318aeed54dae2102c18ae326bad674ce88b25f6bc549babba5b",
+      "replace": false,
+      "size": 73942
+    },
+    "romfs/nativeNX/arc/player/com/m/500/body.arc": {
+      "sha256": "6c0227dd84ea5bafd037c9bccb67936afb25f1526014b506580deecbf853b06a",
+      "replace": false,
+      "size": 94426
+    },
+    "romfs/nativeNX/arc/player/com/m/500/helm.arc": {
+      "sha256": "d609d379ae18a7f24b9594bf36bc95a575ce46812e3a2b09c3e5c98e4dc05c81",
+      "replace": false,
+      "size": 71685
+    },
+    "romfs/nativeNX/arc/player/com/m/500/leg.arc": {
+      "sha256": "8663eefa4e9cda0ec0adfac2b0940f1f85ceb2f1e6a5863bd26c8ba9e6519b1a",
+      "replace": false,
+      "size": 75943
+    },
+    "romfs/nativeNX/arc/player/com/m/500/wst.arc": {
+      "sha256": "b762ea4b8062bceeb32bc9f5c298367816437912148e3fdb0a5219bc6a461845",
+      "replace": false,
+      "size": 74381
+    },
+    "romfs/nativeNX/arc/player/com/m/513/arm.arc": {
+      "sha256": "70dd8a0f68aa82d6e6fe7c886aaf6a9c814e4dd1192935f15ec5124361ab9cda",
+      "replace": false,
+      "size": 78286
+    },
+    "romfs/nativeNX/arc/player/com/m/513/body.arc": {
+      "sha256": "6b050b27bea39e71914af6472fa98cf0dc3ac8b166eb5240564924f7936593f5",
+      "replace": false,
+      "size": 95369
+    },
+    "romfs/nativeNX/arc/player/com/m/513/helm.arc": {
+      "sha256": "e901da7c806bde16fa7d2f0e4fe4e522183594fd2fa5b7a6d78fcddb195678be",
+      "replace": false,
+      "size": 73433
+    },
+    "romfs/nativeNX/arc/player/com/m/513/leg.arc": {
+      "sha256": "0618a3f97c292b7bb06486e367011bc21d310d43b9895a144171bcdf2384dcf9",
+      "replace": false,
+      "size": 83896
+    },
+    "romfs/nativeNX/arc/player/com/m/513/wst.arc": {
+      "sha256": "c0bf42ecb90129359092bcbd13c3fdc9a3ad017fef27b6fec11c9cf48012161a",
+      "replace": false,
+      "size": 72127
+    },
+    "romfs/nativeNX/arc/player/com/m/514/arm.arc": {
+      "sha256": "cebeccda02c61b959dc2aa1ad40ec102ebafd0168d1c9512e378ec272e0f0431",
+      "replace": false,
+      "size": 78509
+    },
+    "romfs/nativeNX/arc/player/com/m/514/body.arc": {
+      "sha256": "f5ef5c81bb2fc8eedc99573b9c18cc2d958dec64f2609a1299acedd0f55a6800",
+      "replace": false,
+      "size": 97831
+    },
+    "romfs/nativeNX/arc/player/com/m/514/helm.arc": {
+      "sha256": "5f0eaab59562cd66dc20a948395ec9f59f5903ecadc3c88ddbb4188f22f6cfa2",
+      "replace": false,
+      "size": 73530
+    },
+    "romfs/nativeNX/arc/player/com/m/514/leg.arc": {
+      "sha256": "18f086fc048e56cc6311251898230c2e74a1f7b855cf88a72ba187cb555e9108",
+      "replace": false,
+      "size": 74813
+    },
+    "romfs/nativeNX/arc/player/com/m/514/wst.arc": {
+      "sha256": "a60a3852f564ca99a7b040174100dab4a5624d7dd88737d5d47edc69e857b44f",
+      "replace": false,
+      "size": 76802
+    },
+    "romfs/nativeNX/arc/player/com/m/515/arm.arc": {
+      "sha256": "6f9b33968e8f1890e759d97f7023d2b35a903142ac057c6397fe083e4c70aa39",
+      "replace": false,
+      "size": 72827
+    },
+    "romfs/nativeNX/arc/player/com/m/515/body.arc": {
+      "sha256": "bef76cdd061c6fb7d2aa2ede46cbb26a9d2f67b372557182d7320757b3cbde88",
+      "replace": false,
+      "size": 90640
+    },
+    "romfs/nativeNX/arc/player/com/m/515/helm.arc": {
+      "sha256": "832fe331eaa5516874dba16a2c000ade0e4144581212578a29f42ae302540e15",
+      "replace": false,
+      "size": 68826
+    },
+    "romfs/nativeNX/arc/player/com/m/515/leg.arc": {
+      "sha256": "e93fda07aec8fac14ea3543c91dfd9010c4b4b73d9602cc067232037db9df335",
+      "replace": false,
+      "size": 78744
+    },
+    "romfs/nativeNX/arc/player/com/m/515/wst.arc": {
+      "sha256": "62b85198dd825f02ddeaf29908e15526bfa68172904156c9f6ee77f1105c53cf",
+      "replace": false,
+      "size": 70764
+    },
+    "romfs/nativeNX/arc/player/com/m/516/arm.arc": {
+      "sha256": "dddf821df6aa5a8eb5b715b2dc82183f441e09ec6976a67262396301f50b0704",
+      "replace": false,
+      "size": 73183
+    },
+    "romfs/nativeNX/arc/player/com/m/516/body.arc": {
+      "sha256": "70205d11a6a8684cb57381182961fde983f945b58d22149eaf5c1a867b822e19",
+      "replace": false,
+      "size": 86168
+    },
+    "romfs/nativeNX/arc/player/com/m/516/helm.arc": {
+      "sha256": "387554678b84b35de06a280263b9c1705f6642f6f58a25caa913cdabd7edefeb",
+      "replace": false,
+      "size": 68528
+    },
+    "romfs/nativeNX/arc/player/com/m/516/leg.arc": {
+      "sha256": "b6d7bf642250dce0498ef2e16dce107589463144db9aa5427e4ab510a89e9dce",
+      "replace": false,
+      "size": 81783
+    },
+    "romfs/nativeNX/arc/player/com/m/516/wst.arc": {
+      "sha256": "240ac178a9496178729833f69495817e7fba60877ef1b28a8affb6210ad7e6c6",
+      "replace": false,
+      "size": 71143
+    },
+    "romfs/nativeNX/arc/player/com/m/517/arm.arc": {
+      "sha256": "11df26e46e0b49fb2ad96a513305f33007413c10655b1e1d665800e9f7271e13",
+      "replace": false,
+      "size": 71178
+    },
+    "romfs/nativeNX/arc/player/com/m/517/body.arc": {
+      "sha256": "e2d1e8947745f900d282b79cd057d671d7c0a4be3fc68e43d754b15504eb9eb8",
+      "replace": false,
+      "size": 84423
+    },
+    "romfs/nativeNX/arc/player/com/m/517/helm.arc": {
+      "sha256": "f5e2ea695fdf24e35537bc3a30ef7dec00305813b1f87b57e5368a2a9c2820ce",
+      "replace": false,
+      "size": 67474
+    },
+    "romfs/nativeNX/arc/player/com/m/517/leg.arc": {
+      "sha256": "4beef3838d698b40b488f2d94aab417c59f54f63a4cc87bbc802436bb05e9d01",
+      "replace": false,
+      "size": 78072
+    },
+    "romfs/nativeNX/arc/player/com/m/517/wst.arc": {
+      "sha256": "5ce0d25739885c0811acfc6cf5c8e1c5e29a43ac395cab36a2fa31e3bcedda08",
+      "replace": false,
+      "size": 73123
+    },
+    "romfs/nativeNX/arc/player/com/m/518/arm.arc": {
+      "sha256": "ca4aab5a8c4ae4448d20fffceb67e4f4a55f59c0cbb7e941b38847c9129441c8",
+      "replace": false,
+      "size": 69736
+    },
+    "romfs/nativeNX/arc/player/com/m/518/body.arc": {
+      "sha256": "8084e2dcc60735ed2f8ef87a5777ece8664154e46e86b2b0e9692ebe6356dfb4",
+      "replace": false,
+      "size": 87024
+    },
+    "romfs/nativeNX/arc/player/com/m/518/helm.arc": {
+      "sha256": "8ac081fd9e357a361052282b0bfc058c234d4e894b556f639ddb21f1f30a6dbe",
+      "replace": false,
+      "size": 67389
+    },
+    "romfs/nativeNX/arc/player/com/m/518/leg.arc": {
+      "sha256": "83ed5245d0cc30845d4bc03d3c023d4ee6c3763db7ed6cf5e51937399f379213",
+      "replace": false,
+      "size": 76617
+    },
+    "romfs/nativeNX/arc/player/com/m/518/wst.arc": {
+      "sha256": "3a180b1c2cba22496fcf2a55144196aaf0d6d2149ca62511f2ca00d08604dc80",
+      "replace": false,
+      "size": 71792
+    },
+    "romfs/nativeNX/arc/player/com/m/519/arm.arc": {
+      "sha256": "cb395119e94ec87c66a815e356f72f3247127bcc36d77704fbf9f9378eb7d9e8",
+      "replace": false,
+      "size": 71391
+    },
+    "romfs/nativeNX/arc/player/com/m/519/body.arc": {
+      "sha256": "7da9b557affb4004b41d85a6a1a00d0048757d9dbfafabf82d3b14fe51cc583c",
+      "replace": false,
+      "size": 96167
+    },
+    "romfs/nativeNX/arc/player/com/m/519/helm.arc": {
+      "sha256": "3cd18fd8c29a5cd2b9f1cfe50a337c09f48f7558ba549f9ff05158e168469b0f",
+      "replace": false,
+      "size": 69708
+    },
+    "romfs/nativeNX/arc/player/com/m/519/leg.arc": {
+      "sha256": "da4eb5eceda7e7036adeceddbd2f2aae2e7d4a06eb89b619d9bc3b44761ee533",
+      "replace": false,
+      "size": 78791
+    },
+    "romfs/nativeNX/arc/player/com/m/519/wst.arc": {
+      "sha256": "b7738ccd38a811546cb330d9f493ac1cb3735314212044aac0d412db6f9af603",
+      "replace": false,
+      "size": 63672
+    },
+    "romfs/nativeNX/arc/player/com/m/520/arm.arc": {
+      "sha256": "55cae990004b7e2cd884100dfb095336e3fd3646380aba8a479dc43e0666e9ec",
+      "replace": false,
+      "size": 79120
+    },
+    "romfs/nativeNX/arc/player/com/m/520/body.arc": {
+      "sha256": "4928348f555a27afd3551d9e397ff7365acc8504f91af7d00f2e4d9891e6632e",
+      "replace": false,
+      "size": 89690
+    },
+    "romfs/nativeNX/arc/player/com/m/520/helm.arc": {
+      "sha256": "d3258e14599a2a68f2ee028e17f3c5df1c2ed3b9e1d3bc76a1e36478efe80dd3",
+      "replace": false,
+      "size": 71425
+    },
+    "romfs/nativeNX/arc/player/com/m/520/leg.arc": {
+      "sha256": "cc5cb9ec88d2e419517208a6b8807bb24a7586623193570b90f40bdb7e4d6ad9",
+      "replace": false,
+      "size": 80086
+    },
+    "romfs/nativeNX/arc/player/com/m/520/wst.arc": {
+      "sha256": "ff743950c3cf722e85e0480f4ece2067117c1f17fdb76068e0770764ee9885a9",
+      "replace": false,
+      "size": 73455
+    },
+    "romfs/nativeNX/arc/player/com/m/567/arm.arc": {
+      "sha256": "d65b814ef72612a4f9669a0d229f2d1b5d5c281ce6c45e489f05df8a48df242c",
+      "replace": false,
+      "size": 73208
+    },
+    "romfs/nativeNX/arc/player/com/m/567/body.arc": {
+      "sha256": "c96f26e8bd247679b2684ee2016142c63e4a7cb4d8cc410613fb8b37dcdf7697",
+      "replace": false,
+      "size": 84135
+    },
+    "romfs/nativeNX/arc/player/com/m/567/helm.arc": {
+      "sha256": "39a436e870dd1904f2e31890c20b2896ce7e0edb50eef2ad76e6e88e7b9e76c8",
+      "replace": false,
+      "size": 79309
+    },
+    "romfs/nativeNX/arc/player/com/m/567/leg.arc": {
+      "sha256": "fc61f29cad47b87827ac7a2048fe39a27d8d12f01a1f0665e5e42dbecd961330",
+      "replace": false,
+      "size": 77085
+    },
+    "romfs/nativeNX/arc/player/com/m/567/wst.arc": {
+      "sha256": "90e21cc1d663314de5e07b1bc594a8d52bd479a5ea8072bf7fbadad1d8767a5b",
+      "replace": false,
+      "size": 83618
+    },
+    "romfs/nativeNX/arc/player/com/m/571/arm.arc": {
+      "sha256": "3d31f77e2687f5dfb1ac09ef972de16b94206ba1d205c1b25e6cc23cef1b3a32",
+      "replace": false,
+      "size": 85268
+    },
+    "romfs/nativeNX/arc/player/com/m/571/body.arc": {
+      "sha256": "745590992e2b5c2afc91f7482511a2f15e806b40971e87d7a6c0aade6f9e32fb",
+      "replace": false,
+      "size": 100372
+    },
+    "romfs/nativeNX/arc/player/com/m/571/helm.arc": {
+      "sha256": "fadabf25fb3637a3892fcacfdac4fc447cf72a19e5f115c0119f840771f9b151",
+      "replace": false,
+      "size": 64640
+    },
+    "romfs/nativeNX/arc/player/com/m/571/leg.arc": {
+      "sha256": "04bc7422a1df43deb0d72e37674e6d47730a1564b8ce4cff10b7ceee687eb24e",
+      "replace": false,
+      "size": 92384
+    },
+    "romfs/nativeNX/arc/player/com/m/571/wst.arc": {
+      "sha256": "aa222da8a23ce6c390ee31c7878c495713f367919fc32b7761985cea09c3e7b1",
+      "replace": false,
+      "size": 84113
+    },
+    "romfs/nativeNX/arc/player/com/m/572/arm.arc": {
+      "sha256": "d1c75ce6626e80ff12d36791616029f5d12e946ccba4146815b717da82cb27bb",
+      "replace": false,
+      "size": 73102
+    },
+    "romfs/nativeNX/arc/player/com/m/572/body.arc": {
+      "sha256": "aad184e19cc28708ae659e56403b516a3bfcaca2fd5687c9003a7f2bd310f8ed",
+      "replace": false,
+      "size": 84246
+    },
+    "romfs/nativeNX/arc/player/com/m/572/helm.arc": {
+      "sha256": "c8ece30da867366830a8b7b5951e70783789fb74b283e6097586569b52b4553f",
+      "replace": false,
+      "size": 79405
+    },
+    "romfs/nativeNX/arc/player/com/m/572/leg.arc": {
+      "sha256": "feef6f7be3c878304dca9f20958ec3a8b7200c1257d06fd9b7bdb2691f82f523",
+      "replace": false,
+      "size": 77028
+    },
+    "romfs/nativeNX/arc/player/com/m/572/wst.arc": {
+      "sha256": "65628ac21e0193aed45fad23f991579ba56448ff59434a85edae6dd70c0a9224",
+      "replace": false,
+      "size": 83577
+    },
+    "romfs/nativeNX/arc/player/com/m/573/arm.arc": {
+      "sha256": "45e40a4da5d3c6204578dbcfd23231c1438ce98c05ed29807264a1fe32ef231e",
+      "replace": false,
+      "size": 85163
+    },
+    "romfs/nativeNX/arc/player/com/m/573/body.arc": {
+      "sha256": "b5162339132394c1936270dec559ec0f1ef2bf42e1b43db8e6edebebc19418e3",
+      "replace": false,
+      "size": 100402
+    },
+    "romfs/nativeNX/arc/player/com/m/573/helm.arc": {
+      "sha256": "0e66b183c63f0c2eeffd87ff2b8eac7b6b95e277059e438b9b3a5f8568ab848c",
+      "replace": false,
+      "size": 64611
+    },
+    "romfs/nativeNX/arc/player/com/m/573/leg.arc": {
+      "sha256": "266a9c5976efc52dd77750baab1480b5e84ca427cf2b0645806c98ab8365e63c",
+      "replace": false,
+      "size": 92393
+    },
+    "romfs/nativeNX/arc/player/com/m/573/wst.arc": {
+      "sha256": "74cc405a58d4c0b4a5f0c3feb0db612ce7abf65c3fb10a20504a8ba2e8f0e8d9",
+      "replace": false,
+      "size": 84018
+    },
+    "romfs/nativeNX/arc/stage/m40d/a00.arc": {
+      "sha256": "16158565c41320c8672fde1b8075ab07688f0a2ae4ce4a0a698dbe9624569001",
+      "replace": true,
+      "size": 2310026
+    },
+    "romfs/nativeNX/arc/stage/m40d/a01.arc": {
+      "sha256": "bcba0d9451a8563bc7e0a18bbfa60c7124198599f81300865c68c80a78f40b87",
+      "replace": true,
+      "size": 2303151
+    },
+    "romfs/nativeNX/arc/stage/m40d/a02.arc": {
+      "sha256": "52a514275ea4227e09c51f514a8e20eed89c6f4accea2c3ebb6689d5633b100a",
+      "replace": true,
+      "size": 1921078
+    },
+    "romfs/nativeNX/arc/stage/m40d/a03.arc": {
+      "sha256": "b05efdf04bea97ae99fc0f2391776e99a40219d35035ca00d2b8488e74c67730",
+      "replace": true,
+      "size": 2187099
+    },
+    "romfs/nativeNX/arc/stage/m40d/a04.arc": {
+      "sha256": "ca6a119539ebe0fc85ff47d12e16e775163b5579026ca1419ab0bb56f3ce9a93",
+      "replace": true,
+      "size": 2228929
+    },
+    "romfs/nativeNX/arc/stage/m40d/a05.arc": {
+      "sha256": "107786c5a9d77d1eb056b67125653895e1e82b92125e2abb55aaca4c15bb7368",
+      "replace": true,
+      "size": 1722695
+    },
+    "romfs/nativeNX/arc/stage/m40d/a06.arc": {
+      "sha256": "531c8ef4b49122b4cfbfb3724c6b6f596764abf77cd310a5bace4a68838fd111",
+      "replace": true,
+      "size": 2532123
+    },
+    "romfs/nativeNX/arc/stage/m40d/a07.arc": {
+      "sha256": "b24b9142bbcb925a3249245e4cbf0e0e5afcb38326e1321b09dc7e462e770fa1",
+      "replace": true,
+      "size": 2645843
+    },
+    "romfs/nativeNX/arc/stage/m40d/a08.arc": {
+      "sha256": "4bbbc5bf496f99beb70aed7c0fc00a0649836eec4f6726c092ad30078220fa97",
+      "replace": true,
+      "size": 2611857
+    },
+    "romfs/nativeNX/arc/stage/m40d/a09.arc": {
+      "sha256": "ff5a41396c70f7f91207e7cdc7b04779b74a50c983034d8180cb4b4934fbffe4",
+      "replace": true,
+      "size": 2270972
+    },
+    "romfs/nativeNX/arc/stage/m40d/a10.arc": {
+      "sha256": "c3f0fabaeee6a8153d500f1d9f21d66415b8778b31c6531d1730bb24b637c45e",
+      "replace": true,
+      "size": 2822823
+    },
+    "romfs/nativeNX/arc/stage/m40d/a11.arc": {
+      "sha256": "375f7b10330fddeeada0402a3d00db204f93ebf2935e57a74f06fcd68735006a",
+      "replace": true,
+      "size": 2476239
+    },
+    "romfs/nativeNX/arc/weapon/w01/065.arc": {
+      "sha256": "9c0e8d3da0a2ed27eb0e6ce92ce5cae51c35694b086490a6e7b4cec4bc9fee7c",
+      "replace": false,
+      "size": 87870
+    },
+    "romfs/nativeNX/arc/weapon/w01/067.arc": {
+      "sha256": "7416c836e0d7d9b13a1d39619fe39fe4c68a9fd5ffdd7dd17c4e483700be9b4f",
+      "replace": false,
+      "size": 85829
+    },
+    "romfs/nativeNX/arc/weapon/w02/060.arc": {
+      "sha256": "09d47376826abef41a48f5d6480479d98a36d8d1663853931b87435229437918",
+      "replace": false,
+      "size": 90607
+    },
+    "romfs/nativeNX/arc/weapon/w02/064.arc": {
+      "sha256": "226c6e2585dc53d55675611628c800c37ace9cdd3af23305a1f557be26ba7cdd",
+      "replace": false,
+      "size": 90200
+    },
+    "romfs/nativeNX/arc/weapon/w04/029.arc": {
+      "sha256": "97b32fdbaba97e9b4429434ef5477e040fe000825e5d93af39955d84e17a39b1",
+      "replace": false,
+      "size": 73128
+    },
+    "romfs/nativeNX/arc/weapon/w04/030.arc": {
+      "sha256": "0bce7fa3a157bce7423987d809d740610af3c3fa42ee5707acbc015cc2f5a85b",
+      "replace": false,
+      "size": 72795
+    },
+    "romfs/nativeNX/arc/weapon/w08/048.arc": {
+      "sha256": "4ea02b55fadd72efcc955702e15440a7d01c3b14bec3333416717e5bf4b8930a",
+      "replace": false,
+      "size": 79471
+    },
+    "romfs/nativeNX/arc/weapon/w08/050.arc": {
+      "sha256": "f9424d570d73b98dd48e4ddb9596d815cc3614e4b58312ea0d1d42b56ecf9283",
+      "replace": false,
+      "size": 80818
+    },
+    "romfs/nativeNX/arc/weapon/w09/051.arc": {
+      "sha256": "7df93c3e17cda1560179f6151a4ac4fbffb629ed73e4c6dd1310b97a7d83fb20",
+      "replace": false,
+      "size": 82650
+    },
+    "romfs/nativeNX/arc/weapon/w09/052.arc": {
+      "sha256": "74d5278c5cae5de3f5adf2fe4a81dd78874267264caf4005521bd51aa53d82a1",
+      "replace": false,
+      "size": 86888
+    },
+    "romfs/nativeNX/arc/weapon/w10/046.arc": {
+      "sha256": "59997bdbe718e844bc712b988b5a22d0ba34ca6a3d233b0a8387acda34811ade",
+      "replace": false,
+      "size": 78661
+    },
+    "romfs/nativeNX/arc/weapon/w10/047.arc": {
+      "sha256": "f022aa57b3bbebfaf6df6f2a77445c67dedc85ec11bee5342d5964f0872ab423",
+      "replace": false,
+      "size": 82702
+    },
+    "romfs/nativeNX/arc/weapon/w12/041.arc": {
+      "sha256": "e3726d9c4514a5b6f4c603432293a138a1769bc196b239406face83f1e5fe495",
+      "replace": false,
+      "size": 89280
+    },
+    "romfs/nativeNX/arc/weapon/w12/043.arc": {
+      "sha256": "dd62631c6006d967b77e20da1dedf6c1c85b6f7cad1a5497743ef5ed15146646",
+      "replace": false,
+      "size": 74479
+    },
+    "romfs/nativeNX/chS/quest/questData/questData_0000751_chS.gmd": {
+      "sha256": "a8c811b1b44fbdd6b35bcc40ce30bb096202bf8a8a364ad5c17ec0c8ad9bc057",
+      "replace": false,
+      "size": 247
+    },
+    "romfs/nativeNX/chS/quest/questData/questData_0000752_chS.gmd": {
+      "sha256": "9261d0397148ef073c5304acce56094350822f72129316f1aa7ac6d8fcd2d53b",
+      "replace": false,
+      "size": 270
+    },
+    "romfs/nativeNX/chS/quest/questData/questData_0000753_chS.gmd": {
+      "sha256": "a931508803d8d47714065d3e2baa31f7d6c970f58ef2f82020350b287e6dc526",
+      "replace": false,
+      "size": 286
+    },
+    "romfs/nativeNX/chS/quest/questData/questData_0000754_chS.gmd": {
+      "sha256": "1fa9046f24cfc30ea39af3662ddc1e2ba39748e3fdd982aa679881d9825dc377",
+      "replace": false,
+      "size": 269
+    },
+    "romfs/nativeNX/chS/quest/questData/questData_0000851_chS.gmd": {
+      "sha256": "a09a9e37c422c397bf4084167167f6ac50b0389ccd37fbbf6a172195caf214ad",
+      "replace": false,
+      "size": 253
+    },
+    "romfs/nativeNX/chS/quest/questData/questData_0000852_chS.gmd": {
+      "sha256": "122873b19b1d0e56240c7889112463cf11504615ba0fec014fa569a170656647",
+      "replace": false,
+      "size": 211
+    },
+    "romfs/nativeNX/chS/quest/questData/questData_0000853_chS.gmd": {
+      "sha256": "4c13611d1559388b573f8844780544746333b332afa86d3a3872454066bcd446",
+      "replace": false,
+      "size": 245
+    },
+    "romfs/nativeNX/chS/quest/questData/questData_0000854_chS.gmd": {
+      "sha256": "f6350fe735ebc8ddfff304b93ae07007764fdeaef9796953439cc0113b7a554c",
+      "replace": false,
+      "size": 248
+    },
+    "romfs/nativeNX/chS/quest/questData/questData_0000855_chS.gmd": {
+      "sha256": "635859088ae9f0c5c16f145dafbb93c88b9f58cab161165e2b7b5b9c9fe34fae",
+      "replace": false,
+      "size": 407
+    },
+    "romfs/nativeNX/chS/quest/questData/questData_0001086_chS.gmd": {
+      "sha256": "690c19d4a6f7605147ed292d11d419857d510d33aabdaab2987df2f004ad3910",
+      "replace": false,
+      "size": 261
+    },
+    "romfs/nativeNX/chS/quest/questData/questData_0001087_chS.gmd": {
+      "sha256": "fb3b99ea4ef4c115278c093974a6cd67e572eefb4c1090e8efd82dd5fea3e255",
+      "replace": false,
+      "size": 275
+    },
+    "romfs/nativeNX/chS/quest/questData/questData_0001088_chS.gmd": {
+      "sha256": "e6a42a603b0a57239a65aa845416bfe9ff5635ab8250b5bddb2f1e209a923733",
+      "replace": false,
+      "size": 346
+    },
+    "romfs/nativeNX/chS/quest/questData/questData_0010461_chS.gmd": {
+      "sha256": "a8c811b1b44fbdd6b35bcc40ce30bb096202bf8a8a364ad5c17ec0c8ad9bc057",
+      "replace": false,
+      "size": 247
+    },
+    "romfs/nativeNX/chS/quest/questData/questData_0010462_chS.gmd": {
+      "sha256": "9261d0397148ef073c5304acce56094350822f72129316f1aa7ac6d8fcd2d53b",
+      "replace": false,
+      "size": 270
+    },
+    "romfs/nativeNX/chS/quest/questData/questData_0010463_chS.gmd": {
+      "sha256": "a931508803d8d47714065d3e2baa31f7d6c970f58ef2f82020350b287e6dc526",
+      "replace": false,
+      "size": 286
+    },
+    "romfs/nativeNX/chS/quest/questData/questData_0010464_chS.gmd": {
+      "sha256": "1fa9046f24cfc30ea39af3662ddc1e2ba39748e3fdd982aa679881d9825dc377",
+      "replace": false,
+      "size": 269
+    },
+    "romfs/nativeNX/chS/quest/questData/questData_0010561_chS.gmd": {
+      "sha256": "a09a9e37c422c397bf4084167167f6ac50b0389ccd37fbbf6a172195caf214ad",
+      "replace": false,
+      "size": 253
+    },
+    "romfs/nativeNX/chS/quest/questData/questData_0010562_chS.gmd": {
+      "sha256": "122873b19b1d0e56240c7889112463cf11504615ba0fec014fa569a170656647",
+      "replace": false,
+      "size": 211
+    },
+    "romfs/nativeNX/chS/quest/questData/questData_0010563_chS.gmd": {
+      "sha256": "4c13611d1559388b573f8844780544746333b332afa86d3a3872454066bcd446",
+      "replace": false,
+      "size": 245
+    },
+    "romfs/nativeNX/chS/quest/questData/questData_0010564_chS.gmd": {
+      "sha256": "f6350fe735ebc8ddfff304b93ae07007764fdeaef9796953439cc0113b7a554c",
+      "replace": false,
+      "size": 248
+    },
+    "romfs/nativeNX/chS/quest/questData/questData_0010686_chS.gmd": {
+      "sha256": "690c19d4a6f7605147ed292d11d419857d510d33aabdaab2987df2f004ad3910",
+      "replace": false,
+      "size": 261
+    },
+    "romfs/nativeNX/chS/quest/questData/questData_0010687_chS.gmd": {
+      "sha256": "fb3b99ea4ef4c115278c093974a6cd67e572eefb4c1090e8efd82dd5fea3e255",
+      "replace": false,
+      "size": 275
+    },
+    "romfs/nativeNX/chS/quest/questData/questData_0010688_chS.gmd": {
+      "sha256": "635859088ae9f0c5c16f145dafbb93c88b9f58cab161165e2b7b5b9c9fe34fae",
+      "replace": false,
+      "size": 407
+    },
+    "romfs/nativeNX/chS/quest/questData/questData_0010786_chS.gmd": {
+      "sha256": "e6a42a603b0a57239a65aa845416bfe9ff5635ab8250b5bddb2f1e209a923733",
+      "replace": false,
+      "size": 346
+    },
+    "romfs/nativeNX/chS/quest/questData/questData_0011165_chS.gmd": {
+      "sha256": "a8c811b1b44fbdd6b35bcc40ce30bb096202bf8a8a364ad5c17ec0c8ad9bc057",
+      "replace": false,
+      "size": 247
+    },
+    "romfs/nativeNX/chS/quest/questData/questData_0011166_chS.gmd": {
+      "sha256": "9261d0397148ef073c5304acce56094350822f72129316f1aa7ac6d8fcd2d53b",
+      "replace": false,
+      "size": 270
+    },
+    "romfs/nativeNX/chT/quest/questData/questData_0000751_chT.gmd": {
+      "sha256": "0bb99f8b2f4369591425420b3d1ed831aeddba0d395fff01f6c0ccb2a24b735d",
+      "replace": false,
+      "size": 239
+    },
+    "romfs/nativeNX/chT/quest/questData/questData_0000752_chT.gmd": {
+      "sha256": "ec731413668830de79c59b5d6fd2d7220dcaa18aa00f23959324f17575452e75",
+      "replace": false,
+      "size": 262
+    },
+    "romfs/nativeNX/chT/quest/questData/questData_0000753_chT.gmd": {
+      "sha256": "d9b75b9428d6cd9e425b2a0151531516eef4f292543a4f3a734744634b715236",
+      "replace": false,
+      "size": 278
+    },
+    "romfs/nativeNX/chT/quest/questData/questData_0000754_chT.gmd": {
+      "sha256": "e698ffb25d8b2ee7deada8523d1ea4fc0a3904b0a8c42c76720cdff2ff52440d",
+      "replace": false,
+      "size": 261
+    },
+    "romfs/nativeNX/chT/quest/questData/questData_0000851_chT.gmd": {
+      "sha256": "344f69533219d5586f28bc126da7a3274b3b88718c74621bf89380c5d64b2909",
+      "replace": false,
+      "size": 253
+    },
+    "romfs/nativeNX/chT/quest/questData/questData_0000852_chT.gmd": {
+      "sha256": "501c8b5a4d3cc221581ef8fc77422f9215e493ad356dff4eabd3ca84bf4e54a4",
+      "replace": false,
+      "size": 203
+    },
+    "romfs/nativeNX/chT/quest/questData/questData_0000853_chT.gmd": {
+      "sha256": "1cbf3b85abf970208ea84f2c1330fe31771e350f9402869503d6296f480d7b15",
+      "replace": false,
+      "size": 237
+    },
+    "romfs/nativeNX/chT/quest/questData/questData_0000854_chT.gmd": {
+      "sha256": "688655cd1de508c195fe0c0b3cff025ac09034447eed72d47ed76405e63cd94e",
+      "replace": false,
+      "size": 240
+    },
+    "romfs/nativeNX/chT/quest/questData/questData_0000855_chT.gmd": {
+      "sha256": "bb6135f2587bfddedc470c1cdb535de56095f7f80d268d6139dfd56b16e702dc",
+      "replace": false,
+      "size": 398
+    },
+    "romfs/nativeNX/chT/quest/questData/questData_0001086_chT.gmd": {
+      "sha256": "ddd2d674fb1cc58e2a466835974cac8e6b7fd715abe199eceedb25398e9b73d0",
+      "replace": false,
+      "size": 253
+    },
+    "romfs/nativeNX/chT/quest/questData/questData_0001087_chT.gmd": {
+      "sha256": "9c5a3a33e61665e95da639418878d7a369904627ae5cba41d9c6902fda795c20",
+      "replace": false,
+      "size": 267
+    },
+    "romfs/nativeNX/chT/quest/questData/questData_0001088_chT.gmd": {
+      "sha256": "51ca7bfb9880231ffd57a65f75e0d3d9114b48e00ddd19aa61668c19b39a7aa8",
+      "replace": false,
+      "size": 338
+    },
+    "romfs/nativeNX/chT/quest/questData/questData_0010461_chT.gmd": {
+      "sha256": "0bb99f8b2f4369591425420b3d1ed831aeddba0d395fff01f6c0ccb2a24b735d",
+      "replace": false,
+      "size": 239
+    },
+    "romfs/nativeNX/chT/quest/questData/questData_0010462_chT.gmd": {
+      "sha256": "ec731413668830de79c59b5d6fd2d7220dcaa18aa00f23959324f17575452e75",
+      "replace": false,
+      "size": 262
+    },
+    "romfs/nativeNX/chT/quest/questData/questData_0010463_chT.gmd": {
+      "sha256": "d9b75b9428d6cd9e425b2a0151531516eef4f292543a4f3a734744634b715236",
+      "replace": false,
+      "size": 278
+    },
+    "romfs/nativeNX/chT/quest/questData/questData_0010464_chT.gmd": {
+      "sha256": "e698ffb25d8b2ee7deada8523d1ea4fc0a3904b0a8c42c76720cdff2ff52440d",
+      "replace": false,
+      "size": 261
+    },
+    "romfs/nativeNX/chT/quest/questData/questData_0010561_chT.gmd": {
+      "sha256": "344f69533219d5586f28bc126da7a3274b3b88718c74621bf89380c5d64b2909",
+      "replace": false,
+      "size": 253
+    },
+    "romfs/nativeNX/chT/quest/questData/questData_0010562_chT.gmd": {
+      "sha256": "501c8b5a4d3cc221581ef8fc77422f9215e493ad356dff4eabd3ca84bf4e54a4",
+      "replace": false,
+      "size": 203
+    },
+    "romfs/nativeNX/chT/quest/questData/questData_0010563_chT.gmd": {
+      "sha256": "1cbf3b85abf970208ea84f2c1330fe31771e350f9402869503d6296f480d7b15",
+      "replace": false,
+      "size": 237
+    },
+    "romfs/nativeNX/chT/quest/questData/questData_0010564_chT.gmd": {
+      "sha256": "688655cd1de508c195fe0c0b3cff025ac09034447eed72d47ed76405e63cd94e",
+      "replace": false,
+      "size": 240
+    },
+    "romfs/nativeNX/chT/quest/questData/questData_0010686_chT.gmd": {
+      "sha256": "ddd2d674fb1cc58e2a466835974cac8e6b7fd715abe199eceedb25398e9b73d0",
+      "replace": false,
+      "size": 253
+    },
+    "romfs/nativeNX/chT/quest/questData/questData_0010687_chT.gmd": {
+      "sha256": "9c5a3a33e61665e95da639418878d7a369904627ae5cba41d9c6902fda795c20",
+      "replace": false,
+      "size": 267
+    },
+    "romfs/nativeNX/chT/quest/questData/questData_0010688_chT.gmd": {
+      "sha256": "bb6135f2587bfddedc470c1cdb535de56095f7f80d268d6139dfd56b16e702dc",
+      "replace": false,
+      "size": 398
+    },
+    "romfs/nativeNX/chT/quest/questData/questData_0010786_chT.gmd": {
+      "sha256": "51ca7bfb9880231ffd57a65f75e0d3d9114b48e00ddd19aa61668c19b39a7aa8",
+      "replace": false,
+      "size": 338
+    },
+    "romfs/nativeNX/chT/quest/questData/questData_0011165_chT.gmd": {
+      "sha256": "0bb99f8b2f4369591425420b3d1ed831aeddba0d395fff01f6c0ccb2a24b735d",
+      "replace": false,
+      "size": 239
+    },
+    "romfs/nativeNX/chT/quest/questData/questData_0011166_chT.gmd": {
+      "sha256": "ec731413668830de79c59b5d6fd2d7220dcaa18aa00f23959324f17575452e75",
+      "replace": false,
+      "size": 262
+    },
+    "romfs/nativeNX/eng/quest/questData/questData_0000751_eng.gmd": {
+      "sha256": "7fefd7fb9c7480ae5fffb1602f3ccea87dffd69c881e7c83c34ac01e6e93b2a5",
+      "replace": false,
+      "size": 297
+    },
+    "romfs/nativeNX/eng/quest/questData/questData_0000752_eng.gmd": {
+      "sha256": "033365099ed273b6e8550c3fa0aec63dc10c1641bb23c96605d55cb3ddd071af",
+      "replace": false,
+      "size": 302
+    },
+    "romfs/nativeNX/eng/quest/questData/questData_0000753_eng.gmd": {
+      "sha256": "5dc9c5aaf74e285fd8c51ea818e273d47e095c95938a81ab0ff5ba303ec57655",
+      "replace": false,
+      "size": 282
+    },
+    "romfs/nativeNX/eng/quest/questData/questData_0000754_eng.gmd": {
+      "sha256": "748355981c75725b67a5fed3318487c7a9d2158adb914d20cf34b7b5579bb6a7",
+      "replace": false,
+      "size": 267
+    },
+    "romfs/nativeNX/eng/quest/questData/questData_0000851_eng.gmd": {
+      "sha256": "d12139ec5ceb8b2e58d5d04146792d768f0eded4ac8a76eeed89a1b39bc0e1b3",
+      "replace": false,
+      "size": 302
+    },
+    "romfs/nativeNX/eng/quest/questData/questData_0000852_eng.gmd": {
+      "sha256": "f5e6d83004bdaaded04beb4cda23c1f1561eb913f1afdda7fced2f6418e1ed05",
+      "replace": false,
+      "size": 302
+    },
+    "romfs/nativeNX/eng/quest/questData/questData_0000853_eng.gmd": {
+      "sha256": "1961f47828800d5a7840c0b343be7f8a55e3761e5dc8a364bfcd70668e52be13",
+      "replace": false,
+      "size": 305
+    },
+    "romfs/nativeNX/eng/quest/questData/questData_0000854_eng.gmd": {
+      "sha256": "f67ccf144951ae5a9b10376071b0cd636fea71aa438007c4377ddffb337eeee0",
+      "replace": false,
+      "size": 336
+    },
+    "romfs/nativeNX/eng/quest/questData/questData_0000855_eng.gmd": {
+      "sha256": "960e2954e59f7e8645220e2a9ddd4c0c862802038ffc2dc1f4d22693a8534eb4",
+      "replace": false,
+      "size": 377
+    },
+    "romfs/nativeNX/eng/quest/questData/questData_0001086_eng.gmd": {
+      "sha256": "00b44f35a871fc2cbb9aa0684b14f303c790a9b71fa62bab260c078a8e74ed74",
+      "replace": false,
+      "size": 255
+    },
+    "romfs/nativeNX/eng/quest/questData/questData_0001087_eng.gmd": {
+      "sha256": "6c989531a99348eb3031f0065310e4f0e48e7f9de243bd65dbab20e80ee0cd69",
+      "replace": false,
+      "size": 273
+    },
+    "romfs/nativeNX/eng/quest/questData/questData_0001088_eng.gmd": {
+      "sha256": "c23fb16cbce1a3fa354e39c1f7bd7f469af0bf1136314a4000e9c6239c729d52",
+      "replace": false,
+      "size": 371
+    },
+    "romfs/nativeNX/eng/quest/questData/questData_0010461_eng.gmd": {
+      "sha256": "7fefd7fb9c7480ae5fffb1602f3ccea87dffd69c881e7c83c34ac01e6e93b2a5",
+      "replace": false,
+      "size": 297
+    },
+    "romfs/nativeNX/eng/quest/questData/questData_0010462_eng.gmd": {
+      "sha256": "033365099ed273b6e8550c3fa0aec63dc10c1641bb23c96605d55cb3ddd071af",
+      "replace": false,
+      "size": 302
+    },
+    "romfs/nativeNX/eng/quest/questData/questData_0010463_eng.gmd": {
+      "sha256": "5dc9c5aaf74e285fd8c51ea818e273d47e095c95938a81ab0ff5ba303ec57655",
+      "replace": false,
+      "size": 282
+    },
+    "romfs/nativeNX/eng/quest/questData/questData_0010464_eng.gmd": {
+      "sha256": "e6740809a8ba952222efe975f09c4b3922f1c41c9a256593309cca7b0919a31f",
+      "replace": false,
+      "size": 265
+    },
+    "romfs/nativeNX/eng/quest/questData/questData_0010561_eng.gmd": {
+      "sha256": "d12139ec5ceb8b2e58d5d04146792d768f0eded4ac8a76eeed89a1b39bc0e1b3",
+      "replace": false,
+      "size": 302
+    },
+    "romfs/nativeNX/eng/quest/questData/questData_0010562_eng.gmd": {
+      "sha256": "f5e6d83004bdaaded04beb4cda23c1f1561eb913f1afdda7fced2f6418e1ed05",
+      "replace": false,
+      "size": 302
+    },
+    "romfs/nativeNX/eng/quest/questData/questData_0010563_eng.gmd": {
+      "sha256": "ff86982f134f9a3fbf57839852b3cff01c54fdbdbe27e8b6079bfc2b980fecc7",
+      "replace": false,
+      "size": 298
+    },
+    "romfs/nativeNX/eng/quest/questData/questData_0010564_eng.gmd": {
+      "sha256": "f67ccf144951ae5a9b10376071b0cd636fea71aa438007c4377ddffb337eeee0",
+      "replace": false,
+      "size": 336
+    },
+    "romfs/nativeNX/eng/quest/questData/questData_0010686_eng.gmd": {
+      "sha256": "00b44f35a871fc2cbb9aa0684b14f303c790a9b71fa62bab260c078a8e74ed74",
+      "replace": false,
+      "size": 255
+    },
+    "romfs/nativeNX/eng/quest/questData/questData_0010687_eng.gmd": {
+      "sha256": "1dbc4af1050542c66d50ff3f982a415b685d86ff8e41eeeda6bcbc6e1cc5e67e",
+      "replace": false,
+      "size": 274
+    },
+    "romfs/nativeNX/eng/quest/questData/questData_0010688_eng.gmd": {
+      "sha256": "0624df54395b82fc0447581e7473686b8247fe37b4fb579109a1710336886957",
+      "replace": false,
+      "size": 365
+    },
+    "romfs/nativeNX/eng/quest/questData/questData_0010786_eng.gmd": {
+      "sha256": "e49e7246cacc35efc766957cfb4ce5cde7548612b3075b9233cc3de6cad763b7",
+      "replace": false,
+      "size": 365
+    },
+    "romfs/nativeNX/eng/quest/questData/questData_0011165_eng.gmd": {
+      "sha256": "10e51b2e758e43b09de1f0833bc3d7bcdd952f341c20331f3f402aef0090d2fa",
+      "replace": false,
+      "size": 302
+    },
+    "romfs/nativeNX/eng/quest/questData/questData_0011166_eng.gmd": {
+      "sha256": "20aabffd5b8e915d89fc87a34028ef47a6e0c954a1cd49e7b34c26c0ee4d35bf",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/fre/quest/questData/questData_0000751_fre.gmd": {
+      "sha256": "d45c63aedb532cb09a4d409b279158caab82dbea8c44286dfff24a5cc9f61aee",
+      "replace": false,
+      "size": 241
+    },
+    "romfs/nativeNX/fre/quest/questData/questData_0000752_fre.gmd": {
+      "sha256": "7a9b33ea14d0157e474499302f65b3f5b938b4a684f2498a7aa75bfd604f5060",
+      "replace": false,
+      "size": 281
+    },
+    "romfs/nativeNX/fre/quest/questData/questData_0000753_fre.gmd": {
+      "sha256": "679535a2b659581396026c80bce2f968bec5251d36af96eece554b0932b0756b",
+      "replace": false,
+      "size": 279
+    },
+    "romfs/nativeNX/fre/quest/questData/questData_0000754_fre.gmd": {
+      "sha256": "108bab5bc773c87291699587a7153db83d50c5b9a0b6f23e80ee9be45e04587b",
+      "replace": false,
+      "size": 262
+    },
+    "romfs/nativeNX/fre/quest/questData/questData_0000851_fre.gmd": {
+      "sha256": "ba6579bcedd6a71f71473579339ad971814963341fd5561f686386c5ae419bba",
+      "replace": false,
+      "size": 240
+    },
+    "romfs/nativeNX/fre/quest/questData/questData_0000852_fre.gmd": {
+      "sha256": "c4d30f4e6fee19ba862e527e0c2062fedfa9c76772654300380652814b52da1b",
+      "replace": false,
+      "size": 209
+    },
+    "romfs/nativeNX/fre/quest/questData/questData_0000853_fre.gmd": {
+      "sha256": "5adddf4ad046ce64f59a7de9b2a09fff71987ccabc1ed8887616912246cb060a",
+      "replace": false,
+      "size": 264
+    },
+    "romfs/nativeNX/fre/quest/questData/questData_0000854_fre.gmd": {
+      "sha256": "7b1464ed371f4ad84f2144e5e1febf31de054f8deb1a66bcf071cf83f0482a56",
+      "replace": false,
+      "size": 279
+    },
+    "romfs/nativeNX/fre/quest/questData/questData_0000855_fre.gmd": {
+      "sha256": "af6f67a7a039aa6817ae4be9c01e9e1141a534dc965b8fe95bd5136b71207158",
+      "replace": false,
+      "size": 426
+    },
+    "romfs/nativeNX/fre/quest/questData/questData_0001086_fre.gmd": {
+      "sha256": "5828508eb970dba736c4b04fa47c589b60e528f8cfea15b70f250af242018558",
+      "replace": false,
+      "size": 254
+    },
+    "romfs/nativeNX/fre/quest/questData/questData_0001087_fre.gmd": {
+      "sha256": "202fa21f81118ac6a784da666271551d23c6542322fc7aec796cccef10daaa56",
+      "replace": false,
+      "size": 268
+    },
+    "romfs/nativeNX/fre/quest/questData/questData_0001088_fre.gmd": {
+      "sha256": "457dbf31179900a49bc426b4a0df3288bcf7bf8c4c47f4d7edd970bcf8549375",
+      "replace": false,
+      "size": 332
+    },
+    "romfs/nativeNX/fre/quest/questData/questData_0010461_fre.gmd": {
+      "sha256": "d45c63aedb532cb09a4d409b279158caab82dbea8c44286dfff24a5cc9f61aee",
+      "replace": false,
+      "size": 241
+    },
+    "romfs/nativeNX/fre/quest/questData/questData_0010462_fre.gmd": {
+      "sha256": "7a9b33ea14d0157e474499302f65b3f5b938b4a684f2498a7aa75bfd604f5060",
+      "replace": false,
+      "size": 281
+    },
+    "romfs/nativeNX/fre/quest/questData/questData_0010463_fre.gmd": {
+      "sha256": "679535a2b659581396026c80bce2f968bec5251d36af96eece554b0932b0756b",
+      "replace": false,
+      "size": 279
+    },
+    "romfs/nativeNX/fre/quest/questData/questData_0010464_fre.gmd": {
+      "sha256": "108bab5bc773c87291699587a7153db83d50c5b9a0b6f23e80ee9be45e04587b",
+      "replace": false,
+      "size": 262
+    },
+    "romfs/nativeNX/fre/quest/questData/questData_0010561_fre.gmd": {
+      "sha256": "ba6579bcedd6a71f71473579339ad971814963341fd5561f686386c5ae419bba",
+      "replace": false,
+      "size": 240
+    },
+    "romfs/nativeNX/fre/quest/questData/questData_0010562_fre.gmd": {
+      "sha256": "c4d30f4e6fee19ba862e527e0c2062fedfa9c76772654300380652814b52da1b",
+      "replace": false,
+      "size": 209
+    },
+    "romfs/nativeNX/fre/quest/questData/questData_0010563_fre.gmd": {
+      "sha256": "5adddf4ad046ce64f59a7de9b2a09fff71987ccabc1ed8887616912246cb060a",
+      "replace": false,
+      "size": 264
+    },
+    "romfs/nativeNX/fre/quest/questData/questData_0010564_fre.gmd": {
+      "sha256": "7b1464ed371f4ad84f2144e5e1febf31de054f8deb1a66bcf071cf83f0482a56",
+      "replace": false,
+      "size": 279
+    },
+    "romfs/nativeNX/fre/quest/questData/questData_0010686_fre.gmd": {
+      "sha256": "5828508eb970dba736c4b04fa47c589b60e528f8cfea15b70f250af242018558",
+      "replace": false,
+      "size": 254
+    },
+    "romfs/nativeNX/fre/quest/questData/questData_0010687_fre.gmd": {
+      "sha256": "202fa21f81118ac6a784da666271551d23c6542322fc7aec796cccef10daaa56",
+      "replace": false,
+      "size": 268
+    },
+    "romfs/nativeNX/fre/quest/questData/questData_0010688_fre.gmd": {
+      "sha256": "af6f67a7a039aa6817ae4be9c01e9e1141a534dc965b8fe95bd5136b71207158",
+      "replace": false,
+      "size": 426
+    },
+    "romfs/nativeNX/fre/quest/questData/questData_0010786_fre.gmd": {
+      "sha256": "457dbf31179900a49bc426b4a0df3288bcf7bf8c4c47f4d7edd970bcf8549375",
+      "replace": false,
+      "size": 332
+    },
+    "romfs/nativeNX/fre/quest/questData/questData_0011165_fre.gmd": {
+      "sha256": "d45c63aedb532cb09a4d409b279158caab82dbea8c44286dfff24a5cc9f61aee",
+      "replace": false,
+      "size": 241
+    },
+    "romfs/nativeNX/fre/quest/questData/questData_0011166_fre.gmd": {
+      "sha256": "7a9b33ea14d0157e474499302f65b3f5b938b4a684f2498a7aa75bfd604f5060",
+      "replace": false,
+      "size": 281
+    },
+    "romfs/nativeNX/ger/quest/questData/questData_0000751_ger.gmd": {
+      "sha256": "157643e91a413a61451e1a87ac31fa3c60aaf66c0bd6951107f53ea34b6a9271",
+      "replace": false,
+      "size": 251
+    },
+    "romfs/nativeNX/ger/quest/questData/questData_0000752_ger.gmd": {
+      "sha256": "8d6214e1d15636e92863efee8633f3bc53241628fa876fe0b6fe1e4106341a9f",
+      "replace": false,
+      "size": 297
+    },
+    "romfs/nativeNX/ger/quest/questData/questData_0000753_ger.gmd": {
+      "sha256": "9aeb978c0fb657cba02af31ee91b78a38b8270745f8bb94b5b11917db0feb680",
+      "replace": false,
+      "size": 291
+    },
+    "romfs/nativeNX/ger/quest/questData/questData_0000754_ger.gmd": {
+      "sha256": "b1347e9a3c51a5021720e02b2aeca3b109659b3948e485834554fca95382ccb6",
+      "replace": false,
+      "size": 274
+    },
+    "romfs/nativeNX/ger/quest/questData/questData_0000851_ger.gmd": {
+      "sha256": "6ecb3dd1389a50865308cf02e0f00865f9eaf35a0dd7bbc88818f6088891ff60",
+      "replace": false,
+      "size": 263
+    },
+    "romfs/nativeNX/ger/quest/questData/questData_0000852_ger.gmd": {
+      "sha256": "fab003cf5159bfe8d439abdb8c11c00fc22c00f46fa0f34dcb4fa36a0b4a74bc",
+      "replace": false,
+      "size": 213
+    },
+    "romfs/nativeNX/ger/quest/questData/questData_0000853_ger.gmd": {
+      "sha256": "0eea741f8715aa3ac87a0224a3168321b34157ad11d6dcea5e3d7c11826b9142",
+      "replace": false,
+      "size": 262
+    },
+    "romfs/nativeNX/ger/quest/questData/questData_0000854_ger.gmd": {
+      "sha256": "3fbc368e9342344800987e4a779ee4a88ef3996553f365a32fcf8ea714e2f371",
+      "replace": false,
+      "size": 274
+    },
+    "romfs/nativeNX/ger/quest/questData/questData_0000855_ger.gmd": {
+      "sha256": "1b286f4cff3fa75bd3aedfc3acf2b85504eae6b684cbca70bafdfc9562aadeb1",
+      "replace": false,
+      "size": 425
+    },
+    "romfs/nativeNX/ger/quest/questData/questData_0001086_ger.gmd": {
+      "sha256": "9c458e5999b6429da77ad0c05bb3fe3ce8062c962a194200d88c496418e11cae",
+      "replace": false,
+      "size": 266
+    },
+    "romfs/nativeNX/ger/quest/questData/questData_0001087_ger.gmd": {
+      "sha256": "3c86594a08ad55684e69e9f657c13f2066206bf1bd279293b76cfcd13ac262e1",
+      "replace": false,
+      "size": 280
+    },
+    "romfs/nativeNX/ger/quest/questData/questData_0001088_ger.gmd": {
+      "sha256": "9fcd287c605db10026ff878c20821edf60ffc36f2b7c76279876cdbf7076425a",
+      "replace": false,
+      "size": 350
+    },
+    "romfs/nativeNX/ger/quest/questData/questData_0010461_ger.gmd": {
+      "sha256": "157643e91a413a61451e1a87ac31fa3c60aaf66c0bd6951107f53ea34b6a9271",
+      "replace": false,
+      "size": 251
+    },
+    "romfs/nativeNX/ger/quest/questData/questData_0010462_ger.gmd": {
+      "sha256": "8d6214e1d15636e92863efee8633f3bc53241628fa876fe0b6fe1e4106341a9f",
+      "replace": false,
+      "size": 297
+    },
+    "romfs/nativeNX/ger/quest/questData/questData_0010463_ger.gmd": {
+      "sha256": "9aeb978c0fb657cba02af31ee91b78a38b8270745f8bb94b5b11917db0feb680",
+      "replace": false,
+      "size": 291
+    },
+    "romfs/nativeNX/ger/quest/questData/questData_0010464_ger.gmd": {
+      "sha256": "b1347e9a3c51a5021720e02b2aeca3b109659b3948e485834554fca95382ccb6",
+      "replace": false,
+      "size": 274
+    },
+    "romfs/nativeNX/ger/quest/questData/questData_0010561_ger.gmd": {
+      "sha256": "6ecb3dd1389a50865308cf02e0f00865f9eaf35a0dd7bbc88818f6088891ff60",
+      "replace": false,
+      "size": 263
+    },
+    "romfs/nativeNX/ger/quest/questData/questData_0010562_ger.gmd": {
+      "sha256": "fab003cf5159bfe8d439abdb8c11c00fc22c00f46fa0f34dcb4fa36a0b4a74bc",
+      "replace": false,
+      "size": 213
+    },
+    "romfs/nativeNX/ger/quest/questData/questData_0010563_ger.gmd": {
+      "sha256": "0eea741f8715aa3ac87a0224a3168321b34157ad11d6dcea5e3d7c11826b9142",
+      "replace": false,
+      "size": 262
+    },
+    "romfs/nativeNX/ger/quest/questData/questData_0010564_ger.gmd": {
+      "sha256": "3fbc368e9342344800987e4a779ee4a88ef3996553f365a32fcf8ea714e2f371",
+      "replace": false,
+      "size": 274
+    },
+    "romfs/nativeNX/ger/quest/questData/questData_0010686_ger.gmd": {
+      "sha256": "9c458e5999b6429da77ad0c05bb3fe3ce8062c962a194200d88c496418e11cae",
+      "replace": false,
+      "size": 266
+    },
+    "romfs/nativeNX/ger/quest/questData/questData_0010687_ger.gmd": {
+      "sha256": "3c86594a08ad55684e69e9f657c13f2066206bf1bd279293b76cfcd13ac262e1",
+      "replace": false,
+      "size": 280
+    },
+    "romfs/nativeNX/ger/quest/questData/questData_0010688_ger.gmd": {
+      "sha256": "1b286f4cff3fa75bd3aedfc3acf2b85504eae6b684cbca70bafdfc9562aadeb1",
+      "replace": false,
+      "size": 425
+    },
+    "romfs/nativeNX/ger/quest/questData/questData_0010786_ger.gmd": {
+      "sha256": "9fcd287c605db10026ff878c20821edf60ffc36f2b7c76279876cdbf7076425a",
+      "replace": false,
+      "size": 350
+    },
+    "romfs/nativeNX/ger/quest/questData/questData_0011165_ger.gmd": {
+      "sha256": "157643e91a413a61451e1a87ac31fa3c60aaf66c0bd6951107f53ea34b6a9271",
+      "replace": false,
+      "size": 251
+    },
+    "romfs/nativeNX/ger/quest/questData/questData_0011166_ger.gmd": {
+      "sha256": "8d6214e1d15636e92863efee8633f3bc53241628fa876fe0b6fe1e4106341a9f",
+      "replace": false,
+      "size": 297
+    },
+    "romfs/nativeNX/ita/quest/questData/questData_0000751_ita.gmd": {
+      "sha256": "ab9e98141ce86c997a489a137a6d3207f76c898f9e82ca5885243f8ff7202dec",
+      "replace": false,
+      "size": 245
+    },
+    "romfs/nativeNX/ita/quest/questData/questData_0000752_ita.gmd": {
+      "sha256": "aa4b15b765534df5dae73bf93c3b80889f6166d5f5b202aeb2a3edeb4cf8d8db",
+      "replace": false,
+      "size": 267
+    },
+    "romfs/nativeNX/ita/quest/questData/questData_0000753_ita.gmd": {
+      "sha256": "d05ec4b742f93fadf5914c46c5780ef9a775049127fdf9b60b725bb80d5e96ed",
+      "replace": false,
+      "size": 284
+    },
+    "romfs/nativeNX/ita/quest/questData/questData_0000754_ita.gmd": {
+      "sha256": "898ff2113303c15df1f3de4e3170ab04bf077a40e37a3996fb7e096e6efc4584",
+      "replace": false,
+      "size": 267
+    },
+    "romfs/nativeNX/ita/quest/questData/questData_0000851_ita.gmd": {
+      "sha256": "d673df2b7dd07de834006d6f2ae718b8c96bad29e694ebd8785100ed0a3ad801",
+      "replace": false,
+      "size": 247
+    },
+    "romfs/nativeNX/ita/quest/questData/questData_0000852_ita.gmd": {
+      "sha256": "cf90525720df6f2bd583588763a960540cf8c6ff2deaab995fe787ee138f945b",
+      "replace": false,
+      "size": 213
+    },
+    "romfs/nativeNX/ita/quest/questData/questData_0000853_ita.gmd": {
+      "sha256": "2c917cd6937ee9f989b6051a59d234f23f0d4f4ee88854a4efe308b740b40971",
+      "replace": false,
+      "size": 248
+    },
+    "romfs/nativeNX/ita/quest/questData/questData_0000854_ita.gmd": {
+      "sha256": "33875cc15205ca49670fab14aded8c42957452d3846637fe70c29f3092b70606",
+      "replace": false,
+      "size": 258
+    },
+    "romfs/nativeNX/ita/quest/questData/questData_0000855_ita.gmd": {
+      "sha256": "ddf14a840db8b948b2902a9e6407154140d9dbfde9521c492d2b2a8b60202ac8",
+      "replace": false,
+      "size": 379
+    },
+    "romfs/nativeNX/ita/quest/questData/questData_0001086_ita.gmd": {
+      "sha256": "087db6c5090b66042f57f7a31c6552b960a62037981b43d7ca93ade8c99502e6",
+      "replace": false,
+      "size": 259
+    },
+    "romfs/nativeNX/ita/quest/questData/questData_0001087_ita.gmd": {
+      "sha256": "4018eb9e3d346af177cc10f93844f78ffb6f810d8591680cb93c398c438d9bdb",
+      "replace": false,
+      "size": 273
+    },
+    "romfs/nativeNX/ita/quest/questData/questData_0001088_ita.gmd": {
+      "sha256": "f1b462d4efd1efe7af0a14bc41845e299a58fbc80842b0023a37c31cbb08f662",
+      "replace": false,
+      "size": 351
+    },
+    "romfs/nativeNX/ita/quest/questData/questData_0010461_ita.gmd": {
+      "sha256": "ab9e98141ce86c997a489a137a6d3207f76c898f9e82ca5885243f8ff7202dec",
+      "replace": false,
+      "size": 245
+    },
+    "romfs/nativeNX/ita/quest/questData/questData_0010462_ita.gmd": {
+      "sha256": "aa4b15b765534df5dae73bf93c3b80889f6166d5f5b202aeb2a3edeb4cf8d8db",
+      "replace": false,
+      "size": 267
+    },
+    "romfs/nativeNX/ita/quest/questData/questData_0010463_ita.gmd": {
+      "sha256": "d05ec4b742f93fadf5914c46c5780ef9a775049127fdf9b60b725bb80d5e96ed",
+      "replace": false,
+      "size": 284
+    },
+    "romfs/nativeNX/ita/quest/questData/questData_0010464_ita.gmd": {
+      "sha256": "898ff2113303c15df1f3de4e3170ab04bf077a40e37a3996fb7e096e6efc4584",
+      "replace": false,
+      "size": 267
+    },
+    "romfs/nativeNX/ita/quest/questData/questData_0010561_ita.gmd": {
+      "sha256": "d673df2b7dd07de834006d6f2ae718b8c96bad29e694ebd8785100ed0a3ad801",
+      "replace": false,
+      "size": 247
+    },
+    "romfs/nativeNX/ita/quest/questData/questData_0010562_ita.gmd": {
+      "sha256": "cf90525720df6f2bd583588763a960540cf8c6ff2deaab995fe787ee138f945b",
+      "replace": false,
+      "size": 213
+    },
+    "romfs/nativeNX/ita/quest/questData/questData_0010563_ita.gmd": {
+      "sha256": "2c917cd6937ee9f989b6051a59d234f23f0d4f4ee88854a4efe308b740b40971",
+      "replace": false,
+      "size": 248
+    },
+    "romfs/nativeNX/ita/quest/questData/questData_0010564_ita.gmd": {
+      "sha256": "33875cc15205ca49670fab14aded8c42957452d3846637fe70c29f3092b70606",
+      "replace": false,
+      "size": 258
+    },
+    "romfs/nativeNX/ita/quest/questData/questData_0010686_ita.gmd": {
+      "sha256": "087db6c5090b66042f57f7a31c6552b960a62037981b43d7ca93ade8c99502e6",
+      "replace": false,
+      "size": 259
+    },
+    "romfs/nativeNX/ita/quest/questData/questData_0010687_ita.gmd": {
+      "sha256": "4018eb9e3d346af177cc10f93844f78ffb6f810d8591680cb93c398c438d9bdb",
+      "replace": false,
+      "size": 273
+    },
+    "romfs/nativeNX/ita/quest/questData/questData_0010688_ita.gmd": {
+      "sha256": "ddf14a840db8b948b2902a9e6407154140d9dbfde9521c492d2b2a8b60202ac8",
+      "replace": false,
+      "size": 379
+    },
+    "romfs/nativeNX/ita/quest/questData/questData_0010786_ita.gmd": {
+      "sha256": "f1b462d4efd1efe7af0a14bc41845e299a58fbc80842b0023a37c31cbb08f662",
+      "replace": false,
+      "size": 351
+    },
+    "romfs/nativeNX/ita/quest/questData/questData_0011165_ita.gmd": {
+      "sha256": "ab9e98141ce86c997a489a137a6d3207f76c898f9e82ca5885243f8ff7202dec",
+      "replace": false,
+      "size": 245
+    },
+    "romfs/nativeNX/ita/quest/questData/questData_0011166_ita.gmd": {
+      "sha256": "aa4b15b765534df5dae73bf93c3b80889f6166d5f5b202aeb2a3edeb4cf8d8db",
+      "replace": false,
+      "size": 267
+    },
+    "romfs/nativeNX/loc/arc/quest/q0000751.arc": {
+      "sha256": "fd3beffad1f60d39e67e5ecbdb15ea2bad010d68ded39d740d00c4aa62fb6f70",
+      "replace": false,
+      "size": 39496
+    },
+    "romfs/nativeNX/loc/arc/quest/q0000752.arc": {
+      "sha256": "0b5d736a00e1cb406dc36cd0b525fd21f3469f41fc0c846bf0af991b5bddcb1c",
+      "replace": false,
+      "size": 39588
+    },
+    "romfs/nativeNX/loc/arc/quest/q0000753.arc": {
+      "sha256": "75ed34c80f42c05ef3198d60ec015baa7b74d7a44dcd3272c7c63bd8f8a070a7",
+      "replace": false,
+      "size": 37442
+    },
+    "romfs/nativeNX/loc/arc/quest/q0000754.arc": {
+      "sha256": "3833586d26c6bad971f69927d6331fe06ee2e3af7142ba8c2c28d6825342a572",
+      "replace": false,
+      "size": 38483
+    },
+    "romfs/nativeNX/loc/arc/quest/q0000851.arc": {
+      "sha256": "d3661705b16b691053198c6321ecf8ab14cf0052fc4ac95f2f5b91745e487ba6",
+      "replace": false,
+      "size": 37201
+    },
+    "romfs/nativeNX/loc/arc/quest/q0000852.arc": {
+      "sha256": "0041d54ac9c7f9abc02bba05706e320e45f0b0f7f99a9141af6a20bd2246f98c",
+      "replace": false,
+      "size": 38533
+    },
+    "romfs/nativeNX/loc/arc/quest/q0000853.arc": {
+      "sha256": "dca3b12e4de45eb33b6f96c063dca62170128081ed919d33b45488643a4acd51",
+      "replace": false,
+      "size": 40715
+    },
+    "romfs/nativeNX/loc/arc/quest/q0000854.arc": {
+      "sha256": "4fd44349d0e44b53df9634a65a4ba52bf41b9cf01df1e3f6d8e933d0283f1c56",
+      "replace": false,
+      "size": 40515
+    },
+    "romfs/nativeNX/loc/arc/quest/q0000855.arc": {
+      "sha256": "46f166495408c03ae3f4efbe66ff5ea636500b4faadaa2e45c69e9c5415c07cd",
+      "replace": false,
+      "size": 37888
+    },
+    "romfs/nativeNX/loc/arc/quest/q0001086.arc": {
+      "sha256": "365d5850208162bd0d77400aac268e0ef13aec058d673cc4432877e9cc903385",
+      "replace": false,
+      "size": 40755
+    },
+    "romfs/nativeNX/loc/arc/quest/q0001087.arc": {
+      "sha256": "15a7f748c3e682a10772b575cc5d9e41c5ff9986f02b4436705634c1a490c7c3",
+      "replace": false,
+      "size": 39107
+    },
+    "romfs/nativeNX/loc/arc/quest/q0001088.arc": {
+      "sha256": "949fab5e7534989e0d72b74051f787eed0dabf98e28917e61a9289b641cdee2f",
+      "replace": false,
+      "size": 42045
+    },
+    "romfs/nativeNX/loc/arc/quest/q0010461.arc": {
+      "sha256": "bf315476d0de239de13f28fb6bbbddf69416630b2a677450118d766cc7c43c97",
+      "replace": false,
+      "size": 39500
+    },
+    "romfs/nativeNX/loc/arc/quest/q0010462.arc": {
+      "sha256": "637b33addb6552ed31088ea0ff4aee5190d7b77ab9d49754c645210707ed9895",
+      "replace": false,
+      "size": 39591
+    },
+    "romfs/nativeNX/loc/arc/quest/q0010463.arc": {
+      "sha256": "a30b22d93cfbbf7697e0d1f1cd20e52705a7114d65261672a64d5b82afbf8dfb",
+      "replace": false,
+      "size": 37444
+    },
+    "romfs/nativeNX/loc/arc/quest/q0010464.arc": {
+      "sha256": "187725edb22be208b437db7f22ae21296c969aadc8a187080ab2b2968882a1e8",
+      "replace": false,
+      "size": 38482
+    },
+    "romfs/nativeNX/loc/arc/quest/q0010561.arc": {
+      "sha256": "b0e058a88b8d8ec3242eb85adf6766ca9ebff312cc533a920892ef22d4c998b4",
+      "replace": false,
+      "size": 37207
+    },
+    "romfs/nativeNX/loc/arc/quest/q0010562.arc": {
+      "sha256": "0a7cdb4c2f96c065db90753120cf202126d8ed3f7d1d4ecf511adedb6319bc26",
+      "replace": false,
+      "size": 38537
+    },
+    "romfs/nativeNX/loc/arc/quest/q0010563.arc": {
+      "sha256": "5659538b6bdb9eb10ba20febd589ec4bd2084b65638eedd07fd117220d255f11",
+      "replace": false,
+      "size": 40716
+    },
+    "romfs/nativeNX/loc/arc/quest/q0010564.arc": {
+      "sha256": "2586995cc55e626a563bb0fd614a45970b9769ff498e67776a367b7a7249f665",
+      "replace": false,
+      "size": 40522
+    },
+    "romfs/nativeNX/loc/arc/quest/q0010686.arc": {
+      "sha256": "f24dfd02dfec5dbe763c973857a5cdb438da5d19b484ea992dd57ff1633b28de",
+      "replace": false,
+      "size": 40760
+    },
+    "romfs/nativeNX/loc/arc/quest/q0010687.arc": {
+      "sha256": "908f7bce64adc4adada331b3e0ab272731151680008579448b4e8642f894325d",
+      "replace": false,
+      "size": 39113
+    },
+    "romfs/nativeNX/loc/arc/quest/q0010688.arc": {
+      "sha256": "d4c5c5f95e05e098ef01bde66c2fd105eecf1e32c5554f67fdd754a748b03df7",
+      "replace": false,
+      "size": 37886
+    },
+    "romfs/nativeNX/loc/arc/quest/q0010786.arc": {
+      "sha256": "18c033717b6e48441cf91196fec5bc0a8ffeb747c7a594bf341ed0ac44bc6592",
+      "replace": false,
+      "size": 42047
+    },
+    "romfs/nativeNX/loc/arc/quest/q0011165.arc": {
+      "sha256": "c8eaffb5a77ab12abaf3869401d7be38143cbb86a0a2bff27c17c307323f199f",
+      "replace": false,
+      "size": 35521
+    },
+    "romfs/nativeNX/loc/arc/quest/q0011166.arc": {
+      "sha256": "6306ec0a4be1aa0d1f7958a401d12fa6a6b0010da4eb004ac5de3e184b41b40a",
+      "replace": false,
+      "size": 35611
+    },
+    "romfs/nativeNX/loc/arc/result.arc": {
+      "sha256": "20560b3036b5d28c7126faa610b6c1b1e3dd12c5c88fc7fa9ee418504d939180",
+      "replace": true,
+      "size": 406221
+    },
+    "romfs/nativeNX/loc/arc/stage/map_com/m40.arc": {
+      "sha256": "d0bcc522c3a1bba2d56967f7ff8b410f302e481b48f9df336a5baf47bd18c3b9",
+      "replace": true,
+      "size": 12119522
+    },
+    "romfs/nativeNX/loc/quest/questData/questData_0000751.ext": {
+      "sha256": "7e555f7f9ff0655eb5e05e19fcafc3ed7d16f91d5a4a6c5fe68205832eb0ffa4",
+      "replace": false,
+      "size": 369
+    },
+    "romfs/nativeNX/loc/quest/questData/questData_0000752.ext": {
+      "sha256": "1131d622afc652622772a2a2274dfc1ff1fbaf300278b02cedaf70a5b29d96ed",
+      "replace": false,
+      "size": 369
+    },
+    "romfs/nativeNX/loc/quest/questData/questData_0000753.ext": {
+      "sha256": "c9ff804bd3044905d3af4c2aa9d35fa51fc0819c70f74ce2df5040204b272520",
+      "replace": false,
+      "size": 369
+    },
+    "romfs/nativeNX/loc/quest/questData/questData_0000754.ext": {
+      "sha256": "9845ab2ac58ce276af875b39da8c5a24c14ca0befecaa89b72f884eebb278361",
+      "replace": false,
+      "size": 369
+    },
+    "romfs/nativeNX/loc/quest/questData/questData_0000851.ext": {
+      "sha256": "4f2b9f5267427d845bafce2d56e4c1ccbb88aff142ec2372572b422f6c7bda93",
+      "replace": false,
+      "size": 369
+    },
+    "romfs/nativeNX/loc/quest/questData/questData_0000852.ext": {
+      "sha256": "b0f6b3f7277e3e1885c1d52bca1b3530b3cc0156b7af2bac0d9fe9ac8cbbfe0c",
+      "replace": false,
+      "size": 369
+    },
+    "romfs/nativeNX/loc/quest/questData/questData_0000853.ext": {
+      "sha256": "3d7fd268d8ea4074a3f3f7a1b583ec29662164ee4cf4d0149f892519535a77d8",
+      "replace": false,
+      "size": 369
+    },
+    "romfs/nativeNX/loc/quest/questData/questData_0000854.ext": {
+      "sha256": "0ac904e4904bb77f5354fad322edffe633ddc2d28aa1a45ea4842ee14385a63f",
+      "replace": false,
+      "size": 369
+    },
+    "romfs/nativeNX/loc/quest/questData/questData_0000855.ext": {
+      "sha256": "23b380d152f398b1e7e440602f40b5b206cdf0c6b4daad211ccdc48fc402a4ec",
+      "replace": false,
+      "size": 369
+    },
+    "romfs/nativeNX/loc/quest/questData/questData_0001086.ext": {
+      "sha256": "b0d290dedcfe07b286be0c9e49c9ed4358c0c1578bb854f785194d1d64e07d27",
+      "replace": false,
+      "size": 369
+    },
+    "romfs/nativeNX/loc/quest/questData/questData_0001087.ext": {
+      "sha256": "362e37a9f9303370c20ac982ea33de0498f47877a55d41bf25e1d1f38fce03c7",
+      "replace": false,
+      "size": 369
+    },
+    "romfs/nativeNX/loc/quest/questData/questData_0001088.ext": {
+      "sha256": "b33afd04f1b440a90a50e046b49bc44e4e059c961841a01358427a2527914d69",
+      "replace": false,
+      "size": 369
+    },
+    "romfs/nativeNX/loc/quest/questData/questData_0010461.ext": {
+      "sha256": "e29c1af67b8176f4bf2621b52dd5d5b8304085ddb9160b1ac228e3356e89acbb",
+      "replace": false,
+      "size": 369
+    },
+    "romfs/nativeNX/loc/quest/questData/questData_0010462.ext": {
+      "sha256": "6f2a475b4d6b610a8e2b4047f552ebd1f789f883f41671822ff5b331d65312fa",
+      "replace": false,
+      "size": 369
+    },
+    "romfs/nativeNX/loc/quest/questData/questData_0010463.ext": {
+      "sha256": "91ab01a7a8ae7f00c63e14639e65e8beb052f4da4c132b422d2f2caea2d6248b",
+      "replace": false,
+      "size": 369
+    },
+    "romfs/nativeNX/loc/quest/questData/questData_0010464.ext": {
+      "sha256": "fd25b838a248928eb64a322b2fa2cc8be64004e1273531913a47d7e47d9a9623",
+      "replace": false,
+      "size": 369
+    },
+    "romfs/nativeNX/loc/quest/questData/questData_0010561.ext": {
+      "sha256": "c5149ec153963b2a53f42cc14eafd2efeadfec88f3a8aa2719a017e09ed2b494",
+      "replace": false,
+      "size": 369
+    },
+    "romfs/nativeNX/loc/quest/questData/questData_0010562.ext": {
+      "sha256": "4cf22f0522cfad74225ba6fa478e5d677b69b8667b3a1ee083d1de850175fbfe",
+      "replace": false,
+      "size": 369
+    },
+    "romfs/nativeNX/loc/quest/questData/questData_0010563.ext": {
+      "sha256": "ae0265dc388016afc1cb2ec4fdc7d819d7a38e72914a354ee7d39bd9d4aabcab",
+      "replace": false,
+      "size": 369
+    },
+    "romfs/nativeNX/loc/quest/questData/questData_0010564.ext": {
+      "sha256": "f2224c775b4e7016effe694e4b76de93c6b52bfd4b9ab8653c80f41a7fc06b11",
+      "replace": false,
+      "size": 369
+    },
+    "romfs/nativeNX/loc/quest/questData/questData_0010686.ext": {
+      "sha256": "fa33848662308db6684eb97920e614e6e640ce62c1ef4506fd453b2d351ce888",
+      "replace": false,
+      "size": 369
+    },
+    "romfs/nativeNX/loc/quest/questData/questData_0010687.ext": {
+      "sha256": "608f0241ff5060a2b1b1ca7190a1423b819ea82c1bf3e46f1c9bedf2dcc06b07",
+      "replace": false,
+      "size": 369
+    },
+    "romfs/nativeNX/loc/quest/questData/questData_0010688.ext": {
+      "sha256": "b0c44317c247bfc71e27cf857b06b6b514e7a98e185b527561b2bb3148ef799f",
+      "replace": false,
+      "size": 369
+    },
+    "romfs/nativeNX/loc/quest/questData/questData_0010786.ext": {
+      "sha256": "77531792a5422f014337aef2dd3d46b1d9d1101e7022cd0e5dbedab62c5eed00",
+      "replace": false,
+      "size": 369
+    },
+    "romfs/nativeNX/loc/quest/questData/questData_0011165.ext": {
+      "sha256": "3f69377dd609a3b6f02e461b1314c82f7a1c61158ff186a398be8cea13ff69e1",
+      "replace": false,
+      "size": 369
+    },
+    "romfs/nativeNX/loc/quest/questData/questData_0011166.ext": {
+      "sha256": "a41509c5d8b0eba793461345e9eb3bdb59886ccd9b30b4dc1eeba85dd52b6acf",
+      "replace": false,
+      "size": 369
+    },
+    "romfs/nativeNX/loc/quest/questLink/questLink_0000751.qdl": {
+      "sha256": "d5c02f600b389ca96f13bdf3468008d989120fcecb2928b24ea9fc4d4c16b691",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/loc/quest/questLink/questLink_0000752.qdl": {
+      "sha256": "3fe8e5ea8ebfb673d66548658652ed72972dbcb4722e2fe5258dd85cac7c27f9",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/loc/quest/questLink/questLink_0000753.qdl": {
+      "sha256": "c714d1594065219e098619da3c7272f88d273cffcaec1b54867d5adf03ae8347",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/loc/quest/questLink/questLink_0000754.qdl": {
+      "sha256": "5b25d64aae88b91bd27d02a1ffc87418dc7758cbaadececb361e3d2430b7b9b7",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/loc/quest/questLink/questLink_0000851.qdl": {
+      "sha256": "c49570f162ae3ba78a9a0e4e179f8c02377761f584ed86ca9771e0192f1a42ab",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/loc/quest/questLink/questLink_0000852.qdl": {
+      "sha256": "7a4fff18825a70af806df1198398354e111938fcc3d182ac90d052f8c6759542",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/loc/quest/questLink/questLink_0000853.qdl": {
+      "sha256": "617f2490ff47e14e15069dcaa07a32acc40a87f167078f479413c8949c6de6c4",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/loc/quest/questLink/questLink_0000854.qdl": {
+      "sha256": "81ce9625b7b77cedb8a1f1871ec9f63010bddd7a243c6757d34548e66b54b44d",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/loc/quest/questLink/questLink_0000855.qdl": {
+      "sha256": "59a3bcde1d4ae7a8a61b8a98016a5ad323caa1ca12321f1665b517b7da4d0a7a",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/loc/quest/questLink/questLink_0001086.qdl": {
+      "sha256": "42b7ea28c504a95f41e671cd8b97388e9628f4520b046ef9f8cf309a534f74ba",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/loc/quest/questLink/questLink_0001087.qdl": {
+      "sha256": "c2f3d5fcd9a0fb6c25bd13c06bf4f17a853311663ecfbafa363cfe767f85dcb2",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/loc/quest/questLink/questLink_0001088.qdl": {
+      "sha256": "98502c01c551e369a6625e276fa7800b645863fcb624e62f2e4ea8cb47738e14",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/loc/quest/questLink/questLink_0010461.qdl": {
+      "sha256": "749d381a9466e8e534a0c2f37819292ff3ff74b42d9638c4ac68f2fe7a7ae3f9",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/loc/quest/questLink/questLink_0010462.qdl": {
+      "sha256": "b67b58f5cb75c35feb36cca767804316f2fd7a3219187e99a296a6b8de023d7a",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/loc/quest/questLink/questLink_0010463.qdl": {
+      "sha256": "c35dcd7c546e6bd1580cb4dfc262140769a4560842ed56090db45a8ce8c4a318",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/loc/quest/questLink/questLink_0010464.qdl": {
+      "sha256": "0f74eae73d45626d8186c1279de1c9c8f7f6cbb05b64314d85dc02466a8d46e6",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/loc/quest/questLink/questLink_0010561.qdl": {
+      "sha256": "319ddfda0680002b9d9c462bac0634aa504674a1f871d6ad3b44ee39bcaf2f3c",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/loc/quest/questLink/questLink_0010562.qdl": {
+      "sha256": "fa41b241d7275b79ee5ee0366d75ba41dc96b2d7c33e2e80df6580bf1bc4c452",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/loc/quest/questLink/questLink_0010563.qdl": {
+      "sha256": "911f8771b2f022df27d2762f8472bebcd19a467ecf10b9707fa64474d0d4967d",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/loc/quest/questLink/questLink_0010564.qdl": {
+      "sha256": "2d18e1803129d9dc721267daf72a9d5bcef7a437ed71e7105e3ff70b0d2ca52e",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/loc/quest/questLink/questLink_0010686.qdl": {
+      "sha256": "d682d6a54505aa3c3916123acbea5d72f0cee940dbb0480f346d277af0d86ce7",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/loc/quest/questLink/questLink_0010687.qdl": {
+      "sha256": "52e56466b05fbf7cd763947df598ef8f16b50fd9c6e2aae10edbc7eabb6722b9",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/loc/quest/questLink/questLink_0010688.qdl": {
+      "sha256": "6d3725d7f7466ab3261fa83ba0149ed127beba1ce6854a91894dae696a61eb1c",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/loc/quest/questLink/questLink_0010786.qdl": {
+      "sha256": "e00bd40e0edcfb3826e59cdcc25f82281d1b7a85910fad1249e8d81d5ca0aba6",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/loc/quest/questLink/questLink_0011165.qdl": {
+      "sha256": "9d7935ef1098f1ab5ba35b2d7b67bcafa3542906ca0ec9ea87cb5222d29f7b86",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/loc/quest/questLink/questLink_0011166.qdl": {
+      "sha256": "7eadd295170ee7e159838db0fac1b03e18ed3b438fd133c81231ee5c8afa1a53",
+      "replace": false,
+      "size": 308
+    },
+    "romfs/nativeNX/mhgu_de/cpeco_hd.tex": {
+      "sha256": "46536b53641909d4f8b828a883f61edf5fc21ec1fd9146ecfd17bf94b379c488",
+      "replace": false,
+      "size": 1048600
+    },
+    "romfs/nativeNX/mhgu_de/cpeco_sd.tex": {
+      "sha256": "4344dbaf12c653afe135fd8cb4c7f0001e0b1f0e0636c5a2c5f15b205e2fd8e1",
+      "replace": false,
+      "size": 262168
+    },
+    "romfs/nativeNX/mhgu_de/peco_hd.tex": {
+      "sha256": "01cea27118fb5cebd253a97af55a697eb5fc8430fd137ec2033fa5b7b5add6b1",
+      "replace": false,
+      "size": 1048600
+    },
+    "romfs/nativeNX/mhgu_de/peco_sd.tex": {
+      "sha256": "46f4c2bd69e861df77d32599c4815f9a684c5d6071f28eaca947bd14c45b5a35",
+      "replace": false,
+      "size": 262168
+    },
+    "romfs/nativeNX/mhgu_de/tundra.bin": {
+      "sha256": "6589c4da977c3e69ceff444cd1d7a13d614089ca2dae12c3009bf23bca4530f9",
+      "replace": true,
+      "size": 244812
+    },
+    "romfs/nativeNX/spa/quest/questData/questData_0000751_spa.gmd": {
+      "sha256": "5b831881554b68fe75b4e82339035ad7aad94fe963060b231b00e902a3fbcf10",
+      "replace": false,
+      "size": 252
+    },
+    "romfs/nativeNX/spa/quest/questData/questData_0000752_spa.gmd": {
+      "sha256": "599b6d9bbb78b1d7028dcabae8455359aeaf53e66a2c6f948dee855762fad09d",
+      "replace": false,
+      "size": 273
+    },
+    "romfs/nativeNX/spa/quest/questData/questData_0000753_spa.gmd": {
+      "sha256": "f2d2aa5c620cb1a74ecd9468d99d44f17f47de633f35bd1096bfebd825e75207",
+      "replace": false,
+      "size": 298
+    },
+    "romfs/nativeNX/spa/quest/questData/questData_0000754_spa.gmd": {
+      "sha256": "cfd95dd8df81a45e9de0e399ec3547b819da416f34e03942f76f09708ccdb99a",
+      "replace": false,
+      "size": 281
+    },
+    "romfs/nativeNX/spa/quest/questData/questData_0000851_spa.gmd": {
+      "sha256": "1b2a0f796d252828ca179f8ba77d84641b12b5247038ba75631f1008ec9b930c",
+      "replace": false,
+      "size": 257
+    },
+    "romfs/nativeNX/spa/quest/questData/questData_0000852_spa.gmd": {
+      "sha256": "daeaf1dc3732f0a0e2401369353bfb681afca34a06eafb37ba7a745a57224924",
+      "replace": false,
+      "size": 227
+    },
+    "romfs/nativeNX/spa/quest/questData/questData_0000853_spa.gmd": {
+      "sha256": "38c71b9a6b6be32102e8fe7ee695c4e109259e76ca963ad851abf85a758e9218",
+      "replace": false,
+      "size": 271
+    },
+    "romfs/nativeNX/spa/quest/questData/questData_0000854_spa.gmd": {
+      "sha256": "0a2908076376d1069d419a0e4f7b3b5e9c66dc5c28d0e59be5ff3456eb6e672b",
+      "replace": false,
+      "size": 288
+    },
+    "romfs/nativeNX/spa/quest/questData/questData_0000855_spa.gmd": {
+      "sha256": "28f76e13e457d6edcaf6ded9d20f46371d0e0058c8423f1a9e155ea9d07115e3",
+      "replace": false,
+      "size": 443
+    },
+    "romfs/nativeNX/spa/quest/questData/questData_0001086_spa.gmd": {
+      "sha256": "e8efd14c1fa874040f38c4ea5ca93ba11012231f00d1be062533cb1edc465e51",
+      "replace": false,
+      "size": 273
+    },
+    "romfs/nativeNX/spa/quest/questData/questData_0001087_spa.gmd": {
+      "sha256": "322433e938073fe8a9da3c20c08774a0b1b7f2b8bf21a19ea27b06ceea5bd351",
+      "replace": false,
+      "size": 287
+    },
+    "romfs/nativeNX/spa/quest/questData/questData_0001088_spa.gmd": {
+      "sha256": "0eed2538725571403ed10478bb0930e1e71e7e6c0f9db69fe52ee9f0cb26c526",
+      "replace": false,
+      "size": 358
+    },
+    "romfs/nativeNX/spa/quest/questData/questData_0010461_spa.gmd": {
+      "sha256": "5b831881554b68fe75b4e82339035ad7aad94fe963060b231b00e902a3fbcf10",
+      "replace": false,
+      "size": 252
+    },
+    "romfs/nativeNX/spa/quest/questData/questData_0010462_spa.gmd": {
+      "sha256": "599b6d9bbb78b1d7028dcabae8455359aeaf53e66a2c6f948dee855762fad09d",
+      "replace": false,
+      "size": 273
+    },
+    "romfs/nativeNX/spa/quest/questData/questData_0010463_spa.gmd": {
+      "sha256": "f2d2aa5c620cb1a74ecd9468d99d44f17f47de633f35bd1096bfebd825e75207",
+      "replace": false,
+      "size": 298
+    },
+    "romfs/nativeNX/spa/quest/questData/questData_0010464_spa.gmd": {
+      "sha256": "cfd95dd8df81a45e9de0e399ec3547b819da416f34e03942f76f09708ccdb99a",
+      "replace": false,
+      "size": 281
+    },
+    "romfs/nativeNX/spa/quest/questData/questData_0010561_spa.gmd": {
+      "sha256": "1b2a0f796d252828ca179f8ba77d84641b12b5247038ba75631f1008ec9b930c",
+      "replace": false,
+      "size": 257
+    },
+    "romfs/nativeNX/spa/quest/questData/questData_0010562_spa.gmd": {
+      "sha256": "daeaf1dc3732f0a0e2401369353bfb681afca34a06eafb37ba7a745a57224924",
+      "replace": false,
+      "size": 227
+    },
+    "romfs/nativeNX/spa/quest/questData/questData_0010563_spa.gmd": {
+      "sha256": "38c71b9a6b6be32102e8fe7ee695c4e109259e76ca963ad851abf85a758e9218",
+      "replace": false,
+      "size": 271
+    },
+    "romfs/nativeNX/spa/quest/questData/questData_0010564_spa.gmd": {
+      "sha256": "0a2908076376d1069d419a0e4f7b3b5e9c66dc5c28d0e59be5ff3456eb6e672b",
+      "replace": false,
+      "size": 288
+    },
+    "romfs/nativeNX/spa/quest/questData/questData_0010686_spa.gmd": {
+      "sha256": "e8efd14c1fa874040f38c4ea5ca93ba11012231f00d1be062533cb1edc465e51",
+      "replace": false,
+      "size": 273
+    },
+    "romfs/nativeNX/spa/quest/questData/questData_0010687_spa.gmd": {
+      "sha256": "322433e938073fe8a9da3c20c08774a0b1b7f2b8bf21a19ea27b06ceea5bd351",
+      "replace": false,
+      "size": 287
+    },
+    "romfs/nativeNX/spa/quest/questData/questData_0010688_spa.gmd": {
+      "sha256": "28f76e13e457d6edcaf6ded9d20f46371d0e0058c8423f1a9e155ea9d07115e3",
+      "replace": false,
+      "size": 443
+    },
+    "romfs/nativeNX/spa/quest/questData/questData_0010786_spa.gmd": {
+      "sha256": "0eed2538725571403ed10478bb0930e1e71e7e6c0f9db69fe52ee9f0cb26c526",
+      "replace": false,
+      "size": 358
+    },
+    "romfs/nativeNX/spa/quest/questData/questData_0011165_spa.gmd": {
+      "sha256": "5b831881554b68fe75b4e82339035ad7aad94fe963060b231b00e902a3fbcf10",
+      "replace": false,
+      "size": 252
+    },
+    "romfs/nativeNX/spa/quest/questData/questData_0011166_spa.gmd": {
+      "sha256": "599b6d9bbb78b1d7028dcabae8455359aeaf53e66a2c6f948dee855762fad09d",
+      "replace": false,
+      "size": 273
+    }
+  },
+  "rollback": "77ad402a81a389b8fb62ca4d0d6fc944d06cfda912888ee40c4e41659ebcad9e"
+}

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Build and verify the R22 expansion
+    url: https://github.com/wyoule1329-web/MH3U-MHGU-R22/blob/main/notes/r22.md
+    about: Check local inputs, build the patch and verify the installed files.
